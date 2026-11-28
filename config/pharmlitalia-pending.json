@@ -90,6 +90,19 @@
    "card": "/home/user/discordbot/drafts/2026-11-27/win-alliana_rd-10.png",
    "os_draft_id": "wins-alliana_rd-10",
    "drafted": "2026-11-27T20:47Z"
+  },
+  {
+   "automation": "creator_wins",
+   "creator": "esterrodri7_",
+   "milestone": 1,
+   "linked_discord": false,
+   "approval_message_id": null,
+   "destination": "1533831170108952596",
+   "final_text": "we have a first sale!! congrats @esterrodri7_, this is just the beginning",
+   "card": "/home/user/discordbot/drafts/2026-11-28/win-esterrodri7_-1.png",
+   "os_draft_id": "wins-esterrodri7_-1",
+   "drafted": "2026-11-28T20:47Z",
+   "needs_mod_chat_post": true
   }
  ],
  "posted": [
