@@ -9,7 +9,7 @@
  ],
  "creators": {
   "ligia.aguilera": {
-   "units_sold": 340,
+   "units_sold": 341,
    "handled": [
     1,
     3,
@@ -20,7 +20,7 @@
    "oecuid": "7494348448283658640"
   },
   "anyer_soy_yo": {
-   "units_sold": 307,
+   "units_sold": 309,
    "handled": [
     1,
     3,
@@ -42,7 +42,7 @@
    "oecuid": "7494011060472875432"
   },
   "salonby_yunisbel": {
-   "units_sold": 127,
+   "units_sold": 129,
    "handled": [
     1,
     3,
@@ -1227,5 +1227,5 @@
    "oecuid": "7496000787899583105"
   }
  },
- "last_check": "2026-11-28T20:44Z"
+ "last_check": "2026-11-29T20:44Z"
 }
