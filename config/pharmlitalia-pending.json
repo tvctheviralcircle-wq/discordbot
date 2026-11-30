@@ -145,6 +145,19 @@
    "drafted": "2026-11-30T18:55:00Z",
    "note": "Discord disconnected: not yet in mod chat. No transcript/AI analysis; built from a contact sheet. Only on-screen text 'Evite la caspa' quoted. CeraVe product (not brand-own).",
    "status": "pending"
+  },
+  {
+   "automation": "creator_wins",
+   "creator": "drguzmanortiz",
+   "milestone": 1,
+   "linked_discord": false,
+   "approval_message_id": null,
+   "destination": "1533831170108952596",
+   "final_text": "first sale lessgoooo 🎉 massive congrats to @drguzmanortiz, so happy for you. the first one is always the hardest, but it's only going upwards from here!!",
+   "card": "/home/user/discordbot/drafts/2026-11-30/win-drguzmanortiz-1.png",
+   "os_draft_id": "wins-drguzmanortiz-1",
+   "drafted": "2026-11-30T20:47Z",
+   "needs_mod_chat_post": true
   }
  ],
  "posted": [
