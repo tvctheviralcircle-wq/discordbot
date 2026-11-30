@@ -23,18 +23,6 @@
   },
   {
    "automation": "creator_wins",
-   "creator": "luckymichkey",
-   "milestone": 1,
-   "linked_discord": false,
-   "approval_message_id": "1575613498828923030",
-   "destination": "1533831170108952596",
-   "final_text": "@luckymichkey just made their first sale with us!! first one's in the bag, so proud of you 🤍",
-   "card": "/home/user/discordbot/drafts/2026-11-26/win-luckymichkey-1.png",
-   "os_draft_id": "wins-luckymichkey-1",
-   "drafted": "2026-11-26T20:47Z"
-  },
-  {
-   "automation": "creator_wins",
    "creator": "alliana_rd",
    "milestone": 10,
    "linked_discord": false,
@@ -843,6 +831,22 @@
     "1577086921560031232",
     "1577086967118827542"
    ]
+  },
+  {
+   "automation": "creator_wins",
+   "creator": "luckymichkey",
+   "milestone": 1,
+   "linked_discord": false,
+   "approval_message_id": "1575613498828923030",
+   "destination": "1533831170108952596",
+   "final_text": "@luckymichkey just made their first sale with us!! first one's in the bag, so proud of you 🤍",
+   "card": "/home/user/discordbot/drafts/2026-11-26/win-luckymichkey-1.png",
+   "os_draft_id": "wins-luckymichkey-1",
+   "drafted": "2026-11-26T20:47Z",
+   "status": "posted",
+   "approved_by": "moazzam.golra (mod chat, 'Approved all in gaps')",
+   "posted": "2026-11-30T22:52Z",
+   "posted_message_id": "1577094816251248701"
   }
  ],
  "notes": [
