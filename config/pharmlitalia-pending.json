@@ -109,35 +109,6 @@
    "os_draft_id": "leaderboard-2026-11-22",
    "drafted": "2026-11-30T21:46Z",
    "status": "pending"
-  },
-  {
-   "automation": "winning_angle_of_the_week",
-   "week": "2026-11-22..2026-11-28",
-   "rank": 2,
-   "video": "7677156336769043742",
-   "creator": "anyer_soy_yo",
-   "linked_discord": true,
-   "approval_message_ids": [
-    "1577365760911736885",
-    "1577365781472350360",
-    "1577365817601954015",
-    "1577365843740987557"
-   ],
-   "approval_message_id": "1577365843740987557",
-   "destination": "1533830710937256087",
-   "final_texts": [
-    "@here\n# 🏆 WINNING CONTENT ANGLE OF THE WEEK\n**Pharmlitalia · Sun Nov 22 – Sat Nov 28**\n**#2 video by GMV:** <@1541833943613972512>\nKetoconazole 1% Anti-Dandruff Shampoo\nhttps://www.tiktok.com/@anyer_soy_yo/video/7677156336769043742",
-    "# 🚀 HOW TO REPLICATE THIS ANGLE FOR MAX AD SPEND\n**1- Open on your own scalp, close up:**\n\"Miren esto, así tenía el cuero cabelludo.\"\n-# (Look at this, this is how my scalp was.)\n**2- Bottle in frame by second 3:**\n\"Esto fue lo que me ayudó: champú con ketoconazol.\"\n-# (This is what helped me: ketoconazole shampoo.)\n**3- Read 2–3 things off the label:**\n1% ketoconazole · tea tree oil · made in Italy. Point at each one.\n**4- Give a timeline, not a promise:**\n\"En una semana ya noté menos picazón y menos escamas.\"\n-# (In a week I already noticed less itching and fewer flakes.)\n**5- Your name, then the cart:**\n\"Te lo dejo en el carrito naranja. Dime qué tal.\"\n-# (I'll leave it in the orange cart. Tell me how it goes.)\n**✅ Remake checklist:**\nReal scalp first · Bottle early · Label points · Honest timeline · Cart close\n\n**Still selling 3 months later with no ads behind it. Point at the cart sooner and the brand has a reason to scale your video.**"
-   ],
-   "cards": [
-    "/home/user/discordbot/drafts/2026-12-01/winning-angle-2-card1.png",
-    "/home/user/discordbot/drafts/2026-12-01/winning-angle-2-card2.png"
-   ],
-   "os_draft_id": "winning_content-2026-11-22-2",
-   "drafted": "2026-12-01T16:50Z",
-   "data_source": "reacher",
-   "note": "User chose Reacher's top video over Cruva's #2 (ligia). Reacher videos_performance $264.30/12 orders; GMV Max revenue $293.66, spend $0, 0 impressions (UNAVAILABLE). 3rd feature (Oct 25-31 #1, Nov 8-14 #1).",
-   "status": "pending"
   }
  ],
  "posted": [
@@ -905,6 +876,37 @@
    ],
    "status": "skipped",
    "why": "User, Dec 1: skip viral this week (Reacher-only, no market video source)."
+  },
+  {
+   "automation": "winning_angle_of_the_week",
+   "week": "2026-11-22..2026-11-28",
+   "rank": 2,
+   "video": "7677156336769043742",
+   "creator": "anyer_soy_yo",
+   "linked_discord": true,
+   "approval_message_ids": [
+    "1577365760911736885",
+    "1577365781472350360",
+    "1577365817601954015",
+    "1577365843740987557"
+   ],
+   "approval_message_id": "1577365843740987557",
+   "destination": "1533830710937256087",
+   "final_texts": [
+    "@here\n# 🏆 WINNING CONTENT ANGLE OF THE WEEK\n**Pharmlitalia · Sun Nov 22 – Sat Nov 28**\n**#2 video by GMV:** <@1541833943613972512>\nKetoconazole 1% Anti-Dandruff Shampoo\nhttps://www.tiktok.com/@anyer_soy_yo/video/7677156336769043742",
+    "# 🚀 HOW TO REPLICATE THIS ANGLE FOR MAX AD SPEND\n**1- Open on your own scalp, close up:**\n\"Miren esto, así tenía el cuero cabelludo.\"\n-# (Look at this, this is how my scalp was.)\n**2- Bottle in frame by second 3:**\n\"Esto fue lo que me ayudó: champú con ketoconazol.\"\n-# (This is what helped me: ketoconazole shampoo.)\n**3- Read 2–3 things off the label:**\n1% ketoconazole · tea tree oil · made in Italy. Point at each one.\n**4- Give a timeline, not a promise:**\n\"En una semana ya noté menos picazón y menos escamas.\"\n-# (In a week I already noticed less itching and fewer flakes.)\n**5- Your name, then the cart:**\n\"Te lo dejo en el carrito naranja. Dime qué tal.\"\n-# (I'll leave it in the orange cart. Tell me how it goes.)\n**✅ Remake checklist:**\nReal scalp first · Bottle early · Label points · Honest timeline · Cart close\n\n**Still selling 3 months later with no ads behind it. Point at the cart sooner and the brand has a reason to scale your video.**"
+   ],
+   "cards": [
+    "/home/user/discordbot/drafts/2026-12-01/winning-angle-2-card1.png",
+    "/home/user/discordbot/drafts/2026-12-01/winning-angle-2-card2.png"
+   ],
+   "os_draft_id": "winning_content-2026-11-22-2",
+   "drafted": "2026-12-01T16:50Z",
+   "data_source": "reacher",
+   "note": "User chose Reacher's top video over Cruva's #2 (ligia). Reacher videos_performance $264.30/12 orders; GMV Max revenue $293.66, spend $0, 0 impressions (UNAVAILABLE). 3rd feature (Oct 25-31 #1, Nov 8-14 #1).",
+   "status": "withdrawn",
+   "withdrawn": "2026-12-01T19:00Z",
+   "why": "User, Dec 1: week-only Reacher data shows 0 views/$0 spend that week; creator's real week GMV $55.50. Replaced by @salonby_yunisbel."
   }
  ]
 }
