@@ -109,6 +109,35 @@
    "os_draft_id": "leaderboard-2026-11-22",
    "drafted": "2026-11-30T21:46Z",
    "status": "pending"
+  },
+  {
+   "automation": "winning_angle_of_the_week",
+   "week": "2026-11-22..2026-11-28",
+   "rank": 2,
+   "video": "7675869402457263374",
+   "creator": "salonby_yunisbel",
+   "linked_discord": false,
+   "approval_message_ids": [
+    "1577408392475975794",
+    "1577408412302581901",
+    "1577408432963723375",
+    "1577408460205727847"
+   ],
+   "approval_message_id": "1577408460205727847",
+   "destination": "1533830710937256087",
+   "final_texts": [
+    "@here\n# 🏆 WINNING CONTENT ANGLE OF THE WEEK\n**Pharmlitalia · Sun Nov 22 – Sat Nov 28**\n**#2 video by GMV:** @salonby_yunisbel\nKetoconazole 1% Anti-Dandruff Shampoo\nhttps://www.tiktok.com/@salonby_yunisbel/video/7675869402457263374",
+    "# 🚀 HOW TO REPLICATE THIS ANGLE FOR MAX AD SPEND\n**1- Open on the question your viewer is asking:**\n\"¿Picazón y descamación en el cuero cabelludo?\"\n-# (Itching and flaking on your scalp?)\n**2- Answer it in the next breath:**\n\"Aquí está el champú que tanto habías esperado.\"\n-# (Here's the shampoo you've been waiting for.)\n**3- One line on what's in it:**\n\"1% ketoconazol y aceite de árbol de té, hecho en Italia.\"\n-# (1% ketoconazole and tea tree oil, made in Italy.)\n**4- Show what they get:**\nShampoo, conditioner, scalp spray and the massager out of the box, one by one.\n**5- Say where to buy it, out loud:**\n\"Te lo dejo en el carrito naranja.\"\n-# (I'll leave it for you in the orange cart.)\n**✅ Remake checklist:**\nQuestion first · Instant answer · One ingredient line · Full unbox · Spoken cart close\n\n**75% swiped in the first 2 seconds. Put the question and the answer in second 1 and the brand can scale your video.**"
+   ],
+   "cards": [
+    "/home/user/discordbot/drafts/2026-12-01/winning-angle-2-card1.png",
+    "/home/user/discordbot/drafts/2026-12-01/winning-angle-2-card2.png"
+   ],
+   "os_draft_id": "winning_content-2026-11-22-2b",
+   "drafted": "2026-12-01T19:40Z",
+   "data_source": "reacher",
+   "note": "Replaces withdrawn anyer draft. Reacher week: GMV Max revenue $167.64, spend $120.01 (#2 by spend), 5,695 impressions, 258 clicks, 7 orders, views 6,175, 2s 25.25% / 6s 10.48% (impression-weighted). Transcript from earlier Cruva pull (user approved). No per-video commission in Reacher.",
+   "status": "pending"
   }
  ],
  "posted": [
