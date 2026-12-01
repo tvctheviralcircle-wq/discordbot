@@ -8,10 +8,10 @@ Discord community automations for TVC brand communities, built on Cruva data. Sk
 - All Pharmlitalia automations, channels, schedules and state (`config/pharmlitalia-*.json`) belong to this server only. Never post them to, or mix them with, another server. A different brand or server gets its own config file.
 - Approval (moderators): `1532483951007105240`. Every draft goes here first.
 - Destinations: winning angle `1533830710937256087`, viral hooks `1534655536602026164`, creator wins `1533831170108952596`, leaderboard `1550255413558116492`.
-- **Data source: Reacher MCP** (shop_id `15346`) for all data from Nov 30, 2026; see `data_source` in `config/pharmlitalia-community.json` for the per-automation tool mapping. Cruva (shop `6a33383f8957ff1cdc980fe1`) is only a fallback for gaps (Discord links, niche market videos). Time zone: America/New_York.
-- Creators not linked to Discord in Cruva: write their TikTok username as plain `@handle` text, no mention.
+- **Data source: Reacher MCP only** (shop_id `15346`, user instruction Dec 1, 2026). Never use Cruva. If Reacher lacks something, leave it out and tell the user. Per-automation mapping, week-only rules and known gaps: `data_source` in `config/pharmlitalia-community.json`. Discord links: `config/pharmlitalia-discord-links.json`. Time zone: America/New_York.
+- Creators not in `config/pharmlitalia-discord-links.json`: write their TikTok username as plain `@handle` text, no mention.
 - After posting to any destination channel, react to the main message of each post with 🔥 🤍 🚀 📈.
-- Viral hooks: pick the most-viewed relevant video for the week; Cruva AI analysis isn't required (no invented quotes without a transcript).
+- Viral hooks: pick the most-viewed relevant video for the week; AI analysis isn't required (no invented quotes without a transcript).
 - Creator OS dashboard: https://claude.ai/artifact/BS8LJGntohfJ4aQ95E41cb (source `creator-os/`). Page buttons fire `trig_01KELia3YQ5dRjxgUqtfMJoH`; process its `requests` per that task's prompt, Pharmlitalia server only.
 
 ## Two-way approvals (moderator chat + Creator OS)

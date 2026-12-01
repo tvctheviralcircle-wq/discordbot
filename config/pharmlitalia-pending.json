@@ -895,6 +895,16 @@
    "week": "2026-10-25..2026-10-31",
    "rank": 2,
    "note": "Rejected in Creator OS on 2026-11-06; not posted."
+  },
+  {
+   "automation": "viral_hooks_and_angles",
+   "week": "2026-11-22..2026-11-28",
+   "ranks": [
+    2,
+    3
+   ],
+   "status": "skipped",
+   "why": "User, Dec 1: skip viral this week (Reacher-only, no market video source)."
   }
  ]
 }

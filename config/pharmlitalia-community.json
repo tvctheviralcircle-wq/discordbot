@@ -63,14 +63,26 @@
   "data_source": {
     "primary": "reacher",
     "reacher_shop_id": "15346",
-    "since": "2026-11-30",
-    "rule": "Use the Reacher MCP for all Pharmlitalia data from Nov 30, 2026 (user instruction). Fall back to Cruva only for what Reacher doesn't cover, and say so.",
-    "mapping": {
-      "leaderboard": "creator_leaderboard (custom week) -> rank by score.gross_gmv, NOT Reacher's own rank (that mixes posting points and net-of-returns)",
-      "winning_angle": "videos_list / videos_performance for the week's top videos by GMV; gmv_max_* tools for ad spend, impressions and view rates",
-      "creator_wins": "creators_list rows are per creator x product: sum shop_units_sold per handle. First Reacher run = re-baseline only (store reacher_units, draft nothing), because Reacher's lifetime units differ from Cruva's",
-      "viral_hooks": "ai_search_video / halo_viral_videos / seller_center_trending_videos for market videos; videos_download_link for frames. Cruva marketplace tools only if Reacher can't find niche videos",
-      "discord_links": "Cruva list_discord_members until a Reacher equivalent is confirmed"
-    }
+    "since": "2026-12-01",
+    "rule": "REACHER ONLY (user instruction, Dec 1 2026). Never call Cruva tools. Anything Reacher can't provide: leave it out and tell the user exactly what's missing; never fill it from another source or estimate it.",
+    "date": "Use the system date (America/New_York) to work out the previous Sun–Sat week.",
+    "discord_links": "config/pharmlitalia-discord-links.json (static snapshot; Reacher has no TikTok-to-Discord links). Not in the file = plain @handle.",
+    "winning_angle": {
+      "design": "Keep the original card design exactly (numbers card: THE BRAND BACKED YOUR VIDEO, ad vs own views bar, WHERE VIEWERS DROPPED funnel with 2s/6s, leak line, WHAT YOU EARNED: Your GMV, Units sold, Commission; script card unchanged).",
+      "window": "Every number is for that Sun–Sat week only. Never all-time/lifetime numbers.",
+      "fields": {
+        "rank": "videos_performance (week, sort video_gmv). Sanity check each candidate: its video_gmv must not exceed the creator's week gmv in creators_performance and it must have week views > 0; flag to the user if it fails",
+        "sales_from_ads_and_your_gmv": "gmv_max_videos_summary (week) revenue for the video",
+        "ad_spend": "gmv_max_videos_summary spend; spend rank from the same list sorted by spend",
+        "total_views": "videos_performance views (week)",
+        "ad_views_vs_own": "impressions (cap at views) vs views - impressions, marked ≈",
+        "funnel": "impressions; 2s/6s = impression-weighted view_rate_2s/6s from gmv_max_campaign_creative_metrics (material_id=video, each campaign in campaign_ids, week); clicks + ctr from gmv_max_videos_summary; Bought = orders / clicks",
+        "units_sold": "videos_performance order_count (week)",
+        "commission": "NOT AVAILABLE per video in Reacher (affiliate orders export not enabled for this shop) - tell the user"
+      }
+    },
+    "leaderboard": "creators_performance (week, sort gmv) - plain GMV ranking",
+    "creator_wins": "creators_list rows are per creator x product: sum shop_units_sold per handle. First Reacher run = re-baseline only (store reacher_units, draft nothing)",
+    "viral_hooks": "Reacher has no market-wide video search for this shop (seller_center_trending_videos is empty; other video tools cover only the shop's own videos). Skipped from Dec 1 until the user finds a source; draft nothing and tell the user."
   }
 }
