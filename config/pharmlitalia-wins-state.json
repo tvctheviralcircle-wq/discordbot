@@ -17,7 +17,9 @@
     30,
     50
    ],
-   "oecuid": "7494348448283658640"
+   "oecuid": "7494348448283658640",
+   "cruva_units": 342,
+   "reacher_units": 93
   },
   "anyer_soy_yo": {
    "units_sold": 309,
@@ -28,7 +30,9 @@
     30,
     50
    ],
-   "oecuid": "7494388494416841696"
+   "oecuid": "7494388494416841696",
+   "cruva_units": 309,
+   "reacher_units": 130
   },
   "leahandherskin": {
    "units_sold": 176,
@@ -39,7 +43,9 @@
     30,
     50
    ],
-   "oecuid": "7494011060472875432"
+   "oecuid": "7494011060472875432",
+   "cruva_units": 176,
+   "reacher_units": 1
   },
   "salonby_yunisbel": {
    "units_sold": 129,
@@ -50,7 +56,9 @@
     30,
     50
    ],
-   "oecuid": "7494536905232452126"
+   "oecuid": "7494536905232452126",
+   "cruva_units": 129,
+   "reacher_units": 51
   },
   "yale_everyday": {
    "units_sold": 66,
@@ -61,7 +69,9 @@
     30,
     50
    ],
-   "oecuid": "7494530902843165435"
+   "oecuid": "7494530902843165435",
+   "cruva_units": 66,
+   "reacher_units": 52
   },
   "destersapproved": {
    "units_sold": 60,
@@ -72,7 +82,9 @@
     30,
     50
    ],
-   "oecuid": "7495977331484035727"
+   "oecuid": "7495977331484035727",
+   "cruva_units": 60,
+   "reacher_units": 12
   },
   "number1roostermom": {
    "units_sold": 41,
@@ -82,7 +94,9 @@
     10,
     30
    ],
-   "oecuid": "7494005142478425047"
+   "oecuid": "7494005142478425047",
+   "cruva_units": 41,
+   "reacher_units": 3
   },
   "beautywithbellam": {
    "units_sold": 27,
@@ -91,7 +105,9 @@
     3,
     10
    ],
-   "oecuid": "7494936349349219132"
+   "oecuid": "7494936349349219132",
+   "cruva_units": 27,
+   "reacher_units": 16
   },
   "yamihena": {
    "units_sold": 31,
@@ -101,7 +117,9 @@
     10,
     30
    ],
-   "oecuid": "7494899247586904641"
+   "oecuid": "7494899247586904641",
+   "cruva_units": 31,
+   "reacher_units": 8
   },
   "rick_roxy": {
    "units_sold": 31,
@@ -111,7 +129,9 @@
     10,
     30
    ],
-   "oecuid": "7494609859004303579"
+   "oecuid": "7494609859004303579",
+   "cruva_units": 31,
+   "reacher_units": 31
   },
   "itsmeash.leyy": {
    "units_sold": 28,
@@ -120,7 +140,9 @@
     3,
     10
    ],
-   "oecuid": "7494050068056869296"
+   "oecuid": "7494050068056869296",
+   "cruva_units": 28,
+   "reacher_units": 1
   },
   "anikaleclere": {
    "units_sold": 17,
@@ -129,7 +151,9 @@
     3,
     10
    ],
-   "oecuid": "7494000239324399819"
+   "oecuid": "7494000239324399819",
+   "cruva_units": 17,
+   "reacher_units": 17
   },
   "lazarita_98": {
    "units_sold": 22,
@@ -138,7 +162,9 @@
     3,
     10
    ],
-   "oecuid": "7494061671788350258"
+   "oecuid": "7494061671788350258",
+   "cruva_units": 22,
+   "reacher_units": 22
   },
   "lianet053r": {
    "units_sold": 14,
@@ -147,7 +173,9 @@
     3,
     10
    ],
-   "oecuid": "7494851994858523337"
+   "oecuid": "7494851994858523337",
+   "cruva_units": 14,
+   "reacher_units": 9
   },
   "bellezaconanamary": {
    "units_sold": 15,
@@ -156,7 +184,9 @@
     3,
     10
    ],
-   "oecuid": "7494377710807057507"
+   "oecuid": "7494377710807057507",
+   "cruva_units": 15,
+   "reacher_units": 12
   },
   "marbelys9807": {
    "units_sold": 16,
@@ -165,7 +195,9 @@
     3,
     10
    ],
-   "oecuid": "7494385507331901874"
+   "oecuid": "7494385507331901874",
+   "cruva_units": 16,
+   "reacher_units": 11
   },
   "misyanet16": {
    "units_sold": 15,
@@ -174,7 +206,9 @@
     3,
     10
    ],
-   "oecuid": "7494501574689655632"
+   "oecuid": "7494501574689655632",
+   "cruva_units": 15,
+   "reacher_units": 10
   },
   "itsmekloon": {
    "units_sold": 10,
@@ -183,7 +217,9 @@
     3,
     10
    ],
-   "oecuid": "7494989490808392087"
+   "oecuid": "7494989490808392087",
+   "cruva_units": 10,
+   "reacher_units": 10
   },
   "somyta99": {
    "units_sold": 11,
@@ -192,7 +228,9 @@
     3,
     10
    ],
-   "oecuid": "7496203191800531329"
+   "oecuid": "7496203191800531329",
+   "cruva_units": 11,
+   "reacher_units": 6
   },
   "skincarewithasya": {
    "units_sold": 11,
@@ -201,7 +239,9 @@
     3,
     10
    ],
-   "oecuid": "7494015793868540544"
+   "oecuid": "7494015793868540544",
+   "cruva_units": 11,
+   "reacher_units": 5
   },
   "dani_finds_shop": {
    "units_sold": 9,
@@ -209,7 +249,9 @@
     1,
     3
    ],
-   "oecuid": "7494830442857334948"
+   "oecuid": "7494830442857334948",
+   "cruva_units": 9,
+   "reacher_units": 3
   },
   "wilma.villamil": {
    "units_sold": 10,
@@ -218,7 +260,9 @@
     3,
     10
    ],
-   "oecuid": "7495464664501029595"
+   "oecuid": "7495464664501029595",
+   "cruva_units": 10,
+   "reacher_units": 10
   },
   "michelle_loto_": {
    "units_sold": 11,
@@ -227,7 +271,9 @@
     3,
     10
    ],
-   "oecuid": "7494171893080689559"
+   "oecuid": "7494171893080689559",
+   "cruva_units": 11,
+   "reacher_units": 0
   },
   "_danielarosas": {
    "units_sold": 9,
@@ -235,7 +281,9 @@
     1,
     3
    ],
-   "oecuid": "7495049938649975199"
+   "oecuid": "7495049938649975199",
+   "cruva_units": 9,
+   "reacher_units": 3
   },
   "jen.gran": {
    "units_sold": 9,
@@ -243,7 +291,9 @@
     1,
     3
    ],
-   "oecuid": "7495815697506011937"
+   "oecuid": "7495815697506011937",
+   "cruva_units": 9,
+   "reacher_units": 9
   },
   "lindsayperera860": {
    "units_sold": 7,
@@ -251,7 +301,9 @@
     1,
     3
    ],
-   "oecuid": "7494149453154978758"
+   "oecuid": "7494149453154978758",
+   "cruva_units": 7,
+   "reacher_units": 5
   },
   "ileanat2016": {
    "units_sold": 8,
@@ -259,7 +311,9 @@
     1,
     3
    ],
-   "oecuid": "7494009951762483674"
+   "oecuid": "7494009951762483674",
+   "cruva_units": 8,
+   "reacher_units": 3
   },
   "datgurltish": {
    "units_sold": 6,
@@ -267,7 +321,9 @@
     1,
     3
    ],
-   "oecuid": "7493992560141503474"
+   "oecuid": "7493992560141503474",
+   "cruva_units": 6,
+   "reacher_units": 1
   },
   "pr_williams": {
    "units_sold": 8,
@@ -275,7 +331,9 @@
     1,
     3
    ],
-   "oecuid": "7494000045948242800"
+   "oecuid": "7494000045948242800",
+   "cruva_units": 8,
+   "reacher_units": 1
   },
   "anairysab": {
    "units_sold": 6,
@@ -283,7 +341,9 @@
     1,
     3
    ],
-   "oecuid": "7494009479985006659"
+   "oecuid": "7494009479985006659",
+   "cruva_units": 6,
+   "reacher_units": 3
   },
   "gigid1231": {
    "units_sold": 8,
@@ -291,7 +351,9 @@
     1,
     3
    ],
-   "oecuid": "7494392348244544212"
+   "oecuid": "7494392348244544212",
+   "cruva_units": 8,
+   "reacher_units": 1
   },
   "alliana_rd": {
    "units_sold": 10,
@@ -300,7 +362,9 @@
     3,
     10
    ],
-   "oecuid": "7494174433883358674"
+   "oecuid": "7494174433883358674",
+   "cruva_units": 10,
+   "reacher_units": 10
   },
   "leishka_19": {
    "units_sold": 6,
@@ -308,7 +372,9 @@
     1,
     3
    ],
-   "oecuid": "7494022941746431090"
+   "oecuid": "7494022941746431090",
+   "cruva_units": 6,
+   "reacher_units": 0
   },
   "krissybailey": {
    "units_sold": 6,
@@ -316,7 +382,9 @@
     1,
     3
    ],
-   "oecuid": "7493998797960022534"
+   "oecuid": "7493998797960022534",
+   "cruva_units": 6,
+   "reacher_units": 0
   },
   "niliaysuarez": {
    "units_sold": 5,
@@ -324,7 +392,9 @@
     1,
     3
    ],
-   "oecuid": "7495697631736859431"
+   "oecuid": "7495697631736859431",
+   "cruva_units": 5,
+   "reacher_units": 0
   },
   "jazluvspizza2": {
    "units_sold": 5,
@@ -332,7 +402,9 @@
     1,
     3
    ],
-   "oecuid": "7493997394739694136"
+   "oecuid": "7493997394739694136",
+   "cruva_units": 5,
+   "reacher_units": 0
   },
   "zorangie__": {
    "units_sold": 4,
@@ -340,7 +412,9 @@
     1,
     3
    ],
-   "oecuid": "7494178282177726897"
+   "oecuid": "7494178282177726897",
+   "cruva_units": 4,
+   "reacher_units": 4
   },
   "franngrely": {
    "units_sold": 3,
@@ -348,14 +422,18 @@
     1,
     3
    ],
-   "oecuid": "7494010317178242675"
+   "oecuid": "7494010317178242675",
+   "cruva_units": 3,
+   "reacher_units": 2
   },
   "itsbrittanyrenea89": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494338173571664063"
+   "oecuid": "7494338173571664063",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "marian_anett": {
    "units_sold": 5,
@@ -363,7 +441,9 @@
     1,
     3
    ],
-   "oecuid": "7494615780188982168"
+   "oecuid": "7494615780188982168",
+   "cruva_units": 5,
+   "reacher_units": 3
   },
   "beemehmel": {
    "units_sold": 6,
@@ -371,7 +451,9 @@
     1,
     3
    ],
-   "oecuid": "7494004857993857560"
+   "oecuid": "7494004857993857560",
+   "cruva_units": 6,
+   "reacher_units": 0
   },
   "laurandreadrianawendy": {
    "units_sold": 5,
@@ -379,14 +461,18 @@
     1,
     3
    ],
-   "oecuid": "7494238549988181090"
+   "oecuid": "7494238549988181090",
+   "cruva_units": 5,
+   "reacher_units": 5
   },
   "sandrareyes0429": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7493997411945843039"
+   "oecuid": "7493997411945843039",
+   "cruva_units": 2,
+   "reacher_units": 1
   },
   "dalienaurbina": {
    "units_sold": 3,
@@ -394,7 +480,9 @@
     1,
     3
    ],
-   "oecuid": "7494692365077874906"
+   "oecuid": "7494692365077874906",
+   "cruva_units": 3,
+   "reacher_units": 3
   },
   "eucari94_official": {
    "units_sold": 4,
@@ -402,7 +490,9 @@
     1,
     3
    ],
-   "oecuid": "7495909071666777032"
+   "oecuid": "7495909071666777032",
+   "cruva_units": 4,
+   "reacher_units": 0
   },
   "missxkenshin": {
    "units_sold": 3,
@@ -410,7 +500,9 @@
     1,
     3
    ],
-   "oecuid": "7494014012356266918"
+   "oecuid": "7494014012356266918",
+   "cruva_units": 3,
+   "reacher_units": 3
   },
   "stef.ramirezzz": {
    "units_sold": 3,
@@ -418,14 +510,18 @@
     1,
     3
    ],
-   "oecuid": "7494707770911393252"
+   "oecuid": "7494707770911393252",
+   "cruva_units": 3,
+   "reacher_units": 0
   },
   "goandglowfinds": {
    "units_sold": 3,
    "handled": [
     1,
     3
-   ]
+   ],
+   "cruva_units": 3,
+   "reacher_units": 0
   },
   "marion.jones.art": {
    "units_sold": 3,
@@ -433,7 +529,9 @@
     1,
     3
    ],
-   "oecuid": "7494181018206309169"
+   "oecuid": "7494181018206309169",
+   "cruva_units": 3,
+   "reacher_units": 2
   },
   "lindamulatica": {
    "units_sold": 4,
@@ -441,14 +539,18 @@
     1,
     3
    ],
-   "oecuid": "7494484920656759720"
+   "oecuid": "7494484920656759720",
+   "cruva_units": 4,
+   "reacher_units": 0
   },
   "skincaremiami.spa": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494010326182429778"
+   "oecuid": "7494010326182429778",
+   "cruva_units": 2,
+   "reacher_units": 1
   },
   "sellingmama": {
    "units_sold": 3,
@@ -456,7 +558,9 @@
     1,
     3
    ],
-   "oecuid": "7494017557448984610"
+   "oecuid": "7494017557448984610",
+   "cruva_units": 3,
+   "reacher_units": 0
   },
   "elyspinkshoppinista": {
    "units_sold": 4,
@@ -464,7 +568,9 @@
     1,
     3
    ],
-   "oecuid": "7494001860755884724"
+   "oecuid": "7494001860755884724",
+   "cruva_units": 4,
+   "reacher_units": 2
   },
   "alexabeauty92": {
    "units_sold": 3,
@@ -472,7 +578,9 @@
     1,
     3
    ],
-   "oecuid": "7496311771301645103"
+   "oecuid": "7496311771301645103",
+   "cruva_units": 3,
+   "reacher_units": 0
   },
   "lala__cubilla": {
    "units_sold": 3,
@@ -480,14 +588,18 @@
     1,
     3
    ],
-   "oecuid": "7495761436831615155"
+   "oecuid": "7495761436831615155",
+   "cruva_units": 3,
+   "reacher_units": 3
   },
   "brookashley1": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494017846396225844"
+   "oecuid": "7494017846396225844",
+   "cruva_units": 2,
+   "reacher_units": 2
   },
   "cheriejohnson75": {
    "units_sold": 3,
@@ -495,140 +607,180 @@
     1,
     3
    ],
-   "oecuid": "7494017404540585038"
+   "oecuid": "7494017404540585038",
+   "cruva_units": 3,
+   "reacher_units": 3
   },
   "maameesy": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494017668405693187"
+   "oecuid": "7494017668405693187",
+   "cruva_units": 2,
+   "reacher_units": 1
   },
   "thelifesyleedit": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494020368487058245"
+   "oecuid": "7494020368487058245",
+   "cruva_units": 2,
+   "reacher_units": 2
   },
   "lissette_pra90": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7493993962053405129"
+   "oecuid": "7493993962053405129",
+   "cruva_units": 2,
+   "reacher_units": 1
   },
   "the_cuban_kitty": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494185858987755509"
+   "oecuid": "7494185858987755509",
+   "cruva_units": 2,
+   "reacher_units": 0
   },
   "flamingointhejungle": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494475040664488169"
+   "oecuid": "7494475040664488169",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "so.lit.liz": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494163504904899544"
+   "oecuid": "7494163504904899544",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "dayris831": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494774894910802299"
+   "oecuid": "7494774894910802299",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "jenny_bev": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7495908380926249423"
+   "oecuid": "7495908380926249423",
+   "cruva_units": 2,
+   "reacher_units": 2
   },
   "syiyi801": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7495835139604646227"
+   "oecuid": "7495835139604646227",
+   "cruva_units": 2,
+   "reacher_units": 2
   },
   "mariaevg458": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494650310472993776"
+   "oecuid": "7494650310472993776",
+   "cruva_units": 2,
+   "reacher_units": 2
   },
   "kenzieeboydd": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494146051761933198"
+   "oecuid": "7494146051761933198",
+   "cruva_units": 2,
+   "reacher_units": 0
   },
   "dawndegrazugc": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494004290296777139"
+   "oecuid": "7494004290296777139",
+   "cruva_units": 2,
+   "reacher_units": 0
   },
   "linda_yesica90": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7493997640489274337"
+   "oecuid": "7493997640489274337",
+   "cruva_units": 2,
+   "reacher_units": 0
   },
   "infinitecharmbeauty": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7495894637143034539"
+   "oecuid": "7495894637143034539",
+   "cruva_units": 2,
+   "reacher_units": 2
   },
   "highr_vibez": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494949191572359414"
+   "oecuid": "7494949191572359414",
+   "cruva_units": 2,
+   "reacher_units": 0
   },
   "chinaisabel.2": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494777076210370890"
+   "oecuid": "7494777076210370890",
+   "cruva_units": 2,
+   "reacher_units": 0
   },
   "brandys_deals": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494001625118772029"
+   "oecuid": "7494001625118772029",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "netamelojuras37": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494877546910026111"
+   "oecuid": "7494877546910026111",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "patys.plata": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7495288549139122839"
+   "oecuid": "7495288549139122839",
+   "cruva_units": 2,
+   "reacher_units": 2
   },
   "littlehouseofsoap": {
    "units_sold": 3,
@@ -636,502 +788,646 @@
     1,
     3
    ],
-   "oecuid": "7495070873681627923"
+   "oecuid": "7495070873681627923",
+   "cruva_units": 3,
+   "reacher_units": 0
   },
   "monica.escobar302": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495995071628740897"
+   "oecuid": "7495995071628740897",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "danas_life_style": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495157335892134842"
+   "oecuid": "7495157335892134842",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "aminoureen": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493993316646619539"
+   "oecuid": "7493993316646619539",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "saltydee123": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494618241390381353"
+   "oecuid": "7494618241390381353",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "keileegulley": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495449457906780480"
+   "oecuid": "7495449457906780480",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "talias.shopfinds": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494004742435735369"
+   "oecuid": "7494004742435735369",
+   "cruva_units": 2,
+   "reacher_units": 0
   },
   "byyinyer": {
    "units_sold": 1,
    "handled": [
     1
-   ]
+   ],
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "thriftingthroughchaos": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494004137848703414"
+   "oecuid": "7494004137848703414",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "charm83x": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493999402843736094"
+   "oecuid": "7493999402843736094",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "ajr9040": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494004553962719933"
+   "oecuid": "7494004553962719933",
+   "cruva_units": 2,
+   "reacher_units": 0
   },
   "sonia_castillo22": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494781333898233882"
+   "oecuid": "7494781333898233882",
+   "cruva_units": 2,
+   "reacher_units": 1
   },
   "yntk_ot7": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494014053092068210"
+   "oecuid": "7494014053092068210",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "michellekugc": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494168819886884366"
+   "oecuid": "7494168819886884366",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "moonstina": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494004461758614329"
+   "oecuid": "7494004461758614329",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "dianabaez6": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493991195337329110"
+   "oecuid": "7493991195337329110",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "she_ssuchadoll": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494002020094019696"
+   "oecuid": "7494002020094019696",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "dancingladycyndi": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494017492371802182"
+   "oecuid": "7494017492371802182",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "kane.the.mutt": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494807989086686126"
+   "oecuid": "7494807989086686126",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "arletisolis": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494291551817402779"
+   "oecuid": "7494291551817402779",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "xo_zizi": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493996160474057242"
+   "oecuid": "7493996160474057242",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "beautywithmagaly": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494000040114096536"
+   "oecuid": "7494000040114096536",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "jenniferlaneyfree": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494383720851016172"
+   "oecuid": "7494383720851016172",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "nenaromero45ymas": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494970040878598479"
+   "oecuid": "7494970040878598479",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "hopibynum": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494015339022616920"
+   "oecuid": "7494015339022616920",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "danipalomequ": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493997659088849438"
+   "oecuid": "7493997659088849438",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "letyhernandez1997": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495028670781950024"
+   "oecuid": "7495028670781950024",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "marisolopez01": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494024498680923644"
+   "oecuid": "7494024498680923644",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "lovely2c": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493998025684912535"
+   "oecuid": "7493998025684912535",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "sinceromania": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494036836613851975"
+   "oecuid": "7494036836613851975",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "yanisreviews": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495766468004449058"
+   "oecuid": "7495766468004449058",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "solexxita": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494029677131893571"
+   "oecuid": "7494029677131893571",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "elyaa047": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494181698802125466"
+   "oecuid": "7494181698802125466",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "tink0478": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494546592020138467"
+   "oecuid": "7494546592020138467",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "themichaelanthony_": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494004481325894245"
+   "oecuid": "7494004481325894245",
+   "cruva_units": 2,
+   "reacher_units": 0
   },
   "becca.josh": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495076312666835959"
+   "oecuid": "7495076312666835959",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "coldheartd_777": {
    "units_sold": 1,
    "handled": [
     1
-   ]
+   ],
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "ferman.romero0": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495475657207352169"
+   "oecuid": "7495475657207352169",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "chezwie": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494016689922673332"
+   "oecuid": "7494016689922673332",
+   "cruva_units": 2,
+   "reacher_units": 0
   },
   "milkamirandariver": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495952024382573412"
+   "oecuid": "7495952024382573412",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "danibermudzg": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494177084091435299"
+   "oecuid": "7494177084091435299",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "nvue87": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495396234939763115"
+   "oecuid": "7495396234939763115",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "sngbeautysoftglamplug": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494319776077023853"
+   "oecuid": "7494319776077023853",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "jacquelinemichellem": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493994231366388203"
+   "oecuid": "7493994231366388203",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "britandtheboys": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495942967716448865"
+   "oecuid": "7495942967716448865",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "colmenarezmariana": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7496104992028068498"
+   "oecuid": "7496104992028068498",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "glowwithcassiem": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7496004999290063567"
+   "oecuid": "7496004999290063567",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "mia_beauty_tips": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494438969384668044"
+   "oecuid": "7494438969384668044",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "maire8755": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7496116741882218859"
+   "oecuid": "7496116741882218859",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "treatments.with.t": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7496260818593090058"
+   "oecuid": "7496260818593090058",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "yoselinteixeira": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494503227796850900"
+   "oecuid": "7494503227796850900",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "megans_fave_finds": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7496089699515665381"
+   "oecuid": "7496089699515665381",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "sosassystephy": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495386790073895412"
+   "oecuid": "7495386790073895412",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "laurynd_": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494041367933061014"
+   "oecuid": "7494041367933061014",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "spanglish.ruth": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495887357852551553"
+   "oecuid": "7495887357852551553",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "flaquitapalaguachi": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494025063576668142"
+   "oecuid": "7494025063576668142",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "amyelizabeth811": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494053841949985747"
+   "oecuid": "7494053841949985747",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "sisijvibes": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493996217586911663"
+   "oecuid": "7493996217586911663",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "isntitdarling13": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494019400790673712"
+   "oecuid": "7494019400790673712",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "yinetfundorarivera": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7496045969442572329"
+   "oecuid": "7496045969442572329",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "llannelys": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494955320421812896"
+   "oecuid": "7494955320421812896",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "penarikai": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493995651387328701"
+   "oecuid": "7493995651387328701",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "toniern.beauty.wellness": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7495604210551655006"
+   "oecuid": "7495604210551655006",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "glowflowexplorewithvera": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494011730212457335"
+   "oecuid": "7494011730212457335",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "hopesbeautyjunkiess": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494610962093804085"
+   "oecuid": "7494610962093804085",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "slowdownseason": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494122297215781325"
+   "oecuid": "7494122297215781325",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "brandiiiland": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494008698659834072"
+   "oecuid": "7494008698659834072",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "soydarlyyyy": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494020573540288101"
+   "oecuid": "7494020573540288101",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "midermisventura": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494172650145352124"
+   "oecuid": "7494172650145352124",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "olivayunia": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494005134031227125"
+   "oecuid": "7494005134031227125",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "jennifferae86": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7494004685722782335"
+   "oecuid": "7494004685722782335",
+   "cruva_units": 2,
+   "reacher_units": 2
   },
   "zeliev4": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7496097512095452015"
+   "oecuid": "7496097512095452015",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "michelleleannefashion": {
    "units_sold": 3,
@@ -1139,56 +1435,72 @@
     1,
     3
    ],
-   "oecuid": "7494349579518576069"
+   "oecuid": "7494349579518576069",
+   "cruva_units": 3,
+   "reacher_units": 0
   },
   "lizzydaily3": {
    "units_sold": 2,
    "handled": [
     1
    ],
-   "oecuid": "7495291431611959409"
+   "oecuid": "7495291431611959409",
+   "cruva_units": 2,
+   "reacher_units": 2
   },
   "nenaramos_07": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493997720391420298"
+   "oecuid": "7493997720391420298",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "reyesbarriosmargarita": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494019030125218733"
+   "oecuid": "7494019030125218733",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "gyisneidy1": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7496134288875621320"
+   "oecuid": "7496134288875621320",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "lacasita_shop": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494705196207932933"
+   "oecuid": "7494705196207932933",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "aylani_venom": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494029250400454203"
+   "oecuid": "7494029250400454203",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "voltrex_77": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7493997623972432591"
+   "oecuid": "7493997623972432591",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "sandymtiktokshop": {
    "units_sold": 10,
@@ -1200,7 +1512,9 @@
    "previous_handles": [
     "sandymmugs"
    ],
-   "oecuid": "7494016111267449181"
+   "oecuid": "7494016111267449181",
+   "cruva_units": 10,
+   "reacher_units": 0
   },
   "cozmykaoficial": {
    "units_sold": 1,
@@ -1210,29 +1524,39 @@
    "previous_handles": [
     "tiktokschool2026"
    ],
-   "oecuid": "7494390806075247279"
+   "oecuid": "7494390806075247279",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "luckymichkey": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7494791483477231448"
+   "oecuid": "7494791483477231448",
+   "cruva_units": 1,
+   "reacher_units": 0
   },
   "esterrodri7_": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7496000787899583105"
+   "oecuid": "7496000787899583105",
+   "cruva_units": 1,
+   "reacher_units": 1
   },
   "drguzmanortiz": {
    "units_sold": 1,
    "handled": [
     1
    ],
-   "oecuid": "7496096680654702861"
+   "oecuid": "7496096680654702861",
+   "cruva_units": 1,
+   "reacher_units": 1
   }
  },
- "last_check": "2026-11-30T20:44Z"
+ "last_check": "2026-12-01T20:44Z",
+ "units_source": "reacher",
+ "reacher_baseline": "2026-12-01T20:44Z"
 }
