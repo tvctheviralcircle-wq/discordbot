@@ -19,7 +19,7 @@
    ],
    "oecuid": "7494348448283658640",
    "cruva_units": 342,
-   "reacher_units": 93
+   "reacher_units": 94
   },
   "anyer_soy_yo": {
    "units_sold": 309,
@@ -58,7 +58,7 @@
    ],
    "oecuid": "7494536905232452126",
    "cruva_units": 129,
-   "reacher_units": 51
+   "reacher_units": 52
   },
   "yale_everyday": {
    "units_sold": 66,
@@ -131,7 +131,7 @@
    ],
    "oecuid": "7494609859004303579",
    "cruva_units": 31,
-   "reacher_units": 31
+   "reacher_units": 33
   },
   "itsmeash.leyy": {
    "units_sold": 28,
@@ -1556,7 +1556,7 @@
    "reacher_units": 1
   }
  },
- "last_check": "2026-12-01T20:44Z",
+ "last_check": "2026-12-03T14:24Z",
  "units_source": "reacher",
  "reacher_baseline": "2026-12-01T20:44Z"
 }
