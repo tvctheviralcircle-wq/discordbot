@@ -32,7 +32,7 @@
    ],
    "oecuid": "7494388494416841696",
    "cruva_units": 309,
-   "reacher_units": 130
+   "reacher_units": 131
   },
   "leahandherskin": {
    "units_sold": 176,
@@ -58,7 +58,7 @@
    ],
    "oecuid": "7494536905232452126",
    "cruva_units": 129,
-   "reacher_units": 52
+   "reacher_units": 53
   },
   "yale_everyday": {
    "units_sold": 66,
@@ -1556,7 +1556,7 @@
    "reacher_units": 1
   }
  },
- "last_check": "2026-12-04T20:44Z",
+ "last_check": "2026-12-05T20:44Z",
  "units_source": "reacher",
  "reacher_baseline": "2026-12-01T20:44Z"
 }
