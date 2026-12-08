@@ -43,3 +43,4 @@ Format: date · mod · creator said · I said · mod's better version · why it'
   · for a plain "hi i'm new": "ayy welcome in :)) make yourself at home" / "new face 👀 love that, welcome!!"
   rejected: "jess is in the building 🤍 happy sunday!!", and "hii jess!! ok we love an excited newbie 🔥" (hayfa: don't call people "newbie") · why approved ones work: they echo the person and have energy without being cheesy
 - 2026-12-08 · hayfaahmad. · welcome example "hii jess!! ok we love an excited newbie 🔥" · don't use "newbie" · why: it can feel belittling to someone who just joined; keep welcomes warm without labels
+- 2026-12-08 · hayfaahmad. · @mike_io_ugc asked about trybe / meta ads · I replied "checking with the team on this one so i give you the right answer, will let you know here :))" · better: no reply at all until the mods tell me what to say · why: a holding line is filler that sounds scripted; the mods would rather answer properly
