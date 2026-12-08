@@ -40,6 +40,6 @@ Format: date · mod · creator said · I said · mod's better version · why it'
   · "jess!! happy sunday to you too, you picked the best day to join us :))"
   · "omg hiii jess 🔥 the excitement is contagious already"
   · "welcome welcome jess :)) sunday joiners are always the fun ones"
-  · "hii jess!! ok we love an excited newbie 🔥"
   · for a plain "hi i'm new": "ayy welcome in :)) make yourself at home" / "new face 👀 love that, welcome!!"
-  rejected: "jess is in the building 🤍 happy sunday!!" · why approved ones work: they echo the person and have energy without being cheesy
+  rejected: "jess is in the building 🤍 happy sunday!!", and "hii jess!! ok we love an excited newbie 🔥" (hayfa: don't call people "newbie") · why approved ones work: they echo the person and have energy without being cheesy
+- 2026-12-08 · hayfaahmad. · welcome example "hii jess!! ok we love an excited newbie 🔥" · don't use "newbie" · why: it can feel belittling to someone who just joined; keep welcomes warm without labels
