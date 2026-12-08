@@ -1,6 +1,6 @@
 {
  "last": {
-  "1579961848596533248": "1579998792881541133",
+  "1579961848596533248": "1580000522004472040",
   "1579961668643848283": "1579999422475927583"
  },
  "awaiting_approval": {},
@@ -11,6 +11,14 @@
    "creator": "moazzam.golra",
    "summary": "L7/10K GMV retainer claim; CRM shows L1, $1,564",
    "at": "2026-12-08T21:50:47.356114+00:00",
+   "steps": []
+  },
+  {
+   "flag": "1580000653730906356",
+   "creator_msg": "1580000522004472040",
+   "creator": "mike_io_ugc",
+   "summary": "wants trybe walkthrough call; need ok + calendly link",
+   "at": "2026-12-08T23:18:30.998449+00:00",
    "steps": []
   }
  ]
