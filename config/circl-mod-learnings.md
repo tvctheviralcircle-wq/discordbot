@@ -17,3 +17,4 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 - 2026-12-08 · hayfaahmad. · sample re-send update to @moazzam.golra · no delivery timeline · "give them a timeline" · always add "you should receive it in 3-5 business days" to re-send updates
 - 2026-12-08 · moazzam.golra · unpaid retainer complaint · flagged and asked mods to check · "check the crm if he was on retainer and tell me" · look up retainers and payouts in the CRM myself and report before asking
 - 2026-12-08 · moazzam.golra · @moazzam.golra's unpaid-retainer complaint (CRM showed no retainer) · offered to draft a reply · "tell him someone from @mods will dm you" · payment disputes move to DMs with a mod; the public reply is just that a mod will DM them
+- 2026-12-08 · moazzam.golra · banter and "thanks" messages in general · replied to most of them · not every message needs a reply · skip obvious ones and side chat; reply occasionally, like a human
