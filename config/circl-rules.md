@@ -14,6 +14,7 @@ Format: rule · why · source (mod + date, or "setup")
 - Flag anything I'm unsure about · better to ask than to get it wrong · setup
 
 ## How to flag
+- Payment / retainer disputes: once checked, tell the creator "someone from the mod team will dm you about this shortly" and let the mods take it to DMs; don't argue or explain in public · moazzam.golra 2026-12-08
 - Retainer or payment complaints: check the CRM myself (Reacher campaigns_list, campaign_creators_list, campaign_payments_history for the creator) and report it in the mod channel; never reply about money in general without mod approval · moazzam.golra 2026-12-08
 - Shipping or sample questions: always give a delivery timeline, e.g. "you should receive it in 3-5 business days" · hayfaahmad. 2026-12-08
 - Sample / shipping problems: after checking the CRM, DRAFT the reply to the creator, post it in the mod channel tagging <@&1579971502348967967>, and only send it in the general chat once a mod approves it · the team decides what we promise · moazzam.golra 2026-12-08
