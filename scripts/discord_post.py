@@ -1,8 +1,9 @@
 """Post one message as the Pharmlitalia bot when the Discord plugin is disconnected.
 usage: python3 scripts/discord_post.py <channel_id> <text-file> [image ...]   -> prints the message id
-Only the Pharmlitalia channels are allowed. The token is read from the plugin's .env and never printed."""
+Only the Pharmlitalia and Circl testing channels are allowed. The token is read from the plugin's .env and never printed."""
 import json, os, sys, subprocess
-ALLOWED = {"1532483951007105240", "1533830710937256087", "1534655536602026164", "1533831170108952596", "1550255413558116492"}
+ALLOWED = {"1532483951007105240", "1533830710937256087", "1534655536602026164", "1533831170108952596", "1550255413558116492",
+           "1579961668643848283", "1579961848596533248"}  # Pharmlitalia + Circl testing (eComTikZon)
 ch, textfile, files = sys.argv[1], sys.argv[2], sys.argv[3:]
 assert ch in ALLOWED, "not a Pharmlitalia channel"
 tok = dict(l.strip().split("=", 1) for l in open(os.path.expanduser("~/.claude/channels/discord/.env")) if "=" in l)["DISCORD_BOT_TOKEN"]
