@@ -14,7 +14,7 @@ Format: rule · why · source (mod + date, or "setup")
 - Flag anything I'm unsure about · better to ask than to get it wrong · setup
 
 ## How to flag
-- Risky questions worth flagging: DON'T reply to the creator straight away; just flag in the mod channel. Then: no mod action after 6 hours → follow up with the mods; still nothing 4 hours after that → follow up again; still nothing → reply to the creator with a short acknowledgement that it's been escalated/raised · moazzam.golra 2026-12-08 (tracked in config/circl-state.json open_flags)
+- Risky questions worth flagging: DON'T reply to the creator straight away; just flag in the mod channel. Then: no mod action after 2 hours → follow up with the mods; still nothing 4 hours after that → follow up again; still nothing → reply to the creator with a short acknowledgement that it's been escalated/raised · moazzam.golra 2026-12-08, first follow-up changed from 6h to 2h the same day (tracked in config/circl-state.json open_flags)
 - Payment / retainer disputes: once checked, tell the creator "someone from the mod team will dm you about this shortly" and let the mods take it to DMs; don't argue or explain in public · moazzam.golra 2026-12-08
 - Retainer or payment complaints: check the CRM myself (Reacher campaigns_list, campaign_creators_list, campaign_payments_history for the creator) and report it in the mod channel; never reply about money in general without mod approval · moazzam.golra 2026-12-08
 - Shipping or sample questions: always give a delivery timeline, e.g. "you should receive it in 3-5 business days" · hayfaahmad. 2026-12-08

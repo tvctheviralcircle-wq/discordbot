@@ -1,4 +1,4 @@
-"""Track Circl flags awaiting mod action, for the follow-up schedule (6h, then +4h, then acknowledge the creator).
+"""Track Circl flags awaiting mod action, for the follow-up schedule (2h, then +4h, then acknowledge the creator).
 usage: circl_flags.py add <flag_msg_id> <creator_msg_id> <creator> "<summary>"   (call right after posting a flag)
        circl_flags.py close <flag_msg_id>                                          (a mod acted on it)
        circl_flags.py due                                                          (prints flags needing a follow-up now)
@@ -18,7 +18,7 @@ elif cmd == "step":
 elif cmd == "due":
     for f in F:
         last = dt.datetime.fromisoformat(f["steps"][-1]["at"] if f["steps"] else f["at"]); n = len(f["steps"])
-        wait = 6 if n == 0 else 4
+        wait = 2 if n == 0 else 4
         if now - last >= dt.timedelta(hours=wait):
             action = ["follow up with mods (1st)", "follow up with mods (2nd)", "acknowledge creator: escalated"][n]
             print(json.dumps({**f, "action": action}, ensure_ascii=False))
