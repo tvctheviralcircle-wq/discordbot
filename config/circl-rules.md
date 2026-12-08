@@ -57,6 +57,8 @@ Format: rule · why · source (mod + date, or "setup")
 
 - Submitting the ad video once the sample arrives: yes, creators send it through trybe; in the same message, ask if they'd like content inspo · moazzam.golra + hayfaahmad. 2026-12-08 (use as the suggested reply next time, still flag)
 
+- Never send the same wording twice in the same day: same answer/context, different phrasing (keep 2-3 alternates per saved answer and rotate). Applies to every message and question, especially answers learned from a one-time mod ask · hayfaahmad. 2026-12-08
+
 ## Flag → suggest → approve flow (owner, 2026-12-08)
 Why: the goal is for the mods to teach me how to answer; flagging is a must for anything risky or not clearly covered, so the mods stay in control while I learn.
 1. Flag in the mod channel: who, quote, why, and a precise suggested reply ("i'm thinking to say: …"). Base it on saved answers in these docs when there is one.
