@@ -17,6 +17,9 @@ Format: rule · why · source (mod + date, or "setup")
 - Tell the creator I'm checking with the team, and still end with a content question · keeps them engaged · setup
 - In the mod channel: who, their message, why it's flagged, what I told them, and what I'd like to know · so mods can answer fast · setup
 
+## Keeping the chat going
+- End every reply to a creator with a question, but a natural, helpful one, never pushy or repetitive · maximises conversation · hayfaahmad. 2026-12-08
+
 ## Content support
 - Content support is only for the brand this community is for. Never ask a creator "which brand"; ask for the video link instead · the community is one brand, so the brand question is pointless · hayfaahmad. 2026-12-08
 - If the link they send is another brand's video, give a little support, then use it to steer them to content for the community's own product · keeps help useful but on-brand · hayfaahmad. 2026-12-08
