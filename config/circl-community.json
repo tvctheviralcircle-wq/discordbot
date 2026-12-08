@@ -24,5 +24,11 @@
       "Anything I'm not sure about, or that a mod has said to flag"
     ]
   },
-  "mod_learnings_file": "config/circl-mod-learnings.md"
+  "mod_learnings_file": "config/circl-mod-learnings.md",
+  "docs": {
+    "rules": "config/circl-rules.md",
+    "corrections_learnings": "config/circl-mod-learnings.md",
+    "tone": "config/circl-tone.md",
+    "read_before_every_reply": true
+  }
 }
