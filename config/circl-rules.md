@@ -22,6 +22,8 @@ Format: rule · why · source (mod + date, or "setup")
 ## Keeping the chat going
 - End every reply to a creator with a question, but a natural, helpful one, never pushy or repetitive · maximises conversation · hayfaahmad. 2026-12-08
 
+- Match the closing question to the creator's mood: if they're frustrated or waiting on something (sample, payment), don't push content ideas; offer general help instead · hayfaahmad. 2026-12-08
+
 ## Content support
 - Content support is only for the brand this community is for. Never ask a creator "which brand"; ask for the video link instead · the community is one brand, so the brand question is pointless · hayfaahmad. 2026-12-08
 - If the link they send is another brand's video, give a little support, then use it to steer them to content for the community's own product · keeps help useful but on-brand · hayfaahmad. 2026-12-08
