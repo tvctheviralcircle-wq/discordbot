@@ -463,7 +463,7 @@
    ],
    "oecuid": "7494238549988181090",
    "cruva_units": 5,
-   "reacher_units": 5
+   "reacher_units": 6
   },
   "sandrareyes0429": {
    "units_sold": 2,
@@ -1554,9 +1554,17 @@
    "oecuid": "7496096680654702861",
    "cruva_units": 1,
    "reacher_units": 1
+  },
+  "etiam2612": {
+   "units_sold": 0,
+   "cruva_units": 0,
+   "handled": [
+    1
+   ],
+   "reacher_units": 1
   }
  },
- "last_check": "2026-12-07T20:44Z",
+ "last_check": "2026-12-08T20:44Z",
  "units_source": "reacher",
  "reacher_baseline": "2026-12-01T20:44Z"
 }

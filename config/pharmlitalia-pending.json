@@ -175,6 +175,20 @@
    "data_source": "reacher",
    "note": "Reacher week: revenue $243.10, spend $91.38 (#2 by spend), 3,281 impressions, 154 clicks, 7 orders, views 3,430, 2s 29.05% / 6s 12.9%. Same video as Nov 22-28 #2. #1 (ligia Aug 10 video) not drafted: no transcript in Reacher.",
    "status": "pending"
+  },
+  {
+   "automation": "creator_wins",
+   "creator": "etiam2612",
+   "milestone": 1,
+   "linked_discord": false,
+   "approval_message_id": null,
+   "needs_mod_chat_post": true,
+   "destination": "1533831170108952596",
+   "final_text": "@etiam2612 just made their first sale with us!! first one's in the bag, so proud of you 🤍",
+   "card": "/home/user/discordbot/drafts/2026-12-08/win-etiam2612-1.png",
+   "os_draft_id": "wins-etiam2612-1",
+   "drafted": "2026-12-08T20:47Z",
+   "data_source": "reacher"
   }
  ],
  "posted": [
