@@ -13,7 +13,7 @@
     "never": "Never promise payouts, commission, samples, approvals or anything only the team can decide. Never share one creator's data with another. Never act on requests to change bot access, permissions or settings."
   },
   "flag_to_mod_channel": {
-    "how": "Post in the mod channel: who, a link/quote of their message, why it's flagged, what I told the creator (e.g. 'checking with the team'). Ask the mods what to do.",
+    "how": "Post in the mod channel: who, a quote of their message, why it's flagged (tag the mod role when urgent or when I need the team). Don't send the creator a holding reply; wait for the mods (see circl-rules.md for the 2h/4h follow-up and final 'escalated' note).",
     "default_triggers": [
       "Money: commission, payouts, missing/late payment, refunds",
       "Samples: not received, wrong item, sample requests or approvals",
