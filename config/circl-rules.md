@@ -55,6 +55,8 @@ Format: rule · why · source (mod + date, or "setup")
 - Extra sample after a sale: "we usually offer an additional sample to all creators who have gotten at least one sale. we can ship it out to you, i'll get one of our team members to contact you :))" — approved answer: use it as my suggested reply when I flag the same question again; a mod still follows up with the creator · hayfaahmad. 2026-12-08
 - When asking the mods about a new situation, say I'm just asking them to confirm and that I'll save their answer for later · hayfaahmad. 2026-12-08
 
+- Submitting the ad video once the sample arrives: yes, creators send it through trybe; in the same message, ask if they'd like content inspo · moazzam.golra + hayfaahmad. 2026-12-08 (use as the suggested reply next time, still flag)
+
 ## Flag → suggest → approve flow (owner, 2026-12-08)
 Why: the goal is for the mods to teach me how to answer; flagging is a must for anything risky or not clearly covered, so the mods stay in control while I learn.
 1. Flag in the mod channel: who, quote, why, and a precise suggested reply ("i'm thinking to say: …"). Base it on saved answers in these docs when there is one.
