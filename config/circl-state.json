@@ -1,6 +1,6 @@
 {
  "last": {
-  "1579961848596533248": "1579987277709443256",
+  "1579961848596533248": "1579989290388299938",
   "1579961668643848283": "1579988506959286376"
  },
  "awaiting_approval": {},
@@ -11,6 +11,14 @@
    "creator": "moazzam.golra",
    "summary": "L7/10K GMV retainer claim; CRM shows L1, $1,564",
    "at": "2026-12-08T21:50:47.356114+00:00",
+   "steps": []
+  },
+  {
+   "flag": "1579989388534878220",
+   "creator_msg": "1579989290388299938",
+   "creator": "mike_io_ugc",
+   "summary": "sample reorder after 1 sale repays it? or order from website",
+   "at": "2026-12-08T22:33:45.142360+00:00",
    "steps": []
   }
  ]
