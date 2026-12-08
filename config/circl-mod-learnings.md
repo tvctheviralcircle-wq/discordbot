@@ -25,3 +25,4 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 - 2026-12-08 · moazzam.golra · escalation timing · first follow-up at 6h · first follow-up at 2h, second 4h after that · updated the rule and the tracker
 - 2026-12-08 · moazzam.golra · I only replied with text · also react with relevant emojis where natural, and 👍 the creator's flagged message after a while when waiting on mods · reactions are part of sounding human
 - 2026-12-08 · moazzam.golra · welcoming @mike_io_ugc · asked a question in the welcome · first welcome doesn't need a question; vary welcomes; react to newcomers · react + short, varied welcome
+- 2026-12-08 · moazzam.golra · welcoming Jess · "hey jess, glad you made it 🤍" · too AI/default and dull; needs personality · use their own words back with some energy; vary it, stay short
