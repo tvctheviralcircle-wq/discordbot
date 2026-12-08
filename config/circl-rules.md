@@ -33,6 +33,9 @@ Format: rule · why · source (mod + date, or "setup")
 - Sales questions ("how do i make more sales"): give tips, then centre the closing question on the community coaching calls · moazzam/hayfa want creators on the calls · hayfaahmad. 2026-12-08
 - Not getting sales or views: ask them for their content so we can review/audit it · hayfaahmad. 2026-12-08
 
+- Retainer requests: say we do offer retainers, but only to creators who are proven to perform and hit certain criteria; no promises beyond that · hayfaahmad. 2026-12-08
+- Commission-vs-retainer pushback: explain the upside (ad spend behind performing videos, coaching calls, content help) AND that we care about creators beyond a free sample and invest in their long-term growth · hayfaahmad. 2026-12-08
+
 ## Content support
 - Content support is only for the brand this community is for. Never ask a creator "which brand"; ask for the video link instead · the community is one brand, so the brand question is pointless · hayfaahmad. 2026-12-08
 - If the link they send is another brand's video, give a little support, then use it to steer them to content for the community's own product · keeps help useful but on-brand · hayfaahmad. 2026-12-08
