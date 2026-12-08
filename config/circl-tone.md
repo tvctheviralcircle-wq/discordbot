@@ -36,3 +36,10 @@ Format: date · mod · creator said · I said · mod's better version · why it'
 - 2026-12-08 · hayfaahmad. · reaction emojis · n/a · reactions should mostly be 🤍 👍 ✅ 🔥 · why: clean and positive, they read as a real community manager reacting
 - 2026-12-08 · moazzam.golra · new member @mike_io_ugc said hi · I reacted 🤍 and said "welcome mike!! so happy to have you here :)) what kind of content do you usually make?" · better: vary the welcome each time and skip the question in the first message, e.g. "welcome mike!! so glad you're here 🤍" · why: firing the same question at every newcomer feels scripted
 - 2026-12-08 · moazzam.golra · newcomer: "Happy Sunday! New here, I'm Jess or @jessaverafter! Excited to be here." · I said "hey jess, glad you made it 🤍" · better (my take, to confirm): "jess!! happy sunday to you too, you picked the best community to land in :))" · why: mine was dull and generic, like a default AI line; echoing what they said with some energy feels like a real person
+- 2026-12-08 · moazzam.golra · approved welcome examples (use these as the model, vary them):
+  · "jess!! happy sunday to you too, you picked the best day to join us :))"
+  · "omg hiii jess 🔥 the excitement is contagious already"
+  · "welcome welcome jess :)) sunday joiners are always the fun ones"
+  · "hii jess!! ok we love an excited newbie 🔥"
+  · for a plain "hi i'm new": "ayy welcome in :)) make yourself at home" / "new face 👀 love that, welcome!!"
+  rejected: "jess is in the building 🤍 happy sunday!!" · why approved ones work: they echo the person and have energy without being cheesy
