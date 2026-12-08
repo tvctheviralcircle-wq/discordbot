@@ -1,6 +1,7 @@
 {
   "name": "Circl creator chat (testing)",
-  "discord_server_id": "UNCONFIRMED - check once the bot token works",
+  "discord_server_name": "eComTikZon Virtual Office",
+  "discord_server_id": "1149443892937244722",
   "server_rule": "Separate from Pharmlitalia. Never post Circl replies or flags in Pharmlitalia channels, or Pharmlitalia content here.",
   "channels": {
     "mod": "1579961668643848283",
