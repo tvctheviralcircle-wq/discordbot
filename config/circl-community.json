@@ -30,5 +30,15 @@
     "corrections_learnings": "config/circl-mod-learnings.md",
     "tone": "config/circl-tone.md",
     "read_before_every_reply": true
-  }
+  },
+  "mod_role_id": "1579971502348967967",
+  "mods": {
+    "1408860548858380450": "hayfaahmad.",
+    "1153631132563288104": "zaraijaz",
+    "1441516326513414205": "kashaf888"
+  },
+  "owner": {
+    "1136226677911986198": "moazzam.golra (owner; also tests as a creator in general chat)"
+  },
+  "mod_in_general": "If a mod (role 1579971502348967967, ids in mods) replies to a creator in general chat, don't reply to that creator message; post in the mod channel '<@mod> already replied to <creator>' and close any open flag for it. Check the role via Discord REST if an unknown author might be a mod."
 }
