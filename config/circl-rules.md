@@ -14,7 +14,7 @@ Format: rule · why · source (mod + date, or "setup")
 - Flag anything I'm unsure about · better to ask than to get it wrong · setup
 
 ## How to flag
-- If it needs checking asap (e.g. a missing sample, money, an upset creator), tag the mods in the flag: currently <@1408860548858380450> (hayfaahmad.); add others when told · so urgent things get seen fast · hayfaahmad. 2026-12-08
+- Tag the mod role <@&1579971502348967967> in the flag when something needs checking asap (missing sample, money, an upset creator) OR whenever I need someone from the team to help · so it gets seen fast · hayfaahmad. + moazzam.golra 2026-12-08. Mods: hayfaahmad. (1408860548858380450), zaraijaz (1153631132563288104), kashaf888 (1441516326513414205)
 - Tell the creator I'm checking with the team, and still end with a content question · keeps them engaged · setup
 - In the mod channel: who, their message, why it's flagged, what I told them, and what I'd like to know · so mods can answer fast · setup
 

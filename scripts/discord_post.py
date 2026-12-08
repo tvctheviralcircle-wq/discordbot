@@ -7,7 +7,7 @@ ALLOWED = {"1532483951007105240", "1533830710937256087", "1534655536602026164", 
 ch, textfile, files = sys.argv[1], sys.argv[2], sys.argv[3:]
 assert ch in ALLOWED, "not a Pharmlitalia channel"
 tok = dict(l.strip().split("=", 1) for l in open(os.path.expanduser("~/.claude/channels/discord/.env")) if "=" in l)["DISCORD_BOT_TOKEN"]
-payload = {"content": open(textfile, encoding="utf-8").read(), "allowed_mentions": {"parse": ["everyone", "users"]}}
+payload = {"content": open(textfile, encoding="utf-8").read(), "allowed_mentions": {"parse": ["everyone", "users", "roles"]}}
 cfg = f'header = "Authorization: Bot {tok}"\n'
 cmd = ["curl", "-sS", "-K", "-", "-X", "POST", f"https://discord.com/api/v10/channels/{ch}/messages", "--form-string", "payload_json=" + json.dumps(payload)]
 for i, f in enumerate(files): cmd += ["-F", f"files[{i}]=@{f}"]
