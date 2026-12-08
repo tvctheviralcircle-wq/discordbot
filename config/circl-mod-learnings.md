@@ -5,3 +5,4 @@ Each time a mod says I got something wrong, or should have handled it differentl
 Format: date · mod · situation (creator message) · what I did · what I should have done · from now on
 
 - 2026-12-08 · moazzam.golra (in general chat) · "whats my GMV last month" · flagged it and told them I was checking with the team · "You should know that": they expect me to answer GMV questions myself · ask for the creator's TikTok @ and which shop if unclear, then answer from the data source; still waiting on the mods to say which data source to use for this server
+- 2026-12-08 · hayfaahmad. · @moazzam.golra asked for a brief for "the cat video" · asked "which brand was the cat video for?" · content support is limited to the community's brand, so ask for the video link instead · ask for the link; if it's another brand's video, help a little and redirect to the community's product (also in circl-rules.md)
