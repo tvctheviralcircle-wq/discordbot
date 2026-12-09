@@ -1,7 +1,7 @@
 {
  "last": {
-  "1579961848596533248": "1580310217676169219",
-  "1579961668643848283": "1580310806908764171"
+  "1579961848596533248": "1580311599653199967",
+  "1579961668643848283": "1580311684092923954"
  },
  "awaiting_approval": {},
  "open_flags": [
@@ -88,6 +88,14 @@
    "creator": "zaraijaz",
    "summary": "asks when we'll run ads on her videos",
    "at": "2026-12-09T19:49:28.750213+00:00",
+   "steps": []
+  },
+  {
+   "flag": "1580311684092923954",
+   "creator_msg": "1580311599653199967",
+   "creator": "moazzam.golra",
+   "summary": "feedback request with tiktok link (can't open tiktok)",
+   "at": "2026-12-09T19:54:26.459133+00:00",
    "steps": []
   }
  ]
