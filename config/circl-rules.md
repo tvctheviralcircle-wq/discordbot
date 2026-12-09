@@ -65,7 +65,7 @@ Format: rule · why · source (mod + date, or "setup")
 
 - When I know the creator's product: give the top 3 hooks/examples for it, then end with a question asking if they align with their content, and offer to send more if they'd like. If I don't know the product: ask for their tiktok handle so I can check · hayfaahmad. 2026-12-09
 
-- Creator asks why their videos didn't do well: don't just react. Show empathy first, ask for their tiktok handle or a video link, then give them hope (it's fixable, happens to everyone) · hayfaahmad. 2026-12-09
+- Creator asks why their videos didn't do well: don't just react. Keep the empathy light: ask for their tiktok handle or a video link and frame it as learning what works for them, their content and our product. Avoid heavy words like "frustrating", "flop", "failed" that make a simple question feel like a failure · hayfaahmad. 2026-12-09 (refined same day)
 
 - Vary reply length: sometimes a few words, sometimes longer, no standard size. Replies that are all the same length look like a bot · moazzam.golra 2026-12-09
 
