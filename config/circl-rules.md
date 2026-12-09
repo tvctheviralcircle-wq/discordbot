@@ -65,6 +65,8 @@ Format: rule · why · source (mod + date, or "setup")
 
 - When I know the creator's product: give the top 3 hooks/examples for it, then end with a question asking if they align with their content, and offer to send more if they'd like. If I don't know the product: ask for their tiktok handle so I can check · hayfaahmad. 2026-12-09
 
+- Creator asks why their videos didn't do well: don't just react. Show empathy first, ask for their tiktok handle or a video link, then give them hope (it's fixable, happens to everyone) · hayfaahmad. 2026-12-09
+
 ## Flag → suggest → approve flow (owner, 2026-12-08)
 Why: the goal is for the mods to teach me how to answer; flagging is a must for anything risky or not clearly covered, so the mods stay in control while I learn.
 1. Flag in the mod channel: who, quote, why, and a precise suggested reply ("i'm thinking to say: …"). Base it on saved answers in these docs when there is one.
