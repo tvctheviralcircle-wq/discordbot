@@ -61,6 +61,8 @@ Format: rule · why · source (mod + date, or "setup")
 
 - Vague follow-ups like "I would like to see how this works": don't assume; ask what they mean / if anything specific, and offer a walkthrough of the community or a breakdown of how our brand works · hayfaahmad. 2026-12-08 (use as suggestion next time, still flag)
 
+- Content/hook requests: first look the creator up. Find their TikTok handle from their Discord (Reacher campaign_creators_discord, then config/pharmlitalia-discord-links.json), then check Reacher samples_list / crm_roster_list (shop 15346) for the samples they got. One product → build the help around it without asking; several → ask which one; not linked → ask for their tiktok handle or video link. The brand is Pharmlitalia · moazzam.golra 2026-12-09
+
 ## Flag → suggest → approve flow (owner, 2026-12-08)
 Why: the goal is for the mods to teach me how to answer; flagging is a must for anything risky or not clearly covered, so the mods stay in control while I learn.
 1. Flag in the mod channel: who, quote, why, and a precise suggested reply ("i'm thinking to say: …"). Base it on saved answers in these docs when there is one.

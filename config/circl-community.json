@@ -40,5 +40,7 @@
   "owner": {
     "1136226677911986198": "moazzam.golra (owner; also tests as a creator in general chat)"
   },
-  "mod_in_general": "If a mod (role 1579971502348967967, ids in mods) replies to a creator in general chat, don't reply to that creator message; post in the mod channel '<@mod> already replied to <creator>' and close any open flag for it. Check the role via Discord REST if an unknown author might be a mod."
+  "mod_in_general": "If a mod (role 1579971502348967967, ids in mods) replies to a creator in general chat, don't reply to that creator message; post in the mod channel '<@mod> already replied to <creator>' and close any open flag for it. Check the role via Discord REST if an unknown author might be a mod.",
+  "brand": "Pharmlitalia (this Circl test community is Pharmlitalia's; CRM = Reacher shop 15346)",
+  "crm_lookup": "TikTok handle from Discord: Reacher campaign_creators_discord (shop 15346; empty today), else config/pharmlitalia-discord-links.json (static Cruva export, read-only reference). Then Reacher samples_list / crm_roster_list by creator_handle for their products."
 }
