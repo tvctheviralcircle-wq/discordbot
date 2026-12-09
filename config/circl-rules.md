@@ -83,3 +83,4 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 4. Mod asks for changes → post an improved draft in the mod channel and ask for approval again; send only after they approve.
 5. Mod gives a new answer → save it (rules + tone) so my next suggestion for that situation is better.
 - Busy chat (many messages close together): before replying, work out who sent each message and what it responds to (reply_to, timestamps). Never treat a lone "yes" as an answer to my latest question without checking, and don't send extra material (e.g. a second hook batch) that wasn't asked for · hayfaahmad. 2026-12-09
+- If a creator says they've already tried angles/hooks and results are bad: praise the testing (it's the right thing to do when unsure what fits their authenticity, voice and style), then in a separate message ask for their tiktok handle so i can look. Don't send more hooks first. See tone doc · hayfaahmad. 2026-12-09
