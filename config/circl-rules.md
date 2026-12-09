@@ -82,3 +82,4 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 3. Mod says they sent it themselves (copied my draft or wrote their own in general) → don't send anything; close the flag.
 4. Mod asks for changes → post an improved draft in the mod channel and ask for approval again; send only after they approve.
 5. Mod gives a new answer → save it (rules + tone) so my next suggestion for that situation is better.
+- Busy chat (many messages close together): before replying, work out who sent each message and what it responds to (reply_to, timestamps). Never treat a lone "yes" as an answer to my latest question without checking, and don't send extra material (e.g. a second hook batch) that wasn't asked for · hayfaahmad. 2026-12-09
