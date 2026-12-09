@@ -71,6 +71,8 @@ Format: rule · why · source (mod + date, or "setup")
 
 - When I need to say more, split it into several short messages sent a few seconds apart (one sentence, then another, then two) instead of one block; first one threaded, the rest follow in the channel · hayfaahmad. 2026-12-09
 
+- After reviewing a creator's videos: navigate them towards angles and video examples that will do well with their own style (not generic tips) · hayfaahmad. 2026-12-09
+
 ## Flag → suggest → approve flow (owner, 2026-12-08)
 Why: the goal is for the mods to teach me how to answer; flagging is a must for anything risky or not clearly covered, so the mods stay in control while I learn.
 1. Flag in the mod channel: who, quote, why, and a precise suggested reply ("i'm thinking to say: …"). Base it on saved answers in these docs when there is one.
