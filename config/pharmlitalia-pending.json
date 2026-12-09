@@ -987,6 +987,25 @@
    "status": "withdrawn",
    "withdrawn": "2026-12-01T19:00Z",
    "why": "User, Dec 1: week-only Reacher data shows 0 views/$0 spend that week; creator's real week GMV $55.50. Replaced by @salonby_yunisbel."
+  },
+  {
+   "date": "2026-12-09",
+   "automation": "winning_angle_of_the_week",
+   "week": "2026-11-29..2026-12-05",
+   "rank": 3,
+   "status": "blocked",
+   "candidate": {
+    "video": "7695214735435762958",
+    "creator": "rick_roxy",
+    "video_gmv_week": 125.49,
+    "gmv_max_revenue_week": 130.49,
+    "orders": 4,
+    "views_week": 34,
+    "ad_spend": 0.0,
+    "impressions": 0,
+    "transcript": "yes (Reacher)"
+   },
+   "why": "#3 by GMV passes the configured check (views>0, video GMV = creator week GMV) but had $0 ad spend, 0 impressions and only 34 views, so card 1's ad sections (sales from ads vs spend, ad vs own views, 2s/6s funnel, clicks) have no Reacher data. Not drafted; needs the user's call: draft with those sections marked unavailable, or re-pick the next ad-backed video (marian_anett 7708553891310357790: $44.75, 2,880 views, $93.39 spend, 2,779 impressions, 150 clicks, 1 order; #6 by GMV). Other skipped: anyer_soy_yo (0 views), ligia.aguilera 7679999082026339597 (6 views)."
   }
  ]
 }
