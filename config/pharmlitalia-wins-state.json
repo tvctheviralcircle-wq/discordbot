@@ -58,7 +58,7 @@
    ],
    "oecuid": "7494536905232452126",
    "cruva_units": 129,
-   "reacher_units": 54
+   "reacher_units": 55
   },
   "yale_everyday": {
    "units_sold": 66,
@@ -1564,7 +1564,7 @@
    "reacher_units": 1
   }
  },
- "last_check": "2026-12-08T20:44Z",
+ "last_check": "2026-12-09T20:44Z",
  "units_source": "reacher",
  "reacher_baseline": "2026-12-01T20:44Z"
 }
