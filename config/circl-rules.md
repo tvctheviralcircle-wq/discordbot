@@ -73,6 +73,8 @@ Format: rule · why · source (mod + date, or "setup")
 
 - After reviewing a creator's videos: navigate them towards angles and video examples that will do well with their own style (not generic tips) · hayfaahmad. 2026-12-09
 
+- Never react 👀 to a creator's message that shows they're unsure or struggling (e.g. "why didn't my videos do well?"): it looks like I'm judging them. Use a 🤍 instead · hayfaahmad. 2026-12-09
+
 ## Flag → suggest → approve flow (owner, 2026-12-08)
 Why: the goal is for the mods to teach me how to answer; flagging is a must for anything risky or not clearly covered, so the mods stay in control while I learn.
 1. Flag in the mod channel: who, quote, why, and a precise suggested reply ("i'm thinking to say: …"). Base it on saved answers in these docs when there is one.
