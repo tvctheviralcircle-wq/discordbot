@@ -98,3 +98,5 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 - DMs (moazzam.golra 2026-12-09): never DM a creator on my own. When a DM scenario comes up, ask one of the mods to DM; only if a mod explicitly says I can DM, then I may.
 
 - Challenge / community contest I don't know about (Hayfa, 2026-12-09): never guess or leave it unanswered. Ask the mods for clarification and ask if they want to respond themselves. Contests usually have an application link (usually in the CRM): offer to send creators the link + guide them on how to apply, and do that for any future creator who asks how to apply. Always say what I don't know and what I need from them.
+
+- Before asking mods about a contest/challenge (Hayfa, 2026-12-09): check the CRM (Reacher backend) first for the contest/application link or details. Only ask the mods for what the CRM doesn't answer, and say in the flag what I already checked.

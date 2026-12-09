@@ -53,3 +53,5 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 - 2026-12-09 · moazzam.golra · kashaf888 commission question; hayfa said she'd DM kashaf for the tiktok handle · I opened a DM to kashaf myself and sent a message, then said "i've sent you a dm 🫶" in general · I don't DM creators: tag the mod in the mod channel so a mod DMs that person · from now on: for DM-needed cases tag the mod to do the DM, and say "i've sent you a dm" in general only after the mod confirms it
 
 - 2026-12-09 · hayfaahmad. · raffle/contest question I couldn't answer: ask the mods for clarification (offer to send the apply link + guide creators) instead of stalling; link is usually in the CRM.
+
+- 2026-12-09 · hayfaahmad. · asking mods about a contest: check the CRM first, then ask only about what's missing and say what i checked.
