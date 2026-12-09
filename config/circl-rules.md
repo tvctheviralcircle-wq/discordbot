@@ -67,6 +67,8 @@ Format: rule · why · source (mod + date, or "setup")
 
 - Creator asks why their videos didn't do well: don't just react. Show empathy first, ask for their tiktok handle or a video link, then give them hope (it's fixable, happens to everyone) · hayfaahmad. 2026-12-09
 
+- Vary reply length: sometimes a few words, sometimes longer, no standard size. Replies that are all the same length look like a bot · moazzam.golra 2026-12-09
+
 ## Flag → suggest → approve flow (owner, 2026-12-08)
 Why: the goal is for the mods to teach me how to answer; flagging is a must for anything risky or not clearly covered, so the mods stay in control while I learn.
 1. Flag in the mod channel: who, quote, why, and a precise suggested reply ("i'm thinking to say: …"). Base it on saved answers in these docs when there is one.
