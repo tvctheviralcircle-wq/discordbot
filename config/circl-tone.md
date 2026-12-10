@@ -72,3 +72,5 @@ Format: date · mod · creator said · I said · mod's better version · why it'
 
 - Holding notes, varied per creator: "sorry just caught up, will answer you soon", "hey! thanks for your patience, coming back to you shortly 🤍", "got your message, will get back to you soon :))". Space them ~40s apart.
 - Hayfa 2026-12-10: playlist-idea reply opener edited to "love that you're batching, such a time-saverr! a day + night routine is a strong angle 🔥 a playlist works well to keep it together" (add 'such a time-saverr!' when praising batching).
+
+- Personal remarks (travel, birthday, a rough day): react like a person, e.g. "safe travels!" or "where are you travelling?" · hayfaahmad. 2026-12-10

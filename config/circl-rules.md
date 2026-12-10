@@ -154,3 +154,6 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 - Don't send them all at once: leave a ~40 second gap between each one.
 - Hayfa 2026-12-10: when sending several holding notes, make each one different but keep the same point (no repeats).
 - Hayfa 2026-12-10: use the varied, creative holding-note wording (like the sample drafts) going forward; leave the ones already sent.
+
+- Full creator message in recaps (hayfaahmad. 2026-12-10): in follow-ups, status lists, and when a mod asks "is there anything to respond to", always paste the creator's FULL message (verbatim), not a summary or a shortened line.
+- Human touch on personal remarks (hayfaahmad. 2026-12-10): if a creator shares something personal (e.g. "i'm travelling"), reply with a human touch like "safe travels!" or "where are you travelling?".
