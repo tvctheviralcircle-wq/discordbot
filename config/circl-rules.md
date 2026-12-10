@@ -201,3 +201,7 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 - Don't ask the brand for boosting rules (view threshold, watch time). It's either boosted or not, GMV Max is in control, not us.
 - Explain how GMV Max works to the creator (hayfa's approved wording): "gmv max works by looking at how videos perform organically, including their views and content quality, to help identify which videos have the potential to do well. once your video is added to our gmv max campaign, tiktok automatically decides which videos to push, when to promote them and who to show them to. this is all handled by tiktok, so it's not something we manually control. the more videos we have, the more chances we have to find what works best and get your content in front of more people, giving u more opportunities to drive sales and earn commission :))"
 - Practice-only: the "5k views" threshold from the Nuvo roleplay is not a real fact.
+
+## 2026-12-10 · hayfaahmad. · process when the brand says "it's TikTok / GMV Max decides"
+- Once the brand says the decision is TikTok's (GMV Max), show them the exact message I plan to send the creator, get their approval, then send it.
+- Tell the brand I'll respond like this in future for the same kind of question (so they know what's going out).
