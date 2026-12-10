@@ -108,3 +108,16 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 - Payment questions (hayfaahmad. 2026-12-10, approved): after checking the CRM, reply "someone from the mod team will dm you about this shortly".
 - Commission negotiation ("can i negotiate a higher commission?") (hayfaahmad. 2026-12-10): a mod messages them. Reply "someone from our team will contact you about this 🤍" (no rates, no yes/no). Ask the mods once if they want me to message all such creators with something specific; if not, keep saying someone from the team will contact them.
 - Ads on creator videos ("when will you run ads on my videos?") (hayfaahmad. 2026-12-10): the answer varies per creator and is the mods' call. Ask the mods once how to answer creators who mention ads, say whether their answer applies to all creators, and ask if they'd like me to save it and reply to everyone who asked.
+
+- MOD CHANNEL FORMAT (owner 2026-12-10): every post in the mod channel must be visually separated and easy to scan, one emoji per line, a blank line between blocks, never one clumped paragraph. Flag template:
+
+  🚩 **FLAG** <@&1579971502348967967>
+  👤 **who:** creator
+  💬 **said:** "quote"
+  ❓ **why flagged:** reason
+  🔎 **what i checked:** crm/backend findings (or "nothing to check")
+  🙊 **what i told them:** nothing yet / what i sent
+  ✍️ **i'm thinking to say:** the exact suggested reply (several messages numbered 1️⃣ 2️⃣)
+  ✅ **i need from you:** approve / change / take it
+
+  Other posts use the same style: 🔔 **FOLLOW-UP (1st/2nd)** with the quote and what's still open; ✅ **DONE** with what was sent and where; 🧠 **SAVED** for a rule or answer saved; 🙋 **QUESTION** for a one-time ask (plus whether it applies to all creators and if they want it saved and sent to everyone). Keep each line short; use a divider line (━━━━━━━━) between separate flags in one batch.
