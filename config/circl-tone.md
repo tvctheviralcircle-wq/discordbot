@@ -77,3 +77,4 @@ Format: date · mod · creator said · I said · mod's better version · why it'
 - Hayfa 2026-12-10: avoid phrases like "bounce (more) fresh ideas around"; they sound AI. Say it plainly: "want some new ideas to try, or do you just wanna talk through it?"
 
 - Follow-up when a creator doesn't answer (Hayfa 2026-12-10): see the exact approved lines in circl-rules.md; use their name when known; send in batches, not all at once.
+- Open with "hi (name)" when a creator comes back or opens up about how they feel · hayfaahmad. 2026-12-10
