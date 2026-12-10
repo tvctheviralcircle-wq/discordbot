@@ -81,3 +81,4 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 - 2026-12-10 · Hayfa · my "anything to respond" list summarised creators' messages · paste the full creator message every time (also in follow-ups).
 - 2026-12-10 · Hayfa · my burnout draft said "would it help more to bounce some fresh ideas around" · sounds AI; use plain wording ("want some new ideas to try").
 - 2026-12-10 · hayfaahmad. · welcomes to Eve, Lyss and Sharana · I sent everyone's first message, then everyone's second, and reused 🤍/😊/:)) a lot with similar structure · finish one person's messages before the next, and vary emojis and shape per person so it doesn't look automated
+- 2026-12-10 · hayfaahmad. · roleplay: i wrote "they're sampling more than 1 product" to the mods · mods/brand are who i'm talking to, so say "you're sampling" / "you guys" · don't talk about the brand in third person when addressing it
