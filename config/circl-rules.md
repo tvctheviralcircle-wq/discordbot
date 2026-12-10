@@ -166,3 +166,4 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
   • video link: add a pinch of excitement; options posted for Hayfa to pick
 - Names in follow-ups (hayfaahmad. 2026-12-10): not in every message; use the creator's name only where it adds a pinch of personalisation.
 - Greeting by name (hayfaahmad. 2026-12-10): if someone comes back to the chat, or texts about how they feel, greet them with "hi (name)".
+- Ads questions flow (hayfaahmad. 2026-12-10): (1) when a creator asks about ads, I confirm with them whether they mean ads on their TikTok videos or on trybe/meta videos. (2) Always confirm with the brand (the mods) that they'd like me to go ahead and ask the creator that, because the brand may only run one platform or more than two. (3) Get the mods' response on ads, then ask them if they'd like me to add it to my memory.
