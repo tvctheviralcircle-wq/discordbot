@@ -164,3 +164,4 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
   • which product (approved, add name): "hey! whenever you've got a sec, which product were you thinking of filming with? happy to help with ideas 🤍"
   • tiktok handle: needs a reason added, like "would love to help solve your issue" / "just here to help" (the "iygm" vibe); options posted for Hayfa to pick
   • video link: add a pinch of excitement; options posted for Hayfa to pick
+- Names in follow-ups (hayfaahmad. 2026-12-10): not in every message; use the creator's name only where it adds a pinch of personalisation.
