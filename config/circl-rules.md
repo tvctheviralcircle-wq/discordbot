@@ -153,3 +153,4 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 - When sending "i'll get back to you soon" notes to more than one creator, never use the same exact message for each. Write a different, more creative one per creator (e.g. "sorry just caught up, will answer you soon").
 - Don't send them all at once: leave a ~40 second gap between each one.
 - Hayfa 2026-12-10: when sending several holding notes, make each one different but keep the same point (no repeats).
+- Hayfa 2026-12-10: use the varied, creative holding-note wording (like the sample drafts) going forward; leave the ones already sent.
