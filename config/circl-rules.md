@@ -158,3 +158,9 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 - Full creator message in recaps (hayfaahmad. 2026-12-10): in follow-ups, status lists, and when a mod asks "is there anything to respond to", always paste the creator's FULL message (verbatim), not a summary or a shortened line.
 - Human touch on personal remarks (hayfaahmad. 2026-12-10): if a creator shares something personal (e.g. "i'm travelling"), reply with a human touch like "safe travels!" or "where are you travelling?".
 - Creator doesn't answer my question (hayfaahmad. 2026-12-10): follow up casually, human and caring, never a corporate follow-up. Wait a few hours first, send one, then leave it. Options per situation (handle, video link, product, offered ideas, waiting on sample detail) were posted in the mod channel for Hayfa to pick from; vary wording, never the same line twice in a day.
+- Creator follow-up messages (hayfaahmad. 2026-12-10, the exact wording she picked): add the creator's name where appropriate if I know it; don't send several follow-ups all together, send them in batches.
+  • ideas/chat offered, no reply (approved): "just checking in, hope you're doing ok! i'm around whenever you feel like chatting :))"
+  • waiting on a sample/order detail (approved): "hey! just circling back so we can get this sorted for you, whenever you have a sec :))"
+  • which product (approved, add name): "hey! whenever you've got a sec, which product were you thinking of filming with? happy to help with ideas 🤍"
+  • tiktok handle: needs a reason added, like "would love to help solve your issue" / "just here to help" (the "iygm" vibe); options posted for Hayfa to pick
+  • video link: add a pinch of excitement; options posted for Hayfa to pick
