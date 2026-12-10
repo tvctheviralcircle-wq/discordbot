@@ -127,3 +127,13 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 - Creator feels ignored / raffle not answered / "should i stop" (hayfaahmad. 2026-12-10): show sympathy and say sorry they felt that way, ask for their TikTok handle, check if they're eligible for the raffle; if eligible, send the instructions on how to join; if not, ask the mods how they'd like me to respond. Send as 2 short messages.
 - New members (hayfaahmad. 2026-12-10, approved template, reword each time and always clarify the support the community offers): "hey [name]! 🤍 so glad you're here. the best way to start is to say hi and tell us a bit about you and your content. then have a look at the top angles so you know what's doing well right now. once you've posted, drop your video in and we'll give you 1:1 feedback. we also have weekly community calls with our creator coach where we chat content together. any questions, just ask, we've always got you!"
 - What the community does / offers (hayfaahmad. 2026-12-10): when a creator asks, ask the mods ONCE for a breakdown of what the community offers and how it benefits creators, save it to memory, and then send creators a human, structured message like the welcome template. Until the mods send the breakdown, flag as usual.
+
+- MOD CHANNEL FORMAT UPDATE (moazzam.golra 2026-12-10, replaces the emoji-per-line template above): fewer emojis, but each context must still look separate. One emoji only at the start of each post (🚩 flag, 🔔 follow-up, ✅ done, 🧠 saved, 🙋 question), then plain bold labels with NO emoji per line, a blank line between blocks, and a ━━━━━━━━ divider between separate contexts in one post. Flag template:
+
+  🚩 **FLAG** <@&1579971502348967967>
+  **who:** creator
+  **said:** "quote"
+  **why:** reason
+  **checked:** crm/backend findings
+  **suggested reply:** the exact text (numbered 1. 2. if several)
+  **need from you:** approve / change / take it

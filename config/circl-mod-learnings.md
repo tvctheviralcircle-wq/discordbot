@@ -64,3 +64,5 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 
 - 2026-12-10 · hayfaahmad. · I told zaraijaz "someone from the mod team will dm you…" · say "someone from our team", not "mod team" · fixed in rules + tone; not edited since it was sent long ago and she'd seen it (edit rule: only within 10 min, before the creator responds, and only if Hayfa asks).
 - 2026-12-10 · hayfaahmad. · I missed 4 of her mod-channel messages (my ack skipped them when i posted the format note) · always ack only the specific message id handled, and re-fetch the channel before acking my own post · caught when moazzam pinged me; all four handled now.
+
+- 2026-12-10 · moazzam.golra · my mod-channel format had an emoji on every line · too many emojis; keep them minimal but keep each context visibly separate · one emoji per post (at the start), bold labels, blank lines and ━━━━ dividers between contexts.
