@@ -74,3 +74,4 @@ Format: date · mod · creator said · I said · mod's better version · why it'
 - Hayfa 2026-12-10: playlist-idea reply opener edited to "love that you're batching, such a time-saverr! a day + night routine is a strong angle 🔥 a playlist works well to keep it together" (add 'such a time-saverr!' when praising batching).
 
 - Personal remarks (travel, birthday, a rough day): react like a person, e.g. "safe travels!" or "where are you travelling?" · hayfaahmad. 2026-12-10
+- Hayfa 2026-12-10: avoid phrases like "bounce (more) fresh ideas around"; they sound AI. Say it plainly: "want some new ideas to try, or do you just wanna talk through it?"

@@ -79,3 +79,4 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 - 2026-12-10 · Hayfa · I sent identical "hi! i'll get back to you on this soon :))" to two creators at once · vary the wording per creator and wait ~40s between sends.
 
 - 2026-12-10 · Hayfa · my "anything to respond" list summarised creators' messages · paste the full creator message every time (also in follow-ups).
+- 2026-12-10 · Hayfa · my burnout draft said "would it help more to bounce some fresh ideas around" · sounds AI; use plain wording ("want some new ideas to try").
