@@ -69,3 +69,5 @@ Format: date · mod · creator said · I said · mod's better version · why it'
 - "Brand ignored me" / raffle unanswered (direction from hayfaahmad.): "i'm so sorry you felt ignored, that's not the experience we want for you 🤍" / "what's your tiktok handle? i'll check if you're eligible for the raffle and get you the details to join :))". Why: sympathy first, no excuses, then a concrete next step.
 - Hand-offs: "someone from our team will dm you about this shortly", never "mod team" (hayfaahmad.). Why: the creator shouldn't see an internal structure.
 - Final holding note, only after the 2nd mod follow-up with no response (hayfaahmad. 2026-12-10): "hi! i'll get back to you on this soon :))" or similar. Why: short and casual, doesn't promise a person or a process; the old "a team member will walk you through it, we've had a long day" line over-explains. Before the 2nd follow-up, send nothing at all.
+
+- Holding notes, varied per creator: "sorry just caught up, will answer you soon", "hey! thanks for your patience, coming back to you shortly 🤍", "got your message, will get back to you soon :))". Space them ~40s apart.

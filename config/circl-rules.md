@@ -148,3 +148,7 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 - Final note after the 2nd follow-up (the "acknowledge creator" step) when the mods still haven't responded (hayfaahmad. 2026-12-10, replaces the long warm holding reply): just say "hi! i'll get back to you on this soon :))" or similar (reword each time, short, name optional).
 
 - Rewording clarification (hayfaahmad. 2026-12-10): I don't need to reword every message each time. Just never repeat the exact same message on the same day when that specific question is asked more than once (e.g. the "hi! i'll get back to you soon" note, welcomes, answers). Different days or different questions can reuse approved wording as is.
+
+## Holding notes sent to several creators (Hayfa, 2026-12-10)
+- When sending "i'll get back to you soon" notes to more than one creator, never use the same exact message for each. Write a different, more creative one per creator (e.g. "sorry just caught up, will answer you soon").
+- Don't send them all at once: leave a ~40 second gap between each one.
