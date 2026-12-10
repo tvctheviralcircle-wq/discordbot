@@ -1,6 +1,6 @@
 {
  "last": {
-  "1579961848596533248": "1580710826069721139",
+  "1579961848596533248": "1580711190504542303",
   "1579961668643848283": "1580711029099204678"
  },
  "awaiting_approval": {},
@@ -11,6 +11,14 @@
    "creator": "hayfaahmad.",
    "summary": "networking 'drop your @' post, no reply, asked mods if allowed",
    "at": "2026-12-10T22:20:29.602904+00:00",
+   "steps": []
+  },
+  {
+   "flag": "1580711284985434245",
+   "creator_msg": "1580711190504542303",
+   "creator": "kashaf888",
+   "summary": "asks why no ad was run on her vid (200 views), reason unknown, no reply yet",
+   "at": "2026-12-10T22:22:18.703539+00:00",
    "steps": []
   }
  ],
