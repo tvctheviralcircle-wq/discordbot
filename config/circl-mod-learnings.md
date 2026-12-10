@@ -61,3 +61,6 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 - 2026-12-10 · hayfaahmad. · answered my batch of flags (payment, community calls, ads, commission negotiation) · new rule: for one-time asks, also ask the mods whether to save the answer to memory and reply to ALL creators who asked the same · done for these: calls info saved and sent to zaraijaz; payment + commission replies sent; ads question asked to the mods.
 
 - 2026-12-10 · owner · mod channel posts were clumped paragraphs · mods need to see at a glance what's going on: use the emoji-labelled, separated format (flag/follow-up/done/saved/question) in circl-rules.md for every mod-channel post.
+
+- 2026-12-10 · hayfaahmad. · I told zaraijaz "someone from the mod team will dm you…" · say "someone from our team", not "mod team" · fixed in rules + tone; not edited since it was sent long ago and she'd seen it (edit rule: only within 10 min, before the creator responds, and only if Hayfa asks).
+- 2026-12-10 · hayfaahmad. · I missed 4 of her mod-channel messages (my ack skipped them when i posted the format note) · always ack only the specific message id handled, and re-fetch the channel before acking my own post · caught when moazzam pinged me; all four handled now.
