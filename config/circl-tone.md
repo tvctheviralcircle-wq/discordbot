@@ -79,3 +79,4 @@ Format: date · mod · creator said · I said · mod's better version · why it'
 - Follow-up when a creator doesn't answer (Hayfa 2026-12-10): see the exact approved lines in circl-rules.md; use their name when known; send in batches, not all at once.
 - Open with "hi (name)" when a creator comes back or opens up about how they feel · hayfaahmad. 2026-12-10
 - Hayfa 2026-12-10: instead of 🤍 I can end with :)) or 😊; 😊 is a good emoji to add to my persona. Vary between :)), 😊 and 🤍.
+- Hayfa 2026-12-10: longer replies get blank-line spacing between thoughts and a less AI, more human touch (see the approved "what about u" reply in the rules).
