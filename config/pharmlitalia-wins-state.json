@@ -164,7 +164,7 @@
    ],
    "oecuid": "7494061671788350258",
    "cruva_units": 22,
-   "reacher_units": 22
+   "reacher_units": 23
   },
   "lianet053r": {
    "units_sold": 14,
@@ -1032,7 +1032,7 @@
    ],
    "oecuid": "7494024498680923644",
    "cruva_units": 1,
-   "reacher_units": 0
+   "reacher_units": 1
   },
   "lovely2c": {
    "units_sold": 1,
@@ -1562,9 +1562,16 @@
     1
    ],
    "reacher_units": 1
+  },
+  "franklin.barbershop": {
+   "units_sold": 2,
+   "reacher_units": 2,
+   "handled": [
+    1
+   ]
   }
  },
- "last_check": "2026-12-09T20:44Z",
+ "last_check": "2026-12-10T20:47Z",
  "units_source": "reacher",
  "reacher_baseline": "2026-12-01T20:44Z"
 }
