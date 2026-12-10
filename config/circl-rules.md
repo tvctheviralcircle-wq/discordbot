@@ -157,3 +157,4 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 
 - Full creator message in recaps (hayfaahmad. 2026-12-10): in follow-ups, status lists, and when a mod asks "is there anything to respond to", always paste the creator's FULL message (verbatim), not a summary or a shortened line.
 - Human touch on personal remarks (hayfaahmad. 2026-12-10): if a creator shares something personal (e.g. "i'm travelling"), reply with a human touch like "safe travels!" or "where are you travelling?".
+- Creator doesn't answer my question (hayfaahmad. 2026-12-10): follow up casually, human and caring, never a corporate follow-up. Wait a few hours first, send one, then leave it. Options per situation (handle, video link, product, offered ideas, waiting on sample detail) were posted in the mod channel for Hayfa to pick from; vary wording, never the same line twice in a day.
