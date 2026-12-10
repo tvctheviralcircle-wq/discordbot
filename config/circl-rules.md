@@ -137,3 +137,5 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
   **checked:** crm/backend findings
   **suggested reply:** the exact text (numbered 1. 2. if several)
   **need from you:** approve / change / take it
+
+- MOD CHANNEL FORMAT (owner 2026-12-10, final, replaces the minimal-emoji update): the emoji-labelled format was fine. Use the emoji-per-line flag template (🚩 FLAG, 👤 who, 💬 said, ❓ why flagged, 🔎 what i checked, 🙊 what i told them, ✍️ i'm thinking to say, ✅ i need from you) and the 🔔 / ✅ / 🧠 / 🙋 post types, with blank lines between blocks and a ━━━━━━━━ divider between separate contexts.

@@ -66,3 +66,5 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 - 2026-12-10 · hayfaahmad. · I missed 4 of her mod-channel messages (my ack skipped them when i posted the format note) · always ack only the specific message id handled, and re-fetch the channel before acking my own post · caught when moazzam pinged me; all four handled now.
 
 - 2026-12-10 · moazzam.golra · my mod-channel format had an emoji on every line · too many emojis; keep them minimal but keep each context visibly separate · one emoji per post (at the start), bold labels, blank lines and ━━━━ dividers between contexts.
+
+- 2026-12-10 · owner · after moazzam said "too many emojis" · owner said the emojis were fine · back to the emoji-per-line format (rules file, final entry), dividers kept.
