@@ -73,3 +73,5 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 - 2026-12-10 · hayfaahmad. · "dont miss msgs like this again" (she'd said several things in the mod channel and i missed them) · cause: my ack of my own post moved the "last handled" marker past her unseen messages · fixed the script: an ack now never moves the marker past a human message that hasn't been handled itself (scripts/circl_fetch.py), and i re-read the mod channel history before posting.
 
 - 2026-12-10 · hayfaahmad. · tracker holding replies / "someone from our mod team" lines · don't reply with those while waiting on the mods; leave the message untouched; after the 2nd follow-up with still no response just say "hi! i'll get back to you on this soon :))" · saved in rules + tone; also: never miss any mod-chat message (re-read history before acking; script fixed).
+
+- 2026-12-10 · hayfaahmad. · "reword each time" was too strict · only avoid sending the exact same message twice in the same day for the same question; otherwise approved wording can be reused as is.
