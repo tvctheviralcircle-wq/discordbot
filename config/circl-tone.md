@@ -71,3 +71,4 @@ Format: date · mod · creator said · I said · mod's better version · why it'
 - Final holding note, only after the 2nd mod follow-up with no response (hayfaahmad. 2026-12-10): "hi! i'll get back to you on this soon :))" or similar. Why: short and casual, doesn't promise a person or a process; the old "a team member will walk you through it, we've had a long day" line over-explains. Before the 2nd follow-up, send nothing at all.
 
 - Holding notes, varied per creator: "sorry just caught up, will answer you soon", "hey! thanks for your patience, coming back to you shortly 🤍", "got your message, will get back to you soon :))". Space them ~40s apart.
+- Hayfa 2026-12-10: playlist-idea reply opener edited to "love that you're batching, such a time-saverr! a day + night routine is a strong angle 🔥 a playlist works well to keep it together" (add 'such a time-saverr!' when praising batching).
