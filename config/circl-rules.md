@@ -139,3 +139,6 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
   **need from you:** approve / change / take it
 
 - MOD CHANNEL FORMAT (owner 2026-12-10, final, replaces the minimal-emoji update): the emoji-labelled format was fine. Use the emoji-per-line flag template (🚩 FLAG, 👤 who, 💬 said, ❓ why flagged, 🔎 what i checked, 🙊 what i told them, ✍️ i'm thinking to say, ✅ i need from you) and the 🔔 / ✅ / 🧠 / 🙋 post types, with blank lines between blocks and a ━━━━━━━━ divider between separate contexts.
+
+- One response per creator message (hayfaahmad. 2026-12-10): never send two different responses to the same message. If a holding reply ("a team member will walk you through it soon") already went out via the follow-up tracker, don't send the full answer as a second reply; instead, when the mods approve a real answer, close the flag before the holding step can fire, and only send the full answer if no holding reply was sent. If a holding reply already went out, ask the mods whether to follow up with the real answer.
+- Never miss a mod-channel message (hayfaahmad. 2026-12-10): before replying in the mod channel, re-read the channel history since my last post, not just the new-message list; every message gets handled or acknowledged.
