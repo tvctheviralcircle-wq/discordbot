@@ -1,7 +1,7 @@
 {
  "last": {
-  "1579961848596533248": "1580711190504542303",
-  "1579961668643848283": "1580720858861928653"
+  "1579961848596533248": "1580720957792845979",
+  "1579961668643848283": "1580721129109196852"
  },
  "awaiting_approval": {},
  "open_flags": [
@@ -19,6 +19,14 @@
    "creator": "kashaf888",
    "summary": "asks why no ad was run on her vid (200 views), reason unknown, no reply yet",
    "at": "2026-12-10T22:22:18.703539+00:00",
+   "steps": []
+  },
+  {
+   "flag": "1580721129109196852",
+   "creator_msg": "1580720957792845979",
+   "creator": "hayfaahmad.",
+   "summary": "shared tiktok video link after 3-sales win, needs mod-approved feedback",
+   "at": "2026-12-10T23:01:25.817563+00:00",
    "steps": []
   }
  ],
