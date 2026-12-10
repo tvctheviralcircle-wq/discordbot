@@ -57,3 +57,5 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 - 2026-12-09 · hayfaahmad. · asking mods about a contest: check the CRM first, then ask only about what's missing and say what i checked.
 
 - 2026-12-09 · moazzam.golra · video feedback request (his own TikTok link) · couldn't get a transcript, asked what to do · try the CRM transcript first; if none, ask mods for the transcript/their feedback; if they don't answer, analyse myself and draft for mod approval before sending (saved as a rule).
+
+- 2026-12-10 · hayfaahmad. · answered my batch of flags (payment, community calls, ads, commission negotiation) · new rule: for one-time asks, also ask the mods whether to save the answer to memory and reply to ALL creators who asked the same · done for these: calls info saved and sent to zaraijaz; payment + commission replies sent; ads question asked to the mods.
