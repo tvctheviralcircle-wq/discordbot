@@ -1,10 +1,19 @@
 {
  "last": {
-  "1579961848596533248": "1580694931742134385",
+  "1579961848596533248": "1580695891184980039",
   "1579961668643848283": "1580695700444807319"
  },
  "awaiting_approval": {},
- "open_flags": [],
+ "open_flags": [
+  {
+   "flag": "1580695969857544277",
+   "creator_msg": "1580695709945176176",
+   "creator": "hayfaahmad.",
+   "summary": "burnout / running out of creative juice after 10 days posting; needs reply approval + whether to offer coach chat",
+   "at": "2026-12-10T21:21:27.343541+00:00",
+   "steps": []
+  }
+ ],
  "handled": {
   "1579961668643848283": [],
   "1579961848596533248": []
