@@ -1,27 +1,10 @@
 {
  "last": {
-  "1579961848596533248": "1580327940095213609",
-  "1579961668643848283": "1580328684139712513"
+  "1579961848596533248": "1580596522037543085",
+  "1579961668643848283": "1580380150778830920"
  },
  "awaiting_approval": {},
  "open_flags": [
-  {
-   "flag": "1579978533755953294",
-   "creator_msg": "1579978302955986985",
-   "creator": "moazzam.golra",
-   "summary": "L7/10K GMV retainer claim; CRM shows L1, $1,564",
-   "at": "2026-12-08T21:50:47.356114+00:00",
-   "steps": [
-    {
-     "msg": "1580257803573010495",
-     "at": "2026-12-09T16:20:20.300897+00:00"
-    },
-    {
-     "msg": "1580328684139712513",
-     "at": "2026-12-09T21:01:59.608773+00:00"
-    }
-   ]
-  },
   {
    "flag": "1580298099316752547",
    "creator_msg": "1580297790242689025",
@@ -32,6 +15,10 @@
     {
      "msg": "1580328682290155720",
      "at": "2026-12-09T21:01:59.137863+00:00"
+    },
+    {
+     "msg": "1580596551804526593",
+     "at": "2026-12-10T14:46:24.437675+00:00"
     }
    ]
   },
@@ -41,7 +28,12 @@
    "creator": "zaraijaz",
    "summary": "asks what the community calls are (no saved details)",
    "at": "2026-12-09T19:03:27.642423+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1580596551804526593",
+     "at": "2026-12-10T14:46:24.170733+00:00"
+    }
+   ]
   },
   {
    "flag": "1580304632343961764",
@@ -49,7 +41,12 @@
    "creator": "hayfaahmad.",
    "summary": "commission question: needs a mod to DM for tiktok handle",
    "at": "2026-12-09T19:26:25.176194+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1580596551804526593",
+     "at": "2026-12-10T14:46:24.197434+00:00"
+    }
+   ]
   },
   {
    "flag": "1580305397879939214",
@@ -57,7 +54,12 @@
    "creator": "hayfaahmad.",
    "summary": "says the brand ignored her (complaint, no saved answer)",
    "at": "2026-12-09T19:29:27.640155+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1580596551804526593",
+     "at": "2026-12-10T14:46:24.230164+00:00"
+    }
+   ]
   },
   {
    "flag": "1580305399654125724",
@@ -65,7 +67,12 @@
    "creator": "moazzam.golra",
    "summary": "video sprint challenge cutoff question (2am pst?) no saved rules",
    "at": "2026-12-09T19:29:28.083481+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1580596551804526593",
+     "at": "2026-12-10T14:46:24.256861+00:00"
+    }
+   ]
   },
   {
    "flag": "1580305641229000765",
@@ -73,7 +80,12 @@
    "creator": "hayfaahmad.",
    "summary": "raffle entry not answered for 3 days + should i stop content (follow-up to 'ignored' complaint)",
    "at": "2026-12-09T19:30:25.688340+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1580596551804526593",
+     "at": "2026-12-10T14:46:24.289139+00:00"
+    }
+   ]
   },
   {
    "flag": "1580307450022727853",
@@ -81,7 +93,12 @@
    "creator": "zaraijaz",
    "summary": "asks when she'll get paid, feels ignored (backend: no payments, no campaign)",
    "at": "2026-12-09T19:37:37.035971+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1580596551804526593",
+     "at": "2026-12-10T14:46:24.314841+00:00"
+    }
+   ]
   },
   {
    "flag": "1580310434014175335",
@@ -89,7 +106,12 @@
    "creator": "kashaf888",
    "summary": "asks to negotiate higher commission",
    "at": "2026-12-09T19:49:28.730759+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1580596551804526593",
+     "at": "2026-12-10T14:46:24.342121+00:00"
+    }
+   ]
   },
   {
    "flag": "1580310435637235946",
@@ -97,7 +119,12 @@
    "creator": "zaraijaz",
    "summary": "asks when we'll run ads on her videos",
    "at": "2026-12-09T19:49:28.750213+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1580596551804526593",
+     "at": "2026-12-10T14:46:24.373238+00:00"
+    }
+   ]
   },
   {
    "flag": "1580311684092923954",
@@ -105,15 +132,12 @@
    "creator": "moazzam.golra",
    "summary": "feedback request with tiktok link (can't open tiktok)",
    "at": "2026-12-09T19:54:26.459133+00:00",
-   "steps": []
-  },
-  {
-   "flag": "1580328680482144450",
-   "creator_msg": "1580327940095213609",
-   "creator": "hayfaahmad.",
-   "summary": "hasn't received sample, asks what to do (no handle to check crm)",
-   "at": "2026-12-09T21:01:58.715157+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1580596551804526593",
+     "at": "2026-12-10T14:46:24.408675+00:00"
+    }
+   ]
   }
  ]
 }
