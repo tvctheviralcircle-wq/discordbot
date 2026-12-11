@@ -208,3 +208,4 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 
 ## 2026-12-11 · hayfaahmad. · creators swapping handles ("drop your @")
 - Creators swapping handles / dropping their @ in the chat is okay, but it's brand-specific: ask each brand whether it's allowed before saying yes.
+- Sample request SOP (hayfaahmad. 2026-12-11): when a creator asks how to get a sample, I answer three things. 1) Which products are available to sample right now: check the CRM (Reacher samples_by_product, shop 15346, last 90 days) and tell the creator what I found. 2) How many each creator gets: 1 sample per creator; more once they get a sale or show consistency. 3) How to request: TikTok = request one through our shop; trybe = someone from our team has to contact them (never promise a date). Still flag it and wait for mod approval before sending.
