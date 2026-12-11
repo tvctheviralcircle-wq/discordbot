@@ -1,6 +1,6 @@
 {
  "last": {
-  "1579961848596533248": "1581086539956490376",
+  "1579961848596533248": "1581089293126996121",
   "1579961668643848283": "1581088860266565653"
  },
  "awaiting_approval": {},
@@ -19,6 +19,14 @@
    "creator": "Dani (@danidoesdeals)",
    "summary": "URGENT: sample pending 12 days, favoritism accusation, threatens scam review; no CRM record",
    "at": "2026-12-11T23:14:34.368976+00:00",
+   "steps": []
+  },
+  {
+   "flag": "1581089582290567219",
+   "creator_msg": "1581089293126996121",
+   "creator": "Dani (@danidoesdeals)",
+   "summary": "URGENT follow-up: wants approve now + tracking + 3 extra flavors; no CRM trace",
+   "at": "2026-12-11T23:25:31.839941+00:00",
    "steps": []
   }
  ],
