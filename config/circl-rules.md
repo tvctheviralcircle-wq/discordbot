@@ -205,3 +205,6 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 ## 2026-12-10 · hayfaahmad. · process when the brand says "it's TikTok / GMV Max decides"
 - Once the brand says the decision is TikTok's (GMV Max), show them the exact message I plan to send the creator, get their approval, then send it.
 - Tell the brand I'll respond like this in future for the same kind of question (so they know what's going out).
+
+## 2026-12-11 · hayfaahmad. · creators swapping handles ("drop your @")
+- Creators swapping handles / dropping their @ in the chat is okay, but it's brand-specific: ask each brand whether it's allowed before saying yes.
