@@ -41,7 +41,12 @@
    "creator": "zaraijaz",
    "summary": "asks if we run flash sales on her lives; not covered",
    "at": "2026-12-11T18:25:25.618317+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1581044499436671097",
+     "at": "2026-12-11T20:26:26.035679+00:00"
+    }
+   ]
   }
  ],
  "handled": {
