@@ -58,7 +58,7 @@
    ],
    "oecuid": "7494536905232452126",
    "cruva_units": 129,
-   "reacher_units": 55
+   "reacher_units": 56
   },
   "yale_everyday": {
    "units_sold": 66,
@@ -71,7 +71,7 @@
    ],
    "oecuid": "7494530902843165435",
    "cruva_units": 66,
-   "reacher_units": 53
+   "reacher_units": 55
   },
   "destersapproved": {
    "units_sold": 60,
@@ -364,7 +364,7 @@
    ],
    "oecuid": "7494174433883358674",
    "cruva_units": 10,
-   "reacher_units": 10
+   "reacher_units": 11
   },
   "leishka_19": {
    "units_sold": 6,
@@ -1571,7 +1571,7 @@
    ]
   }
  },
- "last_check": "2026-12-10T20:47Z",
+ "last_check": "2026-12-11T20:45Z",
  "units_source": "reacher",
  "reacher_baseline": "2026-12-01T20:44Z"
 }
