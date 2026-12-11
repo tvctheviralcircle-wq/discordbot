@@ -1,7 +1,7 @@
 {
  "last": {
-  "1579961848596533248": "1581089293126996121",
-  "1579961668643848283": "1581092092501823549"
+  "1579961848596533248": "1581092275788841062",
+  "1579961668643848283": "1581092346437832897"
  },
  "awaiting_approval": {},
  "open_flags": [
@@ -11,6 +11,14 @@
    "creator": "Marcus (@marcusreviewsit)",
    "summary": "sample posting obligation + other brand's late commission",
    "at": "2026-12-11T22:35:29.428980+00:00",
+   "steps": []
+  },
+  {
+   "flag": "1581092346437832897",
+   "creator_msg": "1581092275788841062",
+   "creator": "Valeria (@vale.compra)",
+   "summary": "spanish: live hourly pay vs other group + shipping to puerto rico",
+   "at": "2026-12-11T23:36:30.901398+00:00",
    "steps": []
   }
  ],
