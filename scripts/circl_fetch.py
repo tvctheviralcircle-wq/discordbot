@@ -22,7 +22,7 @@ if sys.argv[1:2] == ["--ack"]:
         msgs = []
     new_last = last
     for m in msgs:
-        if m["author"].get("bot") or m["id"] in handled or int(m["id"]) <= int(last):
+        if m["author"]["id"] == "1565126862714175620" or m["id"] in handled or int(m["id"]) <= int(last):
             if int(m["id"]) > int(new_last): new_last = m["id"]
             continue
         break   # first unacked human message stops the watermark
@@ -38,7 +38,7 @@ for name, ch in CH.items():
     msgs = json.loads(out)
     if isinstance(msgs, dict): print(json.dumps({"channel": name, "error": msgs})); continue
     for m in sorted(msgs, key=lambda m: int(m["id"])):
-        if m["author"].get("bot") or m["id"] in st.get("handled", {}).get(ch, []): continue
+        if m["author"]["id"] == "1565126862714175620" or m["id"] in st.get("handled", {}).get(ch, []): continue
         print(json.dumps({"channel": name, "channel_id": ch, "id": m["id"], "ts": m["timestamp"], "author": m["author"]["username"],
                           "author_id": m["author"]["id"], "content": m["content"], "reply_to": (m.get("referenced_message") or {}).get("id"),
                           "attachments": len(m.get("attachments", []))}, ensure_ascii=False))
