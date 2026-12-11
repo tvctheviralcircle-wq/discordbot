@@ -28,7 +28,12 @@
    "creator": "zaraijaz",
    "summary": "asks how to request a sample; real steps not saved, proposed hand-off reply",
    "at": "2026-12-11T18:24:28.105416+00:00",
-   "steps": []
+   "steps": [
+    {
+     "msg": "1581044253738406031",
+     "at": "2026-12-11T20:25:28.156319+00:00"
+    }
+   ]
   },
   {
    "flag": "1581014054946873406",
