@@ -1,6 +1,6 @@
 {
  "last": {
-  "1579961848596533248": "1581081185847615499",
+  "1579961848596533248": "1581082735689080923",
   "1579961668643848283": "1581082765518966845"
  },
  "awaiting_approval": {},
@@ -11,6 +11,14 @@
    "creator": "Marcus (@marcusreviewsit)",
    "summary": "sample posting obligation + other brand's late commission",
    "at": "2026-12-11T22:35:29.428980+00:00",
+   "steps": []
+  },
+  {
+   "flag": "1581083024865632459",
+   "creator_msg": "1581082735689080923",
+   "creator": "Tasha (@tashatriesitall)",
+   "summary": "asks top creators' exact earnings + @s and guaranteed min payment for 30 vids",
+   "at": "2026-12-11T22:59:28.427617+00:00",
    "steps": []
   }
  ],
