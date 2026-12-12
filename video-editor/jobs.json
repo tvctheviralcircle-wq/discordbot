@@ -43,11 +43,18 @@
      "length_s": 17.57
     }
    ],
-   "status": "review",
+   "status": "final",
    "superseded_requests": [
     "1581351495369236571",
     "1581353200819380247"
-   ]
+   ],
+   "approved_message_id": "1581372682782507061",
+   "final": {
+    "version": 2,
+    "drive_id": "1d03F-2iypnGG29LGJCKDs3w0G028tuuP",
+    "folder": "Claude Edits - JBB/TVC",
+    "url": "https://drive.google.com/file/d/1d03F-2iypnGG29LGJCKDs3w0G028tuuP/view"
+   }
   }
  ]
 }
