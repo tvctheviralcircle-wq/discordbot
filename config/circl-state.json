@@ -1,6 +1,6 @@
 {
  "last": {
-  "1579961848596533248": "1581092275788841062",
+  "1579961848596533248": "1581099902069379119",
   "1579961668643848283": "1581092346437832897"
  },
  "awaiting_approval": {},
@@ -19,6 +19,14 @@
    "creator": "Valeria (@vale.compra)",
    "summary": "spanish: live hourly pay vs other group + shipping to puerto rico",
    "at": "2026-12-11T23:36:30.901398+00:00",
+   "steps": []
+  },
+  {
+   "flag": "1581100159696248924",
+   "creator_msg": "1581099902069379119",
+   "creator": "kendrakeepsitreal",
+   "summary": "posting frequency + first video, newbie, freezes on camera",
+   "at": "2026-12-12T00:07:36.543354+00:00",
    "steps": []
   }
  ],
