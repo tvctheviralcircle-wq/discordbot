@@ -1,0 +1,8 @@
+{"jobs": [{
+  "request_message_id": "1581353200819380247",
+  "ack_message_id": "1581357749390934131",
+  "style": "VSL",
+  "raw": {"drive_id": "1m8INHL3Y3u0wRnvpLnxB5zS3RzZWd51m", "name": "IMG_2981.MOV", "size_gb": 4.7, "length_s": 781.7, "format": "4K HEVC 59.94fps, moov at end, already shared anyone-with-link"},
+  "notes": "User asked for 'the first 20 seconds'. 0-74 s raw is silent setup (no speaker). Speech starts 74.44 s. First ~21 s of kept speech = raw 74.44-78.24, 81.82-87.08, 89.88-94.76, 111.82-118.26 (retake 99.06-108.60 dropped, keep the second take). Download only needed byte ranges (index at end of file, bytes 4699870438-) from drive.usercontent.google.com.",
+  "status": "paused by user before editing (2026-12-12)"
+}]}
