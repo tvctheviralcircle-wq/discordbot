@@ -8,7 +8,12 @@
     "guild_id": "1149443892937244722",
     "channel": "#video-editing",
     "channel_id": "1478116788200804362",
-    "requester": "moazzam.golra"
+    "requester": "moazzam.golra",
+    "trusted_requesters": {
+      "1136226677911986198": "moazzam.golra (requests and approvals)",
+      "1563326253874942032": "The Viral Circle bot (job requests only; approval still comes from moazzam.golra)"
+    },
+    "channel_note": "#video-editing now sits in its own category (parent 1581380570414321885); the bot needs View/Send/Read History there."
   },
   "styles": {
     "1581349741734662144": {

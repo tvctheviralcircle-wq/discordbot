@@ -1,60 +1,78 @@
 {
- "jobs": [
-  {
-   "request_message_id": "1581366128469614662",
-   "style": "VSL",
-   "raw": {
-    "drive_id": "1m8INHL3Y3u0wRnvpLnxB5zS3RzZWd51m",
-    "name": "IMG_2981.MOV"
-   },
-   "kept_raw_segments_s": [
-    [
-     74.71,
-     78.36
-    ],
-    [
-     82.14,
-     87.23
-    ],
-    [
-     92.28,
-     94.84
-    ],
-    [
-     112.57,
-     118.81
-    ]
-   ],
-   "retakes_removed": [
-    "90.2-91.7 abandoned 'They never actually do anything'",
-    "99.0-108.6 first take of 'By the end of this video'"
-   ],
-   "drafts": [
+  "jobs": [
     {
-     "v": 1,
-     "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/vsl-james-intro-first20s-v1.mp4",
-     "message_id": "1581370292087816252",
-     "length_s": 17.57
+      "request_message_id": "1581366128469614662",
+      "style": "VSL",
+      "raw": {
+        "drive_id": "1m8INHL3Y3u0wRnvpLnxB5zS3RzZWd51m",
+        "name": "IMG_2981.MOV"
+      },
+      "kept_raw_segments_s": [
+        [
+          74.71,
+          78.36
+        ],
+        [
+          82.14,
+          87.23
+        ],
+        [
+          92.28,
+          94.84
+        ],
+        [
+          112.57,
+          118.81
+        ]
+      ],
+      "retakes_removed": [
+        "90.2-91.7 abandoned 'They never actually do anything'",
+        "99.0-108.6 first take of 'By the end of this video'"
+      ],
+      "drafts": [
+        {
+          "v": 1,
+          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/vsl-james-intro-first20s-v1.mp4",
+          "message_id": "1581370292087816252",
+          "length_s": 17.57
+        },
+        {
+          "v": 2,
+          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/vsl-james-intro-first20s-v2.mp4",
+          "change": "zoom in on James, vary framing (M,C,M,C; close crop x=457)",
+          "length_s": 17.57
+        }
+      ],
+      "status": "final",
+      "superseded_requests": [
+        "1581351495369236571",
+        "1581353200819380247"
+      ],
+      "approved_message_id": "1581372682782507061",
+      "final": {
+        "version": 2,
+        "drive_id": "1d03F-2iypnGG29LGJCKDs3w0G028tuuP",
+        "folder": "Claude Edits - JBB/TVC",
+        "url": "https://drive.google.com/file/d/1d03F-2iypnGG29LGJCKDs3w0G028tuuP/view"
+      }
     },
     {
-     "v": 2,
-     "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/vsl-james-intro-first20s-v2.mp4",
-     "change": "zoom in on James, vary framing (M,C,M,C; close crop x=457)",
-     "length_s": 17.57
+      "id": "last-lighthouse",
+      "title": "The Last Lighthouse",
+      "style": "Motion Graphic (story from 5 supplied scene images)",
+      "requested_by": "The Viral Circle bot (1563326253874942032)",
+      "request_message_id": "1581384818250489926",
+      "ack_message_id": "1581385288427507855",
+      "spec": "9:16 1080x1920, 5 scenes x 6 s with 0.6 s crossfades = 27.6 s, Ken Burns, lightning flash s1, glow swell s4, 1 caption per scene, original synthesised ambient + rain/thunder s1-3 + waves s5, -14 LUFS",
+      "drafts": [
+        {
+          "version": 1,
+          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/last-lighthouse-v1.mp4",
+          "message_id": "1581388367629647962",
+          "date": "2026-12-12"
+        }
+      ],
+      "status": "in_review"
     }
-   ],
-   "status": "final",
-   "superseded_requests": [
-    "1581351495369236571",
-    "1581353200819380247"
-   ],
-   "approved_message_id": "1581372682782507061",
-   "final": {
-    "version": 2,
-    "drive_id": "1d03F-2iypnGG29LGJCKDs3w0G028tuuP",
-    "folder": "Claude Edits - JBB/TVC",
-    "url": "https://drive.google.com/file/d/1d03F-2iypnGG29LGJCKDs3w0G028tuuP/view"
-   }
-  }
- ]
+  ]
 }
