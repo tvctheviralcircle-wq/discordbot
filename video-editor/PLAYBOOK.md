@@ -13,7 +13,7 @@ one plain step at a time, through the credential form (never paste keys in chat)
 - Drafts: Cloudflare R2 bucket `tvc-drafts`, uploaded with `video-editor/r2_upload.sh` (Cloudflare API,
   token injected by the proxy for api.cloudflare.com), public link under
   https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/. Max ~95 MB per draft: re-encode smaller if needed.
-- Finals: Google Drive folder "TVC Video Finals" (id `1CbAafI_9nFmgiGqNxpfYrjLRBW4avZ7U`, TVC account),
+- Finals: Google Drive folder "Claude Edits - JBB/TVC" (id `1vypvu4U4c8vpBjs40LlYIhsMLT7vCtQr`, TVC account),
   uploaded with the Google Drive connector `create_file` (parentId = folder id, base64Content as a
   `sha256:<hash>:<abs path>` file reference, `disableConversionToGoogleType: true`).
 
