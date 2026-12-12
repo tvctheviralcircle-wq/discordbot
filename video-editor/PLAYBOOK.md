@@ -46,7 +46,9 @@ one plain step at a time, through the credential form (never paste keys in chat)
 ## Keys (environment network secrets; remake if a call returns 401/403)
 - discord.com: bot token. discord.com/developers/applications → TVC Video Editor → Bot → Reset Token
   (keep Message Content Intent on). Ask with `request_credential` host discord.com, prefix `Bot`.
-- api.cloudflare.com: R2 token. dash.cloudflare.com → R2 Object Storage → Account Details → API Tokens
-  Manage → Create Account API token → Object Read & Write, only bucket tvc-drafts → copy **Token value**.
-  Ask with `request_credential` host api.cloudflare.com, prefix `Bearer`.
+- api.cloudflare.com: Cloudflare API token (NOT the R2 Access Key ID / Secret). dash.cloudflare.com → person icon →
+  My Profile → API Tokens → Create Token → Custom token: permission Workers R2 Storage → Edit, account/resources =
+  the TVC account (4145fa75…), and NO Client IP Address Filtering (cloud IPs change; error 9109 means a filter is set).
+  Ask with `request_credential` host api.cloudflare.com, prefix `Bearer`. Editing the token later keeps its value.
+  Verified working 2026-12-12 (upload + public link).
 - Google Drive: the claude.ai Google Drive connector, signed in as the TVC account. No key.
