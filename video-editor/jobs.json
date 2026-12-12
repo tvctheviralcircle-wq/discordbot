@@ -72,6 +72,25 @@
           "date": "2026-12-12"
         }
       ],
+      "status": "approved_pending_drive",
+      "approved_message_id": "1581389307355078793",
+      "note": "Approved by moazzam.golra in #video-editing. Drive upload failed: 7.7 MB file is over the connector limit (~7.5 MB). Waiting for the user: re-encode smaller or add it by hand."
+    },
+    {
+      "id": "first-light",
+      "title": "First Light",
+      "style": "Motion Graphic (1 supplied image)",
+      "requested_by": "The Viral Circle bot (1563326253874942032)",
+      "request_message_id": "1581396102006050837",
+      "spec": "9:16 1080x1920, 5.0 s, push-in to boat/frog, candle flicker, firefly pulse, ripples, Playfair Display caption at 1.5 s, crickets + water + single piano note, -14 LUFS",
+      "drafts": [
+        {
+          "version": 1,
+          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/first-light-v1.mp4",
+          "message_id": "1581396637979254864",
+          "date": "2026-12-12"
+        }
+      ],
       "status": "in_review"
     }
   ]
