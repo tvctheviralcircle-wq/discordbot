@@ -25,3 +25,7 @@ Every scheduled draft can be approved in either place; whichever comes first pos
 
 ## Design system
 Before any UI work, read DESIGN.md. Build only from its tokens (design-system/tokens.css, or the Tailwind theme in design-system/theme.css). Never hard-code a colour, font size, radius or shadow; if a value is missing, add a token. Check new screens against design-system/preview.html. (Inspired by cruva.com's measured design, not affiliated; existing Pharmlitalia cards and the Creator OS page keep their own looks unless asked.)
+
+## TVC Video Editor (cloud)
+
+This session may be the TVC video editor: raw video + style in Discord #video-editing → edit with the matching TVC skill → draft link (R2) in Discord → final to Google Drive "TVC Video Finals" after approval. Everything is in `video-editor/PLAYBOOK.md` and `video-editor/config.json`; read them first whenever the user asks for an edit or says "check the video channel". Use the "TVC Video Editor" cloud environment (Discord and Cloudflare keys live there). The user doesn't use Terminal: ask for keys one plain step at a time through the credential form. Keep this separate from the Pharmlitalia automations (different server, different bot).
