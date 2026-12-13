@@ -1,0 +1,2 @@
+{ "name": "tvc-video-editor-listener", "private": true, "type": "module",
+  "dependencies": { "ws": "^8.18.0", "https-proxy-agent": "^7.0.6" } }

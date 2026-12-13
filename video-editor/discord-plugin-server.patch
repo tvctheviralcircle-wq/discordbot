@@ -1,0 +1,32 @@
+--- /tmp/claude-0/s/204013741963/scratchpad/server.ts.orig	2026-12-13 07:28:24.331129647 +0000
++++ /root/.claude/plugins/synced/1f0b6f15-69b7-47eb-a8d7-adaff7f262a6_5c57e514-1353-4914-a423-42d9f8c96e3b/1d0e901b-ed8b-4cd1-9bbe-b905e05c649d/server.ts	2026-12-13 07:28:24.344077160 +0000
+@@ -909,7 +909,8 @@
+ })
+ 
+ client.on('messageCreate', msg => {
+-  if (msg.author.bot) return
++  // Skip only this bot's own messages. Other bots (the owner's agent bots) must reach Claude.
++  if (msg.author.id === client.user?.id) return
+   // First message of a thread started from a message: a system pointer back
+   // to that message, with no text of its own.
+   if (msg.type === MessageType.ThreadStarterMessage) return
+@@ -999,6 +1000,19 @@
+   })
+ }
+ 
++// The cloud proxy allows only gateway.discord.gg, not Discord's regional resume hosts
++// (gateway-us-east1-*.discord.gg). Pin every resume/reconnect to gateway.discord.gg.
++const GATEWAY_HOST = 'wss://gateway.discord.gg'
++function pinGateway(): void {
++  for (const shard of client.ws.shards.values()) {
++    const info = (shard as any).sessionInfo
++    if (info?.resumeURL && info.resumeURL !== GATEWAY_HOST) info.resumeURL = GATEWAY_HOST
++  }
++}
++client.on('shardReady', pinGateway)
++client.on('shardResume', pinGateway)
++client.on('shardReconnecting', pinGateway)
++
+ client.once('ready', c => {
+   process.stderr.write(`discord channel: gateway connected as ${c.user.tag}\n`)
+ })
