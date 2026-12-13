@@ -4,7 +4,8 @@ usage:
   python3 video-editor/discord.py read [N]                 -> last N messages (default 20), oldest first, as JSON lines
   python3 video-editor/discord.py post "text" [REPLY_TO_ID] -> posts, prints the new message id
   python3 video-editor/discord.py react MSG_ID EMOJI
-  python3 video-editor/discord.py get MSG_ID               -> one message as JSON"""
+  python3 video-editor/discord.py get MSG_ID               -> one message as JSON
+  python3 video-editor/discord.py post-approvals "text"    -> posts in #approvals (finals only, after approval)"""
 import json, subprocess, sys, urllib.parse
 CFG = json.load(open(__file__.rsplit("/", 1)[0] + "/config.json"))
 CH = CFG["discord"]["channel_id"]
@@ -36,6 +37,10 @@ if __name__ == "__main__":
         body = {"content": a[1], "allowed_mentions": {"parse": ["users"]}}
         if len(a) > 2: body["message_reference"] = {"message_id": a[2], "fail_if_not_exists": False}
         r = call("POST", f"/channels/{CH}/messages", body); print(r.get("id") or json.dumps(r))
+    elif a[0] == "post-approvals":
+        ap = CFG["discord"]["approvals_channel_id"]
+        r = call("POST", f"/channels/{ap}/messages", {"content": a[1], "allowed_mentions": {"parse": ["users"]}})
+        print(r.get("id") or json.dumps(r))
     elif a[0] == "react":
         e = urllib.parse.quote(a[2]); r = call("PUT", f"/channels/{CH}/messages/{a[1]}/reactions/{e}/@me"); print(r or "ok")
     elif a[0] == "get":

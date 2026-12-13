@@ -138,7 +138,16 @@
           "date": "2026-12-13"
         }
       ],
-      "status": "in_review"
+      "status": "final",
+      "approved_message_id": "1581583512694423574",
+      "final": {
+        "version": 1,
+        "drive_id": "136rjECB0GrqOYSzhTDrhRkAxNynUkGrU",
+        "title": "Viral Circle Creator Teaser - final.mp4",
+        "folder_id": "1vypvu4U4c8vpBjs40LlYIhsMLT7vCtQr",
+        "approvals_message_id": "1581583720547360820",
+        "mp4": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/vc-teaser-v1.mp4"
+      }
     }
   ]
 }
