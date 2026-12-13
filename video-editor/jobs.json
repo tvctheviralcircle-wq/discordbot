@@ -123,6 +123,22 @@
         "title": "Efficient Affiliate Manager - final.mp4",
         "folder_id": "1vypvu4U4c8vpBjs40LlYIhsMLT7vCtQr"
       }
+    },
+    {
+      "id": "vc-teaser",
+      "title": "Viral Circle creator teaser (Job 4)",
+      "style": "Motion Graphic (3 supplied frames, captions baked in)",
+      "requested_by": "The Viral Circle bot (1563326253874942032)",
+      "request_message_id": "1581582537929658471",
+      "spec": "9:16 1080x1920, 15.0 s: f1 0-6 (hook punch, 'Let's multiply them.' 1.2 s, ad-spend card 3 s), f2 6-9 (checklist rows), f3 9-15 (camera to Join banner at 12 s, shine, button pulses); original 120 BPM bed + whooshes 3/6/9/12, -14 LUFS",
+      "drafts": [
+        {
+          "version": 1,
+          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/vc-teaser-v1.mp4",
+          "date": "2026-12-13"
+        }
+      ],
+      "status": "in_review"
     }
   ]
 }
