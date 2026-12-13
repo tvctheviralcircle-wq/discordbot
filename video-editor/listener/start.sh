@@ -7,5 +7,6 @@ if [ -z "$VIDEO_EDITOR_BOT_TOKEN" ]; then echo "VIDEO_EDITOR_BOT_TOKEN is not se
 # The Discord plugin must not log in with this bot's token (it would hold the dot green).
 pkill -f 'claude-channel-discord|discord.*/server.ts' 2>/dev/null || true
 cd "$(dirname "$0")"
+[ -d node_modules/ws ] || npm install --silent --no-audit --no-fund >/dev/null 2>&1
 setsid nohup node listener.mjs >>"$D/listener.out" 2>&1 < /dev/null &
 echo $! > "$D/listener.pid"; echo "started (pid $!)"
