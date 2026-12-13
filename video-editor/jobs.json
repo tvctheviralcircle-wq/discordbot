@@ -105,9 +105,17 @@
           "version": 1,
           "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/affiliate-manager-v1.mp4",
           "date": "2026-12-13"
+        },
+        {
+          "version": 2,
+          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/affiliate-manager-v2.mp4",
+          "date": "2026-12-13",
+          "request_message_id": "1581555700050558997",
+          "spec": "new frames + script: frames 0-4/4-6/6-10, captions at 0-2,2-4,4-6,6-8,8-10, whooshes 2/4/6/8"
         }
       ],
-      "status": "in_review"
+      "status": "in_review",
+      "note": "Replaced by a new approved script and frames (request 1581555700050558997); see v2."
     }
   ]
 }
