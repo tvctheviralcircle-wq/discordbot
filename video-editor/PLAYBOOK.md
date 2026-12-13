@@ -47,7 +47,7 @@ other bots in eComTikZon Virtual Office work.
 2. The user or the lead hands the video job to this bot in #video-editing.
 3. Post each draft as a direct .mp4 link (R2 public URL ending in .mp4, which plays inside Discord) and wait for the
    user's feedback or "approved". Nothing is final until the user approves.
-4. Only after the user's approval: save the final to Drive (below) and post the final video in **#approvals**
+4. Only after the user's approval: save the final to Drive (below) and post the final video in **#approvals** (1581380562978086955)
    (direct .mp4 link + Drive link). Find the #approvals channel id in the server; if the bot can't see it, say so
    in #video-editing and ask the user to give the bot's role access.
 
