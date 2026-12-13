@@ -92,6 +92,22 @@
         }
       ],
       "status": "in_review"
+    },
+    {
+      "id": "affiliate-manager",
+      "title": "How to be an efficient TikTok Shop affiliate manager",
+      "style": "Motion Graphic (3 supplied frames)",
+      "requested_by": "The Viral Circle bot (1563326253874942032)",
+      "request_message_id": "1581549190872440903",
+      "spec": "9:16 1080x1920, 10.0 s, frames 0-4.5/4.5-7/7-10, push-ins, 0.3 s zoom-slide transitions, 5 Coolvetica pill captions, original 120 BPM bed + whooshes at 2/4.5/7/9, -14 LUFS",
+      "drafts": [
+        {
+          "version": 1,
+          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/affiliate-manager-v1.mp4",
+          "date": "2026-12-13"
+        }
+      ],
+      "status": "in_review"
     }
   ]
 }
