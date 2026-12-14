@@ -24,7 +24,7 @@ do you work with live creators, video creators, or both?
 • where do you ship to?
 • when can a creator get an extra sample?
 **6) money**
-• what's the commission rate, and is it ok to say it publicly when a creator asks in the community or dms only?
+• what's the commission rate, and is it ok to say it publicly when a creator asks in the community or dms only? or does it depend (on the product, platform, creator level...)?
 • what does a creator need to hit for a retainer?
 • how does live pay work (hourly, commission, both), who qualifies, and can i share rates publicly?
 • how and when do creators get paid?
