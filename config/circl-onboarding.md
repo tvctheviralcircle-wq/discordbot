@@ -1,10 +1,10 @@
 # Circl: new-brand onboarding checklist (going through 1 by 1 with hayfaahmad., started 2026-12-14)
 
-Answers are saved here as we go. Status: Q3 pulled from CRM, awaiting hayfa's pick, then Q4.
+Answers are saved here as we go. Status: asking Q4.
 
 1. Tone: how should we sound? words/emojis/phrases to use or avoid? — ANSWERED (hayfaahmad. 2026-12-14): current default style works (lowercase, short, ":))", 1-2 emojis from the approved set); also be sincere when needed but professional too, be a safe space for creators.
 2. Example replies you love? — SKIPPED (hayfaahmad. 2026-12-14 said "next"); revisit if she shares some.
-3. Products creators promote (names, benefits, who for)? — hayfaahmad. 2026-12-14: "extract it from my crm". CRM (Reacher shop 15346, 90 days) active products: Stop The Scalp Itch anti-dandruff kit (main, 214 units, 90 samples), psoriasis scalp spray, azelaic acid 15% face cream, menopause relief gummies, BV suppositories; many other listings with no recent activity. Waiting on which to promote.
+3. Products creators promote (names, benefits, who for)? — hayfaahmad. 2026-12-14: "extract it from my crm". CRM (Reacher shop 15346, 90 days) active products: Stop The Scalp Itch anti-dandruff kit (main, 214 units, 90 samples), psoriasis scalp spray, azelaic acid 15% face cream, menopause relief gummies, BV suppositories; many other listings with no recent activity. CONFIRMED by hayfaahmad. 2026-12-14 ("yepp thats correct"): the list above is correct; the scalp kit is the main one.
 4. Claims NOT allowed (medical, before/after, results)? —
 5. Hook/angle styles that already perform? —
 6. How creators get a sample + delivery timeline? —
