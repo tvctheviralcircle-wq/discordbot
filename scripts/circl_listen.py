@@ -9,6 +9,19 @@ BOT = "1565126862714175620"
 tok = dict(l.strip().split("=", 1) for l in open(os.path.expanduser("~/.claude/channels/discord/.env")) if "=" in l)["DISCORD_BOT_TOKEN"]
 INTENTS = (1 << 0) | (1 << 9) | (1 << 10) | (1 << 15)  # guilds, guild messages, guild message reactions, message content
 
+QUIET = 25  # seconds of silence required after a message before waking the session
+
+def settle(ws):
+    ws.settimeout(QUIET)
+    while True:
+        try:
+            ev = json.loads(ws.recv())
+        except Exception:
+            return
+        d = ev.get("d") or {}
+        if ev.get("t") == "MESSAGE_CREATE" and d.get("channel_id") in CHANNELS and d["author"]["id"] != BOT:
+            print(f"  + more: id {d['id']}", flush=True)
+
 def run():
     ws = websocket.create_connection("wss://gateway.discord.gg/?v=10&encoding=json", timeout=90)
     hello = json.loads(ws.recv()); iv = hello["d"]["heartbeat_interval"] / 1000
@@ -32,7 +45,9 @@ def run():
             if ev.get("t") == "MESSAGE_CREATE":
                 d = ev["d"]
                 if d.get("channel_id") in CHANNELS and d["author"]["id"] != BOT:
-                    print(f"NEW MESSAGE in {d['channel_id']} id {d['id']}", flush=True); sys.exit(0)
+                    print(f"NEW MESSAGE in {d['channel_id']} id {d['id']}", flush=True)
+                    settle(ws)  # wait until the sender has been quiet for QUIET seconds (they may still be typing)
+                    sys.exit(0)
     finally:
         stop.set()
         try: ws.close()
