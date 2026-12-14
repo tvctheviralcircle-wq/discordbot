@@ -1,6 +1,6 @@
 # Circl: new-brand onboarding checklist (going through 1 by 1 with hayfaahmad., started 2026-12-14)
 
-Answers are saved here as we go. Status: asking Q10a (new, who do you work with: live / video / both), then Q10 (live pay) only if live applies.
+Answers are saved here as we go. Status: Q10a answered (both), Q10 (live pay + payment timing) posted, waiting on hayfa's answer or 'next'; then Q12.
 
 1. Tone: how should we sound? words/emojis/phrases to use or avoid? — ANSWERED (hayfaahmad. 2026-12-14): current default style works (lowercase, short, ":))", 1-2 emojis from the approved set); also be sincere when needed but professional too, be a safe space for creators.
 2. Example replies you love? — SKIPPED (hayfaahmad. 2026-12-14 said "next"); revisit if she shares some.
@@ -11,7 +11,7 @@ Answers are saved here as we go. Status: asking Q10a (new, who do you work with:
 7. Shipping countries/regions? (known for THIS brand only: no shipping to puerto rico; hayfaahmad. 2026-12-14: shipping answers adjust per brand, don't carry them to other brands) — Q7 wording approved.
 8. Extra samples: when allowed? (this brand's current answer: after at least one sale) — Q8 wording approved 2026-12-14.
 9. Commission rate + retainer requirements, public vs dm? — Q9 wording approved 2026-12-14.
-10a. (NEW, hayfaahmad. 2026-12-14, ask before any video/live question) Do you work with live creators, video creators, or both? Then only ask the video and/or live questions that apply. —
+10a. (NEW, hayfaahmad. 2026-12-14, ask before any video/live question) Do you work with live creators, video creators, or both? Then only ask the video and/or live questions that apply. — ANSWERED (hayfaahmad. 2026-12-14): this brand works with BOTH live and video creators.
 10. Retainer + live hourly pay structure, who qualifies? (known: hourly lives for creators who fit retainer requirements) —
 11. How/when are creators paid? (known: after deliverables, via unique CRM link) —
 12. Weekly calls: day, time, link, host? (known: wednesdays 5pm est) —
