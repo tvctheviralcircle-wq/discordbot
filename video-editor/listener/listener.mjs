@@ -36,19 +36,37 @@ const agent = proxy ? new HttpsProxyAgent(proxy) : undefined
 
 let ws = null, hb = null, seq = null, sessionId = null, selfId = null, acked = true, backoff = 1000
 
+// Status file: line 1 "online" or "idle", line 2 (optional) the custom status text.
 const readStatus = () => {
-  try { return readFileSync(STATUS, 'utf8').trim() === 'online' ? 'online' : 'idle' } catch { return 'idle' }
+  try {
+    const [a = '', b = ''] = readFileSync(STATUS, 'utf8').split('\n')
+    const status = a.trim() === 'online' ? 'online' : 'idle'
+    const text = status === 'online' ? b.trim().slice(0, 128) : ''
+    return { status, text }
+  } catch { return { status: 'idle', text: '' } }
 }
-const presence = status => ({ since: null, activities: [], status, afk: false })
+// Custom status (type 4): Discord shows `state` exactly as written under the name.
+const presence = ({ status, text }) => ({
+  since: null, afk: false, status,
+  activities: text ? [{ type: 4, name: 'Custom Status', state: text }] : [],
+})
 const send = o => { if (ws?.readyState === WebSocket.OPEN) ws.send(JSON.stringify(o)) }
-const setPresence = status => { send({ op: 3, d: presence(status) }); log(`presence ${status}`) }
+const setPresence = st => { send({ op: 3, d: presence(st) }); log(`presence ${st.status}${st.text ? ` "${st.text}"` : ''}`) }
 
-// Status changes come from the session writing the status file (inotify, no timer).
-let lastStatus = 'idle'
+// A forgotten line clears itself after 2 hours (back to idle, no text).
+const LINE_TTL = 2 * 60 * 60 * 1000
+let lineTimer = null
+const armLineTimer = st => {
+  clearTimeout(lineTimer); lineTimer = null
+  if (st.text) lineTimer = setTimeout(() => { log('status line expired after 2 h'); writeFileSync(STATUS, 'idle\n') }, LINE_TTL)
+}
+
+// Status changes come from the session writing the status file (inotify, no polling).
+let lastKey = 'idle|'
 watch(DIR, (_e, f) => {
   if (f !== 'status') return
-  const s = readStatus()
-  if (s !== lastStatus) { lastStatus = s; setPresence(s) }
+  const st = readStatus(), key = `${st.status}|${st.text}`
+  if (key !== lastKey) { lastKey = key; armLineTimer(st); setPresence(st) }
 })
 
 function connect() {
@@ -96,7 +114,7 @@ function onDispatch(t, d) {
     else log('resumed')
     // d.resume_gateway_url is ignored on purpose: always come back to gateway.discord.gg.
     backoff = 1000
-    lastStatus = readStatus(); setPresence(lastStatus) // idle again after every (re)connect
+    { const st = readStatus(); lastKey = `${st.status}|${st.text}`; setPresence(st) } // idle again after every (re)connect
     return
   }
   if (t !== 'MESSAGE_CREATE' || d.channel_id !== CHANNEL) return

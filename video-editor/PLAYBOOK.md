@@ -86,3 +86,10 @@ other bots in eComTikZon Virtual Office work.
   Ask with `request_credential` host api.cloudflare.com, prefix `Bearer`. Editing the token later keeps its value.
   Verified working 2026-12-12 (upload + public link).
 - Google Drive: the claude.ai Google Drive connector, signed in as the TVC account. No key.
+
+### Live activity status (user's order, 2026-12-14)
+- Starting a job: `bash video-editor/listener/status.sh online "Editing the coaching teaser"` (green + custom status, shown as written; not a "Playing" activity).
+- Step changes: run it again with the new line ("Adding captions", "Rendering the final cut").
+- Posting replies mid-job does not touch the line; only status.sh changes it.
+- Finished or stopped: `bash video-editor/listener/status.sh idle` (yellow, line cleared).
+- A forgotten line clears itself after 2 hours (the listener resets to idle).
