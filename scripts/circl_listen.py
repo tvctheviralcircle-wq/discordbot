@@ -1,0 +1,44 @@
+"""Listen (no polling) for new Discord messages in the two Circl channels via the gateway.
+Exits 0 as soon as a message from anyone but the bot arrives, so the session is woken only then.
+Exits 2 if the connection keeps failing. The bot token is read from the plugin .env and never printed.
+usage: python3 scripts/circl_listen.py"""
+import json, os, sys, time, threading
+import websocket
+CHANNELS = {"1579961848596533248", "1579961668643848283"}
+BOT = "1565126862714175620"
+tok = dict(l.strip().split("=", 1) for l in open(os.path.expanduser("~/.claude/channels/discord/.env")) if "=" in l)["DISCORD_BOT_TOKEN"]
+INTENTS = (1 << 0) | (1 << 9) | (1 << 15)  # guilds, guild messages, message content
+
+def run():
+    ws = websocket.create_connection("wss://gateway.discord.gg/?v=10&encoding=json", timeout=90)
+    hello = json.loads(ws.recv()); iv = hello["d"]["heartbeat_interval"] / 1000
+    seq = [None]; stop = threading.Event()
+    def beat():
+        while not stop.wait(iv):
+            try: ws.send(json.dumps({"op": 1, "d": seq[0]}))
+            except Exception: return
+    threading.Thread(target=beat, daemon=True).start()
+    ws.send(json.dumps({"op": 2, "d": {"token": tok, "intents": INTENTS,
+        "properties": {"os": "linux", "browser": "circl", "device": "circl"}}}))
+    try:
+        while True:
+            ev = json.loads(ws.recv())
+            if ev.get("s"): seq[0] = ev["s"]
+            if ev.get("op") in (7, 9): return
+            if ev.get("t") == "MESSAGE_CREATE":
+                d = ev["d"]
+                if d.get("channel_id") in CHANNELS and d["author"]["id"] != BOT:
+                    print(f"NEW MESSAGE in {d['channel_id']} id {d['id']}", flush=True); sys.exit(0)
+    finally:
+        stop.set()
+        try: ws.close()
+        except Exception: pass
+
+fails = 0
+while True:
+    try: run(); fails = 0
+    except SystemExit: raise
+    except Exception as e:
+        fails += 1; print("listener error:", type(e).__name__, flush=True)
+        if fails >= 5: sys.exit(2)
+    time.sleep(3)
