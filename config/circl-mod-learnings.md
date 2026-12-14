@@ -93,3 +93,6 @@ Format: date · mod · situation (creator message) · what I did · what I shoul
 - 2026-12-11 · hayfaahmad. · "ur the bot here we're human" · mods are human and can slip (wrong detail, redundant ask), so I own the fact-check: verify every approved line against what I know before sending and tell the mod if something's off.
 
 - 2026-12-12 · hayfaahmad. · my mod-channel message summarising the saved sample rule · (1) the CRM check is not Reacher-only, any connected CRM counts, so write it as "the connected CRM"; (2) space mod-channel messages out (short lines, blank lines between points) so they are easy to read, no dense blocks.
+
+- 2026-12-14 · hayfaahmad. · on my rule recap for the sample "pending for days" case · "the first time u can always ask for approval too" · when a situation is new to me (even with a saved rule), it's fine to draft it for approval the first time instead of sending straight away.
+- 2026-12-14 · hayfaahmad. · Valeria (live hourly pay + puerto rico shipping) · "we dont and let her know in spanish in a sincere way" · replying in simple spanish is approved; the answer is a sincere "no", but her "we dont" was ambiguous (hourly pay vs shipping), so i ask which before sending anything about money/shipping.
