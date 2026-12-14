@@ -1,12 +1,12 @@
 # Circl: new-brand onboarding checklist (going through 1 by 1 with hayfaahmad., started 2026-12-14)
 
-Answers are saved here as we go. Status: Q5 reworded as a text to the brand; format going forward: write each question as a message to [brand].
+Answers are saved here as we go. Status: asking Q6 (as a text to [brand]).
 
 1. Tone: how should we sound? words/emojis/phrases to use or avoid? — ANSWERED (hayfaahmad. 2026-12-14): current default style works (lowercase, short, ":))", 1-2 emojis from the approved set); also be sincere when needed but professional too, be a safe space for creators.
 2. Example replies you love? — SKIPPED (hayfaahmad. 2026-12-14 said "next"); revisit if she shares some.
 3. Products creators promote (names, benefits, who for)? — hayfaahmad. 2026-12-14: "extract it from my crm". CRM (Reacher shop 15346, 90 days) active products: Stop The Scalp Itch anti-dandruff kit (main, 214 units, 90 samples), psoriasis scalp spray, azelaic acid 15% face cream, menopause relief gummies, BV suppositories; many other listings with no recent activity. CONFIRMED by hayfaahmad. 2026-12-14 ("yepp thats correct"): the list above is correct; the scalp kit is the main one.
 4. Claims NOT allowed (medical, before/after, results)? — ANSWERED (hayfaahmad. 2026-12-14): ask the brand for their brief or dos/don'ts sheet to read from, and ask them to extract any of their content resources, so the advice i give creators aligns with it. Keep the existing rules (no before/after, no dermatologist-style or "it worked" claims) meanwhile.
-5. Hook/angle styles that already perform? —
+5. Hook/angle styles that already perform? — text to brand approved by hayfaahmad. 2026-12-14: ask for top-performing hooks/angles, brief or dos/don'ts sheet.
 6. How creators get a sample + delivery timeline? —
 7. Shipping countries/regions? (known: no shipping to puerto rico) —
 8. Extra samples: when allowed? (known: after at least one sale) —
