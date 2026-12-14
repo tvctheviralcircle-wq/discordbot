@@ -9,7 +9,7 @@ BOT = "1565126862714175620"
 tok = dict(l.strip().split("=", 1) for l in open(os.path.expanduser("~/.claude/channels/discord/.env")) if "=" in l)["DISCORD_BOT_TOKEN"]
 INTENTS = (1 << 0) | (1 << 9) | (1 << 10) | (1 << 11) | (1 << 15)  # guilds, guild messages, guild message reactions, typing, message content
 
-QUIET = 15  # seconds of silence required after a message before waking the session
+QUIET = 8  # seconds of silence required after a message before waking the session
 
 def settle(ws):
     ws.settimeout(QUIET)
