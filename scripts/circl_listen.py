@@ -7,7 +7,7 @@ import websocket
 CHANNELS = {"1579961848596533248", "1579961668643848283"}
 BOT = "1565126862714175620"
 tok = dict(l.strip().split("=", 1) for l in open(os.path.expanduser("~/.claude/channels/discord/.env")) if "=" in l)["DISCORD_BOT_TOKEN"]
-INTENTS = (1 << 0) | (1 << 9) | (1 << 15)  # guilds, guild messages, message content
+INTENTS = (1 << 0) | (1 << 9) | (1 << 10) | (1 << 15)  # guilds, guild messages, guild message reactions, message content
 
 def run():
     ws = websocket.create_connection("wss://gateway.discord.gg/?v=10&encoding=json", timeout=90)
@@ -25,6 +25,10 @@ def run():
             ev = json.loads(ws.recv())
             if ev.get("s"): seq[0] = ev["s"]
             if ev.get("op") in (7, 9): return
+            if ev.get("t") == "MESSAGE_REACTION_ADD":
+                d = ev["d"]
+                if d.get("channel_id") in CHANNELS and d.get("user_id") != BOT and d["emoji"].get("name") in ("👍", "👍🏻", "👍🏼", "👍🏽", "👍🏾", "👍🏿"):
+                    print(f"THUMBS UP by {d['user_id']} on message {d['message_id']} in {d['channel_id']}", flush=True); sys.exit(0)
             if ev.get("t") == "MESSAGE_CREATE":
                 d = ev["d"]
                 if d.get("channel_id") in CHANNELS and d["author"]["id"] != BOT:
