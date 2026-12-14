@@ -8,7 +8,8 @@ usage:
   python3 video-editor/discord.py post-approvals "text"    -> posts in #approvals (finals only, after approval)"""
 import json, subprocess, sys, urllib.parse
 CFG = json.load(open(__file__.rsplit("/", 1)[0] + "/config.json"))
-CH = CFG["discord"]["channel_id"]
+import os
+CH = os.environ.get("DISCORD_CHANNEL") or CFG["discord"]["channel_id"]  # set DISCORD_CHANNEL to work in a #jobs post
 API = "https://discord.com/api/v10"
 
 def call(method, path, body=None):

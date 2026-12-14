@@ -25,6 +25,9 @@ mkdirSync(DIR, { recursive: true })
 const QUEUE = join(DIR, 'queue.jsonl')
 const STATUS = join(DIR, 'status')
 const LOG = join(DIR, 'listener.log')
+const THREADS = join(DIR, 'threads.json')       // #jobs posts we were tagged in
+const threads = new Set((() => { try { return JSON.parse(readFileSync(THREADS, 'utf8')) } catch { return [] } })())
+const saveThreads = () => writeFileSync(THREADS, JSON.stringify([...threads]))
 if (!existsSync(QUEUE)) writeFileSync(QUEUE, '')
 writeFileSync(STATUS, 'idle\n')
 
@@ -117,12 +120,19 @@ function onDispatch(t, d) {
     { const st = readStatus(); lastKey = `${st.status}|${st.text}`; setPresence(st) } // idle again after every (re)connect
     return
   }
-  if (t !== 'MESSAGE_CREATE' || d.channel_id !== CHANNEL) return
+  if (t !== 'MESSAGE_CREATE') return
   const a = d.author || {}
   if (a.id === selfId) return                    // only our own messages are skipped
   if (a.id !== OWNER && !a.bot) return           // owner or the owner's agent bots
+  const mentioned = (d.mentions || []).some(m => m.id === selfId)
+  if (d.channel_id !== CHANNEL) {
+    // Other channels (#jobs posts): a post where we are tagged is followed from then on,
+    // but there only the owner's messages and messages tagging us are queued.
+    if (mentioned && !threads.has(d.channel_id)) { threads.add(d.channel_id); saveThreads() }
+    if (!threads.has(d.channel_id) || !(mentioned || a.id === OWNER)) return
+  }
   const entry = {
-    id: d.id, at: d.timestamp, author: a.username, author_id: a.id, bot: !!a.bot,
+    id: d.id, channel_id: d.channel_id, at: d.timestamp, author: a.username, author_id: a.id, bot: !!a.bot,
     content: d.content, reply_to: d.message_reference?.message_id ?? null,
     attachments: (d.attachments || []).map(x => x.url),
     mentions: (d.mentions || []).map(m => m.id), role_mentions: d.mention_roles || [],

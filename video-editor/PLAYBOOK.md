@@ -87,6 +87,10 @@ other bots in eComTikZon Virtual Office work.
   Verified working 2026-12-12 (upload + public link).
 - Google Drive: the claude.ai Google Drive connector, signed in as the TVC account. No key.
 
+### #jobs posts (2026-12-14)
+- The listener also follows any #jobs post where the bot is tagged (saved in ~/.tvc-video-editor/threads.json). There it queues only Moazzam's messages and messages tagging the bot. Queue entries carry channel_id.
+- Reply in that post: `DISCORD_CHANNEL=<post id> python3 video-editor/discord.py post "..." [REPLY_TO]`.
+
 ### Live activity status (user's order, 2026-12-14)
 - Starting a job: `bash video-editor/listener/status.sh online "Editing the coaching teaser"` (green + custom status, shown as written; not a "Playing" activity).
 - Step changes: run it again with the new line ("Adding captions", "Rendering the final cut").
