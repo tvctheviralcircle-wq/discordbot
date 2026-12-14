@@ -1,4 +1,4 @@
-# Circl: standard new-brand onboarding questions (conversational version sent to hayfaahmad. 2026-12-14, awaiting her ok; send as is to mods)
+# Circl: standard new-brand onboarding questions (conversational version, APPROVED by hayfaahmad. 2026-12-14 ("perf"); send as is to the mods of any new brand, adapt "depends" wording to the product answer)
 
 <@1408860548858380450> 🤍 more conversational version, same questions, kept short
 
