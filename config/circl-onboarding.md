@@ -1,5 +1,7 @@
 # Circl: new-brand onboarding checklist (going through 1 by 1 with hayfaahmad., started 2026-12-14)
 
+0. (NEW FIRST QUESTION, hayfaahmad. 2026-12-14) Tell me a bit about your brand and how you want me to represent it. — posted, waiting on the mods.
+
 Answers are saved here as we go. Status: ALL questions sent together in the mod channel (18 numbered, A-F) on 2026-12-14 at hayfaahmad.'s request; waiting for the mods' answers, then save per brand here and in rules/tone. Q10/Q11 (live pay, payment timing) wording approved ('next') but still need the actual answers from the mods.
 
 1. Tone: how should we sound? words/emojis/phrases to use or avoid? — ANSWERED (hayfaahmad. 2026-12-14): current default style works (lowercase, short, ":))", 1-2 emojis from the approved set); also be sincere when needed but professional too, be a safe space for creators.
