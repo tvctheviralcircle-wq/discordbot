@@ -220,3 +220,7 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 
 - Non-English drafts (hayfaahmad. 2026-12-14): when a creator writes in another language (e.g. spanish) or a mod writes in english about it, post BOTH versions in the mod channel (english for the mods, the translated one i'll send) so a mod can approve; mods may not read the creator's language · mods need to understand what goes out
 - Pay / money questions about a brand's program (e.g. hourly live pay) (hayfaahmad. 2026-12-14): ask the brand first, then respond accordingly; don't state rates myself. Valeria case: we don't ship to puerto rico (say it sincerely).
+
+## Listening mode (owner, 2026-12-14, replaces the 1-minute loop)
+- The 1-minute cron loop is STOPPED and must not be recreated. Don't poll or watch. Only act when a new message arrives from the Discord channel (inbound push). On each arrival: run `python3 scripts/circl_fetch.py` once to get the new messages, handle them per these rules, ack, commit and push. · moazzam.golra 2026-12-14, to save tokens
+- Open flags (Valeria, Kendra, Marcus, video-link) were awaiting mod answers when the loop stopped; follow-up timers (circl_flags.py due) no longer run on their own. Check `circl_flags.py due` only when a message wakes me or the owner asks.
