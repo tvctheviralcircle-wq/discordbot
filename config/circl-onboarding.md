@@ -1,6 +1,6 @@
 # Circl: new-brand onboarding checklist (going through 1 by 1 with hayfaahmad., started 2026-12-14)
 
-Answers are saved here as we go. Status: asking Q15. Q10/Q11 (live pay, payment timing) wording approved ('next') but still need the actual answers from the mods.
+Answers are saved here as we go. Status: Q15 posted (wording approved by 'next'? pending), asking Q16 + Q17 (last two). Q10/Q11 (live pay, payment timing) wording approved ('next') but still need the actual answers from the mods.
 
 1. Tone: how should we sound? words/emojis/phrases to use or avoid? — ANSWERED (hayfaahmad. 2026-12-14): current default style works (lowercase, short, ":))", 1-2 emojis from the approved set); also be sincere when needed but professional too, be a safe space for creators.
 2. Example replies you love? — SKIPPED (hayfaahmad. 2026-12-14 said "next"); revisit if she shares some.
