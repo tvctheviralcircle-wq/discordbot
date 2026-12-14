@@ -246,3 +246,15 @@ Why: the goal is for the mods to teach me how to answer; flagging is a must for 
 - Be ready to answer instantly (hayfaahmad. 2026-12-14): while a mod is typing, prepare my response in advance so it can go out right when they finish (right after the ~8s quiet window), no extra delay.
 - Only wait when it looks unfinished (hayfaahmad. 2026-12-14): if a mod's message looks complete (ends with punctuation or an emoji, or is a full thought), answer right away; only wait (typing + ~8s quiet) when it seems incomplete. The listener applies this check before settling.
 - End every conversation with a 🤍 (hayfaahmad. 2026-12-14): when the other person ends the conversation, or their message was the last one in it, react 🤍 to their last message instead of sending another reply. It shows sincerity. Applies to creators and mods.
+
+## Human reply pace in general chat (moazzam.golra 2026-12-14)
+- Never reply right away in the general chat, even when a mod approved the message, a mod gave the instruction, or nothing needs a flag. Wait a random, human-looking delay before each reply: anywhere from ~30 s to ~30 min (sometimes 1, 4, 5, 8, 10, 20, 30 min), never a pattern.
+- When I come back to several waiting messages (listener restart, batch of approvals), never answer them all in one go: spread them out with different gaps.
+- When a mod approves or instructs, confirm in the mod channel that I'll send it in a little while so it looks natural (e.g. "got it 🤍 i'll send it in a few mins so it feels natural"). The mod channel itself is not delayed; spam-deletion timing stays as is. Messages inside one split reply still go a few seconds apart.
+- How: schedule the post as a background job (Bash run_in_background: `sleep <random> && python3 scripts/discord_post.py ...`), keep listening meanwhile, ack the creator message only once the reply is actually sent.
+
+## Verify + link TikTok handles (moazzam.golra 2026-12-14)
+- When anyone in the chat gives their TikTok handle, first verify it in the CRM's creator search (Reacher shop 15346: creators_list / crm_roster_list / ai_search_creators) that they're a real TikTok Shop creator.
+- If real: link that handle to their Discord profile in the CRM. Reacher is connected read-only (no write tools), so save the link in config/circl-discord-links.json (discord user id → tiktok handle, date, how verified) and tell the mods it still needs linking in the CRM itself.
+- If not found: tell the mods what I searched and that I couldn't find them; don't treat the handle as verified until a mod confirms.
+- From then on use the linked handle for that creator's lookups instead of asking again.
