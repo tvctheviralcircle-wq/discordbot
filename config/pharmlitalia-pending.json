@@ -244,6 +244,18 @@
    "os_draft_id": "wins-aminori2-1",
    "drafted": "2026-12-14T20:47Z",
    "data_source": "reacher"
+  },
+  {
+   "automation": "weekly_leaderboard",
+   "week": "2026-12-06..2026-12-12",
+   "approval_message_id": "1582151136146890783",
+   "destination": "1550255413558116492",
+   "final_text": "@here\n# 🏆 WEEKLY TOP CREATORS\n**Sun Dec 6 – Sat Dec 12**\n🥇 @ligia.aguilera · **$160.45**\n🥈 @salonby_yunisbel · **$128.45**\n🥉 @yale_everyday · **$127.64**\n4. @franklin.barbershop · **$52.64**\n5. @laurandreadrianawendy · **$49.99**\n\nmassive congrats to this week's top 5 :))\ndrop some love for them below 🎉",
+   "card": "/home/user/discordbot/drafts/2026-12-14/leaderboard.png",
+   "os_draft_id": "leaderboard-2026-12-06",
+   "drafted": "2026-12-14T21:47Z",
+   "data_source": "reacher",
+   "status": "pending"
   }
  ],
  "posted": [
