@@ -1,6 +1,6 @@
 # Circl: new-brand onboarding checklist (going through 1 by 1 with hayfaahmad., started 2026-12-14)
 
-Answers are saved here as we go. Status: asking Q12. Q10/Q11 (live pay, payment timing) wording approved ('next') but still need the actual answers from the mods.
+Answers are saved here as we go. Status: asking Q13. Q10/Q11 (live pay, payment timing) wording approved ('next') but still need the actual answers from the mods.
 
 1. Tone: how should we sound? words/emojis/phrases to use or avoid? — ANSWERED (hayfaahmad. 2026-12-14): current default style works (lowercase, short, ":))", 1-2 emojis from the approved set); also be sincere when needed but professional too, be a safe space for creators.
 2. Example replies you love? — SKIPPED (hayfaahmad. 2026-12-14 said "next"); revisit if she shares some.
@@ -14,7 +14,7 @@ Answers are saved here as we go. Status: asking Q12. Q10/Q11 (live pay, payment 
 10a. (NEW, hayfaahmad. 2026-12-14, ask before any video/live question) Do you work with live creators, video creators, or both? Then only ask the video and/or live questions that apply. — ANSWERED (hayfaahmad. 2026-12-14): this brand works with BOTH live and video creators.
 10. Retainer + live hourly pay structure, who qualifies? (known: hourly lives for creators who fit retainer requirements) —
 11. How/when are creators paid? (known: after deliverables, via unique CRM link) —
-12. Weekly calls: day, time, link, host? (known: wednesdays 5pm est) —
+12. Weekly calls: day, time, link, host? (Q12 wording approved 2026-12-14, answers still needed) (known: wednesdays 5pm est) —
 13. Links to share (brief, submission/trybe, raffle rules)? —
 14. Which creators/levels get perks? —
 15. What always goes to a human? —
