@@ -1,5 +1,6 @@
 # Circl: new-brand onboarding checklist (going through 1 by 1 with hayfaahmad., started 2026-12-14)
 
+0b. (NEW, right after Q0, hayfaahmad. 2026-12-14) Which products do creators promote, and do the answers below differ per product? if so, answer per product. — posted, waiting on the mods.
 0. (NEW FIRST QUESTION, hayfaahmad. 2026-12-14) Tell me a bit about your brand and how you want me to represent it. — posted, waiting on the mods.
 
 Answers are saved here as we go. Status: ALL questions sent together in the mod channel (18 numbered, A-F) on 2026-12-14 at hayfaahmad.'s request; waiting for the mods' answers, then save per brand here and in rules/tone. Q10/Q11 (live pay, payment timing) wording approved ('next') but still need the actual answers from the mods.
