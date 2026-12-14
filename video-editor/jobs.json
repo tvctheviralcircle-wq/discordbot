@@ -153,10 +153,11 @@
       "id": "coaching-teaser-test",
       "source": "#jobs post 1581687742671225007 (TEST job, step 5)",
       "style": "motion graphic from approved frame",
-      "status": "in_review",
+      "status": "approved (test, no final delivery)",
       "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-14/coaching-teaser-v1.mp4",
       "draft_msg": "1581937480981287013",
-      "note": "Test only: no #approvals, no Drive."
+      "note": "Test only: no #approvals, no Drive.",
+      "approved_by": "moazzam.golra ✅ on the draft"
     }
   ]
 }
