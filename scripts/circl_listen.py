@@ -7,7 +7,7 @@ import websocket
 CHANNELS = {"1579961848596533248", "1579961668643848283"}
 BOT = "1565126862714175620"
 tok = dict(l.strip().split("=", 1) for l in open(os.path.expanduser("~/.claude/channels/discord/.env")) if "=" in l)["DISCORD_BOT_TOKEN"]
-INTENTS = (1 << 0) | (1 << 9) | (1 << 10) | (1 << 15)  # guilds, guild messages, guild message reactions, message content
+INTENTS = (1 << 0) | (1 << 9) | (1 << 10) | (1 << 11) | (1 << 15)  # guilds, guild messages, guild message reactions, typing, message content
 
 QUIET = 25  # seconds of silence required after a message before waking the session
 
@@ -21,6 +21,8 @@ def settle(ws):
         d = ev.get("d") or {}
         if ev.get("t") == "MESSAGE_CREATE" and d.get("channel_id") in CHANNELS and d["author"]["id"] != BOT:
             print(f"  + more: id {d['id']}", flush=True)
+        elif ev.get("t") == "TYPING_START" and d.get("channel_id") in CHANNELS and d.get("user_id") != BOT:
+            print(f"  ... {d.get('user_id')} is typing", flush=True)  # resets the quiet timer
 
 def run():
     ws = websocket.create_connection("wss://gateway.discord.gg/?v=10&encoding=json", timeout=90)
