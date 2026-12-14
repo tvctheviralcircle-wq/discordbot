@@ -11,6 +11,12 @@ INTENTS = (1 << 0) | (1 << 9) | (1 << 10) | (1 << 11) | (1 << 15)  # guilds, gui
 
 QUIET = 8  # seconds of silence required after a message before waking the session
 
+def looks_complete(text):
+    t = (text or "").strip()
+    if not t: return True  # attachment / sticker only
+    if t[-1] in ".?!)\"'" or ord(t[-1]) > 0x2000: return True  # ends with punctuation or an emoji
+    return len(t) > 160  # long enough to be a full thought
+
 def settle(ws):
     ws.settimeout(QUIET)
     while True:
@@ -48,7 +54,8 @@ def run():
                 d = ev["d"]
                 if d.get("channel_id") in CHANNELS and d["author"]["id"] != BOT:
                     print(f"NEW MESSAGE in {d['channel_id']} id {d['id']}", flush=True)
-                    settle(ws)  # wait until the sender has been quiet for QUIET seconds (they may still be typing)
+                    if not looks_complete(d.get("content", "")):
+                        settle(ws)  # looks unfinished: wait until the sender has been quiet for QUIET seconds
                     sys.exit(0)
     finally:
         stop.set()
