@@ -1,6 +1,6 @@
 # Circl: new-brand onboarding checklist (going through 1 by 1 with hayfaahmad., started 2026-12-14)
 
-Answers are saved here as we go. Status: asking Q8 (addressed to mods directly, with 'or does it depend / per platform').
+Answers are saved here as we go. Status: asking Q9 (addressed to mods directly, with 'or does it depend / per platform').
 
 1. Tone: how should we sound? words/emojis/phrases to use or avoid? — ANSWERED (hayfaahmad. 2026-12-14): current default style works (lowercase, short, ":))", 1-2 emojis from the approved set); also be sincere when needed but professional too, be a safe space for creators.
 2. Example replies you love? — SKIPPED (hayfaahmad. 2026-12-14 said "next"); revisit if she shares some.
@@ -9,7 +9,7 @@ Answers are saved here as we go. Status: asking Q8 (addressed to mods directly, 
 5. Hook/angle styles that already perform? — text to brand approved by hayfaahmad. 2026-12-14: ask for top-performing hooks/angles, brief or dos/don'ts sheet.
 6. How creators get a sample + delivery timeline + who to send them to if it doesn't show? — question format approved by hayfaahmad. 2026-12-14; waiting on the actual answers from the mods.
 7. Shipping countries/regions? (known for THIS brand only: no shipping to puerto rico; hayfaahmad. 2026-12-14: shipping answers adjust per brand, don't carry them to other brands) — Q7 wording approved.
-8. Extra samples: when allowed? (known: after at least one sale) —
+8. Extra samples: when allowed? (this brand's current answer: after at least one sale) — Q8 wording approved 2026-12-14.
 9. Commission rate + retainer requirements, public vs dm? —
 10. Retainer + live hourly pay structure, who qualifies? (known: hourly lives for creators who fit retainer requirements) —
 11. How/when are creators paid? (known: after deliverables, via unique CRM link) —
