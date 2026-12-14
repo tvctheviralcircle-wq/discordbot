@@ -1,49 +1,43 @@
-# Circl: standard new-brand onboarding questions (final, sent to hayfaahmad. 2026-12-14, awaiting her ok)
+# Circl: standard new-brand onboarding questions (conversational version sent to hayfaahmad. 2026-12-14, awaiting her ok; send as is to mods)
 
-<@1408860548858380450> 🤍 FINAL onboarding questions (product first, adapted: i dropped the repeated "depends on the product" lines and put one note on top instead)
-
-━━━━━━━━
-
-📌 **how to answer:** if something changes by platform (tiktok shop vs shopify/dtc) or by product, write "depends" and tell me for each
+<@1408860548858380450> 🤍 more conversational version, same questions, kept short
 
 ━━━━━━━━
 
-**1) BRAND**
-tell me a bit about your brand and how you want me to represent it (voice, personality, what to always highlight, what to stay away from)
+hey mods! quick setup so i represent the brand properly. answer by number, and if something changes by platform (tiktok shop vs shopify/dtc) or by product, just say "depends" + how :))
 
-**2) PRODUCTS**
-which products do creators promote? (CRM shows the scalp itch anti-dandruff kit as main, plus psoriasis scalp spray, azelaic acid cream, menopause gummies, BV suppositories, is that right?) if the answers below change per product, answer per product
+**1) the brand**
+tell me a bit about your brand and how you'd like me to represent it? what vibe, what to always highlight, what to avoid?
 
-**3) CONTENT**
-a) do you have a brief or dos/don'ts sheet? can you share content resources (claim rules, hooks, faqs)?
-b) which hooks or angles already perform best?
+**2) products**
+which products do creators promote? from the CRM i see the scalp itch kit as the main one, plus the scalp spray, azelaic acid cream, menopause gummies and BV suppositories. is that right? and does anything below change per product?
 
-**4) LIVE OR VIDEO**
+**3) content**
+do you have a brief or dos/don'ts sheet i can read? and any hooks/angles that already work well for you? i want my advice to match yours
+
+**4) live or video**
 do you work with live creators, video creators, or both?
 
-**5) SAMPLES + SHIPPING**
-a) how does a creator get a sample?
-b) usual delivery timeline?
-c) who do i send creators to if a sample doesn't arrive?
-d) which countries/regions do you ship to?
-e) when is a creator allowed an extra sample?
+**5) samples + shipping**
+• how does a creator get a sample, and how long does it usually take to arrive?
+• who do i send them to if it doesn't show up?
+• where do you ship to?
+• when can a creator get an extra sample?
+**6) money**
+• what's the commission rate, and is it ok to say it publicly or dms only?
+• what does a creator need to hit for a retainer?
+• how does live pay work (hourly, commission, both), who qualifies, and can i share rates publicly?
+• how and when do creators get paid?
 
-**6) MONEY**
-a) commission rate, and ok to say publicly or dms only?
-b) retainer requirements (what must a creator hit)?
-c) live pay structure (hourly, commission, both), who qualifies, ok to share rates publicly?
-d) how and when are creators paid (retainers, lives, commission)?
+**7) community**
+• do you run community calls? when, where do they join, who hosts?
+• which links can i share and when (brief, video submission, raffle rules, faq)?
+• what perks do creators get and what unlocks them (retainers, extra samples, shoutouts, early access)?
 
-**7) COMMUNITY**
-a) community calls: day, time, time zone, link, host?
-b) which links can i share and when (brief, video submission, raffle rules, calls, faq)?
-c) which creators get which perks (retainers, extra samples, shoutouts, early access, raffles) and what unlocks each?
-
-**8) TEAM**
-a) what should i always hand to a person (payments, complaints, legal, bans, contracts, refunds, other)?
-b) who handles what (payments, samples, content feedback, partnerships, tech)?
-c) when are you online (days, hours, time zone) and how fast should creators expect an answer after a handoff?
+**8) team**
+• what should i always hand to a person (payments, complaints, legal, bans, refunds, anything else)?
+• who handles what, and when are you online? how fast should creators expect an answer after a handoff?
 
 ━━━━━━━━
 
-✅ ok to use this as the standard new-brand checklist? i'll save it in the repo and reuse it for every new brand
+✅ better? if yes i'll save this as the standard checklist for every new brand
