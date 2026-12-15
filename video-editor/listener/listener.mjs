@@ -18,6 +18,7 @@ const TOKEN = process.env.VIDEO_EDITOR_BOT_TOKEN
 const DIR = process.env.VIDEO_EDITOR_RUNTIME || join(process.env.HOME, '.tvc-video-editor')
 const CHANNEL = '1478116788200804362'          // #video-editing
 const OWNER = '1136226677911986198'            // moazzam.golra
+const TRUSTED = new Set([OWNER, '1408860548858380450'])  // + hayfaahmad. (delegated by Moazzam, msg 1582450305935868086)
 const GATEWAY = 'wss://gateway.discord.gg/?v=10&encoding=json'
 const INTENTS = (1 << 0) | (1 << 9) | (1 << 15) // GUILDS | GUILD_MESSAGES | MESSAGE_CONTENT
 
@@ -123,13 +124,13 @@ function onDispatch(t, d) {
   if (t !== 'MESSAGE_CREATE') return
   const a = d.author || {}
   if (a.id === selfId) return                    // only our own messages are skipped
-  if (a.id !== OWNER && !a.bot) return           // owner or the owner's agent bots
+  if (!TRUSTED.has(a.id) && !a.bot) return           // owner, Hayfa, or the owner's agent bots
   const mentioned = (d.mentions || []).some(m => m.id === selfId)
   if (d.channel_id !== CHANNEL) {
     // Other channels (#jobs posts): a post where we are tagged is followed from then on,
     // but there only the owner's messages and messages tagging us are queued.
     if (mentioned && !threads.has(d.channel_id)) { threads.add(d.channel_id); saveThreads() }
-    if (!threads.has(d.channel_id) || !(mentioned || a.id === OWNER)) return
+    if (!threads.has(d.channel_id) || !(mentioned || TRUSTED.has(a.id))) return
   }
   const entry = {
     id: d.id, channel_id: d.channel_id, at: d.timestamp, author: a.username, author_id: a.id, bot: !!a.bot,

@@ -1,69 +1,78 @@
 {
-  "bot": {
-    "name": "Video Editor (TVC Video Editor app)",
-    "user_id": "1581323444350623917"
+ "bot": {
+  "name": "Video Editor (TVC Video Editor app)",
+  "user_id": "1581323444350623917"
+ },
+ "discord": {
+  "server": "eComTikZon Virtual Office",
+  "guild_id": "1149443892937244722",
+  "channel": "#video-editing",
+  "channel_id": "1478116788200804362",
+  "requester": "moazzam.golra",
+  "trusted_requesters": {
+   "1136226677911986198": "moazzam.golra (requests and approvals)",
+   "1563326253874942032": "The Viral Circle bot (job requests only; approval still comes from moazzam.golra)"
   },
-  "discord": {
-    "server": "eComTikZon Virtual Office",
-    "guild_id": "1149443892937244722",
-    "channel": "#video-editing",
-    "channel_id": "1478116788200804362",
-    "requester": "moazzam.golra",
-    "trusted_requesters": {
-      "1136226677911986198": "moazzam.golra (requests and approvals)",
-      "1563326253874942032": "The Viral Circle bot (job requests only; approval still comes from moazzam.golra)"
-    },
-    "channel_note": "#video-editing now sits in its own category (parent 1581380570414321885); the bot needs View/Send/Read History there.",
-    "approvals_channel_id": "1581380562978086955",
-    "approvals_note": "Final videos go to #approvals only after moazzam.golra approves them in #video-editing."
+  "channel_note": "#video-editing now sits in its own category (parent 1581380570414321885); the bot needs View/Send/Read History there.",
+  "approvals_channel_id": "1581380562978086955",
+  "approvals_note": "Final videos go to #approvals only after moazzam.golra approves them in #video-editing."
+ },
+ "styles": {
+  "1581349741734662144": {
+   "role": "VSL",
+   "skill": "tvc-vsl-skill:tvc-vsl-skill",
+   "format": "16:9"
   },
-  "styles": {
-    "1581349741734662144": {
-      "role": "VSL",
-      "skill": "tvc-vsl-skill:tvc-vsl-skill",
-      "format": "16:9"
-    },
-    "1581349744150843414": {
-      "role": "Motion Graphic",
-      "skill": "tvc-motion-graphic-style:tvc-motion-graphic-style",
-      "format": "9:16"
-    },
-    "1581349748625907744": {
-      "role": "Green Screen",
-      "skill": "tvc-green-screen-edits:tvc-green-screen-edits",
-      "format": "9:16"
-    },
-    "1581349751494938755": {
-      "role": "Editorial",
-      "skill": "editorial-image-edits:editorial-image-edits",
-      "format": "9:16"
-    }
+  "1581349744150843414": {
+   "role": "Motion Graphic",
+   "skill": "tvc-motion-graphic-style:tvc-motion-graphic-style",
+   "format": "9:16"
   },
-  "drafts": {
-    "store": "Cloudflare R2",
-    "bucket": "tvc-drafts",
-    "account_id": "4145fa758824de39938b2abee4367a70",
-    "upload_api": "https://api.cloudflare.com/client/v4/accounts/4145fa758824de39938b2abee4367a70/r2/buckets/tvc-drafts/objects/",
-    "public_base": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/",
-    "s3_endpoint_unused": "https://4145fa758824de39938b2abee4367a70.r2.cloudflarestorage.com",
-    "max_upload_mb": 95
+  "1581349748625907744": {
+   "role": "Green Screen",
+   "skill": "tvc-green-screen-edits:tvc-green-screen-edits",
+   "format": "9:16"
   },
-  "finals": {
-    "store": "Google Drive (TVC account, via the Google Drive connector)",
-    "folder": "Claude Edits - JBB/TVC",
-    "folder_id": "1vypvu4U4c8vpBjs40LlYIhsMLT7vCtQr",
-    "note": "User chose this folder on 2026-12-12; 'TVC Video Finals' (1CbAafI_9nFmgiGqNxpfYrjLRBW4avZ7U) is no longer used."
-  },
-  "approve_words": [
-    "approve",
-    "approved",
-    "approve it",
-    "looks good",
-    "lgtm",
-    "ship it",
-    "good to go",
-    "✅",
-    "👍"
-  ],
-  "cloud_environment": "TVC Video Editor (env_013cSqTQmnsmJmTUmNY3WwxW)"
+  "1581349751494938755": {
+   "role": "Editorial",
+   "skill": "editorial-image-edits:editorial-image-edits",
+   "format": "9:16"
+  }
+ },
+ "drafts": {
+  "store": "Cloudflare R2",
+  "bucket": "tvc-drafts",
+  "account_id": "4145fa758824de39938b2abee4367a70",
+  "upload_api": "https://api.cloudflare.com/client/v4/accounts/4145fa758824de39938b2abee4367a70/r2/buckets/tvc-drafts/objects/",
+  "public_base": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/",
+  "s3_endpoint_unused": "https://4145fa758824de39938b2abee4367a70.r2.cloudflarestorage.com",
+  "max_upload_mb": 95
+ },
+ "finals": {
+  "store": "Google Drive (TVC account, via the Google Drive connector)",
+  "folder": "Claude Edits - JBB/TVC",
+  "folder_id": "1vypvu4U4c8vpBjs40LlYIhsMLT7vCtQr",
+  "note": "User chose this folder on 2026-12-12; 'TVC Video Finals' (1CbAafI_9nFmgiGqNxpfYrjLRBW4avZ7U) is no longer used."
+ },
+ "approve_words": [
+  "approve",
+  "approved",
+  "approve it",
+  "looks good",
+  "lgtm",
+  "ship it",
+  "good to go",
+  "✅",
+  "👍"
+ ],
+ "cloud_environment": "TVC Video Editor (env_013cSqTQmnsmJmTUmNY3WwxW)",
+ "delegated_approvers": [
+  {
+   "id": "1408860548858380450",
+   "name": "hayfaahmad.",
+   "by": "moazzam.golra",
+   "msg": "1582450099496292555",
+   "note": "Moazzam: 'Listen to Hayfa for every thing' (2026-12-15). Her feedback and approvals count like his."
+  }
+ ]
 }

@@ -31,7 +31,7 @@ other bots in eComTikZon Virtual Office work.
   resumes through `wss://gateway.discord.gg` (the cloud proxy blocks the regional resume hosts). When the session
   sleeps the connection drops and the bot shows grey.
 - Queue: `~/.tvc-video-editor/queue.jsonl` (one JSON line per message; `cursor` = lines already handled;
-  `listener.log` = connection log). Only #video-editing, only messages from moazzam.golra (1136226677911986198)
+  `listener.log` = connection log). Only #video-editing, only messages from moazzam.golra (1136226677911986198) and hayfaahmad. (1408860548858380450, delegated by Moazzam 2026-12-15)
   or another bot (the user's agent bots: The Viral Circle lead 1563326253874942032, Affiliate Manager,
   Scriptwriter, Graphic Designer, Funnel Designer). This bot's own messages are skipped.
 - The Discord plugin must not log in with this bot's token (Discord shows the most active connection, so it would

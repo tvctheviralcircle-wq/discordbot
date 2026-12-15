@@ -163,7 +163,7 @@
    "id": "samples-leak-vsl",
    "source": "lead bot brief 1582203663152058418 (#video-editing), script 1582203764721451119/1582203766130868456",
    "style": "VSL (tvc-vsl-skill), 9:16 two-camera",
-   "status": "revision_draft_posted",
+   "status": "v5_posted",
    "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v1.mp4",
    "draft_msg": "1582210920552075446",
    "footage": "Drive folder 16uSd4X-jFHB7XpYKZc0fNklRJKElEzY_ (C0249.MP4 Sony, IMG_6561.MOV phone, phone = sony + 14.40 s)",
@@ -190,7 +190,11 @@
    },
    "draft_v4": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v4.mp4",
    "draft_v4_msg": "1582444949176188938",
-   "v4_notes": "voice: afftdn+EQ(-4dB 300Hz,+3dB 4.5kHz)+gate; creator overlay scK 'she already'..'one message'; 1.2x via setpts/atempo; 72.9 s; -14.35 LUFS, -1.8 dBTP"
+   "v4_notes": "voice: afftdn+EQ(-4dB 300Hz,+3dB 4.5kHz)+gate; creator overlay scK 'she already'..'one message'; 1.2x via setpts/atempo; 72.9 s; -14.35 LUFS, -1.8 dBTP",
+   "draft_v5_115": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v5-115.mp4",
+   "draft_v5_110": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v5-110.mp4",
+   "draft_v5_msg": "1582451811590086856",
+   "v5_notes": "Hayfa notes (msgs 1582448471510876202/..597696520243/..667124695162): 1.15x+1.1x, SFX unstretched on new timeline (audio5.py SPEED env), extra synth SFX, end at frame 2615 with leak + fade to night"
   },
   {
    "id": "landing-testimonials",
