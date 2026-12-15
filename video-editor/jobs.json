@@ -158,6 +158,16 @@
       "draft_msg": "1581937480981287013",
       "note": "Test only: no #approvals, no Drive.",
       "approved_by": "moazzam.golra ✅ on the draft"
+    },
+    {
+      "id": "samples-leak-vsl",
+      "source": "lead bot brief 1582203663152058418 (#video-editing), script 1582203764721451119/1582203766130868456",
+      "style": "VSL (tvc-vsl-skill), 9:16 two-camera",
+      "status": "in_review",
+      "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v1.mp4",
+      "draft_msg": "1582210920552075446",
+      "footage": "Drive folder 16uSd4X-jFHB7XpYKZc0fNklRJKElEzY_ (C0249.MP4 Sony, IMG_6561.MOV phone, phone = sony + 14.40 s)",
+      "notes": "Phone grade matched to Sony incl. skin-hue fix per Moazzam. Final goes to #approvals + Drive only after approval."
     }
   ]
 }
