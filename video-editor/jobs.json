@@ -163,7 +163,7 @@
    "id": "samples-leak-vsl",
    "source": "lead bot brief 1582203663152058418 (#video-editing), script 1582203764721451119/1582203766130868456",
    "style": "VSL (tvc-vsl-skill), 9:16 two-camera",
-   "status": "v6_posted",
+   "status": "final",
    "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v1.mp4",
    "draft_msg": "1582210920552075446",
    "footage": "Drive folder 16uSd4X-jFHB7XpYKZc0fNklRJKElEzY_ (C0249.MP4 Sony, IMG_6561.MOV phone, phone = sony + 14.40 s)",
@@ -172,11 +172,11 @@
    "draft_v2_msg": "1582217291389739143",
    "draft_v3": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v3.mp4",
    "draft_v3_msg": "1582221713025016032",
-   "approved_msg": "1582222357911703683",
-   "approved_version": "v3",
-   "final_url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/finals/2026-12-15/samples-leak-vsl-final.mp4",
+   "approved_msg": "1582487661472522344",
+   "approved_version": "v6",
+   "final_url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/finals/2026-12-15/samples-leak-vsl-final-v6.mp4",
    "open_items": [
-    "Drive copy not uploaded: 67 MB is over the Drive connector limit (~7 MB); add by hand",
+    "Drive copy not uploaded: 60 MB is over the Drive connector limit (~7 MB); add by hand",
     "#approvals post failed: bot has Missing Access (50001) on channel 1581380562978086955"
    ],
    "revision_requested": {
@@ -197,7 +197,9 @@
    "v5_notes": "Hayfa notes (msgs 1582448471510876202/..597696520243/..667124695162): 1.15x+1.1x, SFX unstretched on new timeline (audio5.py SPEED env), extra synth SFX, end at frame 2615 with leak + fade to night",
    "draft_v6": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v6-105.mp4",
    "draft_v6_msg": "1582486238395633876",
-   "v6_notes": "1.05x (Moazzam: 1.15 too fast; Hayfa asked 1.05). SFX: Epidemic Sound via Higgsfield (9 downloads for this video: whoosh hard/soft, boom, kaching, notif, pop, riser, glitch, shutter), sidechain-ducked under voice. audio6.py / mk6.sh."
+   "v6_notes": "1.05x (Moazzam: 1.15 too fast; Hayfa asked 1.05). SFX: Epidemic Sound via Higgsfield (9 downloads for this video: whoosh hard/soft, boom, kaching, notif, pop, riser, glitch, shutter), sidechain-ducked under voice. audio6.py / mk6.sh.",
+   "approved_by": "moazzam.golra 'its perfect' (Hayfa: 'perfect')",
+   "final_v3_url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/finals/2026-12-15/samples-leak-vsl-final.mp4"
   },
   {
    "id": "landing-testimonials",
