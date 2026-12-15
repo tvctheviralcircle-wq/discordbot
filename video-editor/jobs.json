@@ -1,184 +1,213 @@
 {
-  "jobs": [
+ "jobs": [
+  {
+   "request_message_id": "1581366128469614662",
+   "style": "VSL",
+   "raw": {
+    "drive_id": "1m8INHL3Y3u0wRnvpLnxB5zS3RzZWd51m",
+    "name": "IMG_2981.MOV"
+   },
+   "kept_raw_segments_s": [
+    [
+     74.71,
+     78.36
+    ],
+    [
+     82.14,
+     87.23
+    ],
+    [
+     92.28,
+     94.84
+    ],
+    [
+     112.57,
+     118.81
+    ]
+   ],
+   "retakes_removed": [
+    "90.2-91.7 abandoned 'They never actually do anything'",
+    "99.0-108.6 first take of 'By the end of this video'"
+   ],
+   "drafts": [
     {
-      "request_message_id": "1581366128469614662",
-      "style": "VSL",
-      "raw": {
-        "drive_id": "1m8INHL3Y3u0wRnvpLnxB5zS3RzZWd51m",
-        "name": "IMG_2981.MOV"
-      },
-      "kept_raw_segments_s": [
-        [
-          74.71,
-          78.36
-        ],
-        [
-          82.14,
-          87.23
-        ],
-        [
-          92.28,
-          94.84
-        ],
-        [
-          112.57,
-          118.81
-        ]
-      ],
-      "retakes_removed": [
-        "90.2-91.7 abandoned 'They never actually do anything'",
-        "99.0-108.6 first take of 'By the end of this video'"
-      ],
-      "drafts": [
-        {
-          "v": 1,
-          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/vsl-james-intro-first20s-v1.mp4",
-          "message_id": "1581370292087816252",
-          "length_s": 17.57
-        },
-        {
-          "v": 2,
-          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/vsl-james-intro-first20s-v2.mp4",
-          "change": "zoom in on James, vary framing (M,C,M,C; close crop x=457)",
-          "length_s": 17.57
-        }
-      ],
-      "status": "final",
-      "superseded_requests": [
-        "1581351495369236571",
-        "1581353200819380247"
-      ],
-      "approved_message_id": "1581372682782507061",
-      "final": {
-        "version": 2,
-        "drive_id": "1d03F-2iypnGG29LGJCKDs3w0G028tuuP",
-        "folder": "Claude Edits - JBB/TVC",
-        "url": "https://drive.google.com/file/d/1d03F-2iypnGG29LGJCKDs3w0G028tuuP/view"
-      }
+     "v": 1,
+     "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/vsl-james-intro-first20s-v1.mp4",
+     "message_id": "1581370292087816252",
+     "length_s": 17.57
     },
     {
-      "id": "last-lighthouse",
-      "title": "The Last Lighthouse",
-      "style": "Motion Graphic (story from 5 supplied scene images)",
-      "requested_by": "The Viral Circle bot (1563326253874942032)",
-      "request_message_id": "1581384818250489926",
-      "ack_message_id": "1581385288427507855",
-      "spec": "9:16 1080x1920, 5 scenes x 6 s with 0.6 s crossfades = 27.6 s, Ken Burns, lightning flash s1, glow swell s4, 1 caption per scene, original synthesised ambient + rain/thunder s1-3 + waves s5, -14 LUFS",
-      "drafts": [
-        {
-          "version": 1,
-          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/last-lighthouse-v1.mp4",
-          "message_id": "1581388367629647962",
-          "date": "2026-12-12"
-        }
-      ],
-      "status": "approved_pending_drive",
-      "approved_message_id": "1581389307355078793",
-      "note": "Approved. Drive upload failed (7.7 MB is over the connector limit). User said no to a smaller copy (2026-12-13, msg 1581580064481353742); the full-size file stays on R2 for the user to add by hand."
-    },
-    {
-      "id": "first-light",
-      "title": "First Light",
-      "style": "Motion Graphic (1 supplied image)",
-      "requested_by": "The Viral Circle bot (1563326253874942032)",
-      "request_message_id": "1581396102006050837",
-      "spec": "9:16 1080x1920, 5.0 s, push-in to boat/frog, candle flicker, firefly pulse, ripples, Playfair Display caption at 1.5 s, crickets + water + single piano note, -14 LUFS",
-      "drafts": [
-        {
-          "version": 1,
-          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/first-light-v1.mp4",
-          "message_id": "1581396637979254864",
-          "date": "2026-12-12"
-        }
-      ],
-      "status": "in_review"
-    },
-    {
-      "id": "affiliate-manager",
-      "title": "How to be an efficient TikTok Shop affiliate manager",
-      "style": "Motion Graphic (3 supplied frames)",
-      "requested_by": "The Viral Circle bot (1563326253874942032)",
-      "request_message_id": "1581549190872440903",
-      "spec": "9:16 1080x1920, 10.0 s, frames 0-4.5/4.5-7/7-10, push-ins, 0.3 s zoom-slide transitions, 5 Coolvetica pill captions, original 120 BPM bed + whooshes at 2/4.5/7/9, -14 LUFS",
-      "drafts": [
-        {
-          "version": 1,
-          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/affiliate-manager-v1.mp4",
-          "date": "2026-12-13"
-        },
-        {
-          "version": 2,
-          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/affiliate-manager-v2.mp4",
-          "date": "2026-12-13",
-          "request_message_id": "1581555700050558997",
-          "spec": "new frames + script: frames 0-4/4-6/6-10, captions at 0-2,2-4,4-6,6-8,8-10, whooshes 2/4/6/8"
-        }
-      ],
-      "status": "final",
-      "note": "Replaced by a new approved script and frames (request 1581555700050558997); see v2.",
-      "approved_message_id": "1581561251031416883",
-      "final": {
-        "version": 2,
-        "drive_id": "1_5odfpJTfZxq_5LGMYmAY8-g7V0xoIx2",
-        "title": "Efficient Affiliate Manager - final.mp4",
-        "folder_id": "1vypvu4U4c8vpBjs40LlYIhsMLT7vCtQr"
-      }
-    },
-    {
-      "id": "vc-teaser",
-      "title": "Viral Circle creator teaser (Job 4)",
-      "style": "Motion Graphic (3 supplied frames, captions baked in)",
-      "requested_by": "The Viral Circle bot (1563326253874942032)",
-      "request_message_id": "1581582537929658471",
-      "spec": "9:16 1080x1920, 15.0 s: f1 0-6 (hook punch, 'Let's multiply them.' 1.2 s, ad-spend card 3 s), f2 6-9 (checklist rows), f3 9-15 (camera to Join banner at 12 s, shine, button pulses); original 120 BPM bed + whooshes 3/6/9/12, -14 LUFS",
-      "drafts": [
-        {
-          "version": 1,
-          "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/vc-teaser-v1.mp4",
-          "date": "2026-12-13"
-        }
-      ],
-      "status": "final",
-      "approved_message_id": "1581583512694423574",
-      "final": {
-        "version": 1,
-        "drive_id": "136rjECB0GrqOYSzhTDrhRkAxNynUkGrU",
-        "title": "Viral Circle Creator Teaser - final.mp4",
-        "folder_id": "1vypvu4U4c8vpBjs40LlYIhsMLT7vCtQr",
-        "approvals_message_id": "1581583720547360820",
-        "mp4": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/vc-teaser-v1.mp4"
-      }
-    },
-    {
-      "id": "coaching-teaser-test",
-      "source": "#jobs post 1581687742671225007 (TEST job, step 5)",
-      "style": "motion graphic from approved frame",
-      "status": "approved (test, no final delivery)",
-      "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-14/coaching-teaser-v1.mp4",
-      "draft_msg": "1581937480981287013",
-      "note": "Test only: no #approvals, no Drive.",
-      "approved_by": "moazzam.golra \u2705 on the draft"
-    },
-    {
-      "id": "samples-leak-vsl",
-      "source": "lead bot brief 1582203663152058418 (#video-editing), script 1582203764721451119/1582203766130868456",
-      "style": "VSL (tvc-vsl-skill), 9:16 two-camera",
-      "status": "approved",
-      "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v1.mp4",
-      "draft_msg": "1582210920552075446",
-      "footage": "Drive folder 16uSd4X-jFHB7XpYKZc0fNklRJKElEzY_ (C0249.MP4 Sony, IMG_6561.MOV phone, phone = sony + 14.40 s)",
-      "notes": "Phone grade matched to Sony incl. skin-hue fix per Moazzam. Final goes to #approvals + Drive only after approval.",
-      "draft_v2": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v2.mp4",
-      "draft_v2_msg": "1582217291389739143",
-      "draft_v3": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v3.mp4",
-      "draft_v3_msg": "1582221713025016032",
-      "approved_msg": "1582222357911703683",
-      "approved_version": "v3",
-      "final_url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/finals/2026-12-15/samples-leak-vsl-final.mp4",
-      "open_items": [
-        "Drive copy not uploaded: 67 MB is over the Drive connector limit (~7 MB); add by hand",
-        "#approvals post failed: bot has Missing Access (50001) on channel 1581380562978086955"
-      ]
+     "v": 2,
+     "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/vsl-james-intro-first20s-v2.mp4",
+     "change": "zoom in on James, vary framing (M,C,M,C; close crop x=457)",
+     "length_s": 17.57
     }
-  ]
+   ],
+   "status": "final",
+   "superseded_requests": [
+    "1581351495369236571",
+    "1581353200819380247"
+   ],
+   "approved_message_id": "1581372682782507061",
+   "final": {
+    "version": 2,
+    "drive_id": "1d03F-2iypnGG29LGJCKDs3w0G028tuuP",
+    "folder": "Claude Edits - JBB/TVC",
+    "url": "https://drive.google.com/file/d/1d03F-2iypnGG29LGJCKDs3w0G028tuuP/view"
+   }
+  },
+  {
+   "id": "last-lighthouse",
+   "title": "The Last Lighthouse",
+   "style": "Motion Graphic (story from 5 supplied scene images)",
+   "requested_by": "The Viral Circle bot (1563326253874942032)",
+   "request_message_id": "1581384818250489926",
+   "ack_message_id": "1581385288427507855",
+   "spec": "9:16 1080x1920, 5 scenes x 6 s with 0.6 s crossfades = 27.6 s, Ken Burns, lightning flash s1, glow swell s4, 1 caption per scene, original synthesised ambient + rain/thunder s1-3 + waves s5, -14 LUFS",
+   "drafts": [
+    {
+     "version": 1,
+     "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/last-lighthouse-v1.mp4",
+     "message_id": "1581388367629647962",
+     "date": "2026-12-12"
+    }
+   ],
+   "status": "approved_pending_drive",
+   "approved_message_id": "1581389307355078793",
+   "note": "Approved. Drive upload failed (7.7 MB is over the connector limit). User said no to a smaller copy (2026-12-13, msg 1581580064481353742); the full-size file stays on R2 for the user to add by hand."
+  },
+  {
+   "id": "first-light",
+   "title": "First Light",
+   "style": "Motion Graphic (1 supplied image)",
+   "requested_by": "The Viral Circle bot (1563326253874942032)",
+   "request_message_id": "1581396102006050837",
+   "spec": "9:16 1080x1920, 5.0 s, push-in to boat/frog, candle flicker, firefly pulse, ripples, Playfair Display caption at 1.5 s, crickets + water + single piano note, -14 LUFS",
+   "drafts": [
+    {
+     "version": 1,
+     "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-12/first-light-v1.mp4",
+     "message_id": "1581396637979254864",
+     "date": "2026-12-12"
+    }
+   ],
+   "status": "in_review"
+  },
+  {
+   "id": "affiliate-manager",
+   "title": "How to be an efficient TikTok Shop affiliate manager",
+   "style": "Motion Graphic (3 supplied frames)",
+   "requested_by": "The Viral Circle bot (1563326253874942032)",
+   "request_message_id": "1581549190872440903",
+   "spec": "9:16 1080x1920, 10.0 s, frames 0-4.5/4.5-7/7-10, push-ins, 0.3 s zoom-slide transitions, 5 Coolvetica pill captions, original 120 BPM bed + whooshes at 2/4.5/7/9, -14 LUFS",
+   "drafts": [
+    {
+     "version": 1,
+     "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/affiliate-manager-v1.mp4",
+     "date": "2026-12-13"
+    },
+    {
+     "version": 2,
+     "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/affiliate-manager-v2.mp4",
+     "date": "2026-12-13",
+     "request_message_id": "1581555700050558997",
+     "spec": "new frames + script: frames 0-4/4-6/6-10, captions at 0-2,2-4,4-6,6-8,8-10, whooshes 2/4/6/8"
+    }
+   ],
+   "status": "final",
+   "note": "Replaced by a new approved script and frames (request 1581555700050558997); see v2.",
+   "approved_message_id": "1581561251031416883",
+   "final": {
+    "version": 2,
+    "drive_id": "1_5odfpJTfZxq_5LGMYmAY8-g7V0xoIx2",
+    "title": "Efficient Affiliate Manager - final.mp4",
+    "folder_id": "1vypvu4U4c8vpBjs40LlYIhsMLT7vCtQr"
+   }
+  },
+  {
+   "id": "vc-teaser",
+   "title": "Viral Circle creator teaser (Job 4)",
+   "style": "Motion Graphic (3 supplied frames, captions baked in)",
+   "requested_by": "The Viral Circle bot (1563326253874942032)",
+   "request_message_id": "1581582537929658471",
+   "spec": "9:16 1080x1920, 15.0 s: f1 0-6 (hook punch, 'Let's multiply them.' 1.2 s, ad-spend card 3 s), f2 6-9 (checklist rows), f3 9-15 (camera to Join banner at 12 s, shine, button pulses); original 120 BPM bed + whooshes 3/6/9/12, -14 LUFS",
+   "drafts": [
+    {
+     "version": 1,
+     "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/vc-teaser-v1.mp4",
+     "date": "2026-12-13"
+    }
+   ],
+   "status": "final",
+   "approved_message_id": "1581583512694423574",
+   "final": {
+    "version": 1,
+    "drive_id": "136rjECB0GrqOYSzhTDrhRkAxNynUkGrU",
+    "title": "Viral Circle Creator Teaser - final.mp4",
+    "folder_id": "1vypvu4U4c8vpBjs40LlYIhsMLT7vCtQr",
+    "approvals_message_id": "1581583720547360820",
+    "mp4": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-13/vc-teaser-v1.mp4"
+   }
+  },
+  {
+   "id": "coaching-teaser-test",
+   "source": "#jobs post 1581687742671225007 (TEST job, step 5)",
+   "style": "motion graphic from approved frame",
+   "status": "approved (test, no final delivery)",
+   "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-14/coaching-teaser-v1.mp4",
+   "draft_msg": "1581937480981287013",
+   "note": "Test only: no #approvals, no Drive.",
+   "approved_by": "moazzam.golra ✅ on the draft"
+  },
+  {
+   "id": "samples-leak-vsl",
+   "source": "lead bot brief 1582203663152058418 (#video-editing), script 1582203764721451119/1582203766130868456",
+   "style": "VSL (tvc-vsl-skill), 9:16 two-camera",
+   "status": "approved",
+   "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v1.mp4",
+   "draft_msg": "1582210920552075446",
+   "footage": "Drive folder 16uSd4X-jFHB7XpYKZc0fNklRJKElEzY_ (C0249.MP4 Sony, IMG_6561.MOV phone, phone = sony + 14.40 s)",
+   "notes": "Phone grade matched to Sony incl. skin-hue fix per Moazzam. Final goes to #approvals + Drive only after approval.",
+   "draft_v2": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v2.mp4",
+   "draft_v2_msg": "1582217291389739143",
+   "draft_v3": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/samples-leak-vsl-v3.mp4",
+   "draft_v3_msg": "1582221713025016032",
+   "approved_msg": "1582222357911703683",
+   "approved_version": "v3",
+   "final_url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/finals/2026-12-15/samples-leak-vsl-final.mp4",
+   "open_items": [
+    "Drive copy not uploaded: 67 MB is over the Drive connector limit (~7 MB); add by hand",
+    "#approvals post failed: bot has Missing Access (50001) on channel 1581380562978086955"
+   ],
+   "revision_requested": {
+    "msg": "1582434763992604704",
+    "items": [
+     "reduce echo, crisper voice",
+     "animated creator overlay where the creator is mentioned",
+     "1.2x speed"
+    ],
+    "when": "after testimonials"
+   }
+  },
+  {
+   "id": "landing-testimonials",
+   "status": "draft_posted",
+   "requested_by": "moazzam (via Claude session)",
+   "sources": [
+    "https://files.leadconnectorhq.com/file/6923a65ddccd5a7522f84a69/landing-page-social-proof.mp4",
+    "WhatsApp_Video_2026-12-07_at_20.38.10.mp4 (uploaded in chat)"
+   ],
+   "draft_base": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-15/testimonials/",
+   "files": [
+    "testimonial-01-jai",
+    "testimonial-02-gabriella",
+    "testimonial-03-arran",
+    "testimonial-04-karen",
+    "testimonial-05-noah"
+   ],
+   "draft_msg": "1582441457279696976",
+   "notes": "video-editor/deliveries/testimonials-2026-12-15.md",
+   "next": "after approval: finals to Drive folder Claude Edits - JBB/TVC"
+  }
+ ]
 }
