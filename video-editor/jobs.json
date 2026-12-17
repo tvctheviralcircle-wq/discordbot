@@ -228,7 +228,9 @@
    "status": "review",
    "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-17/affiliate-hours-vsl-v1.mp4",
    "draft_v1_msg": "1583109516336177202",
-   "notes": "1.05x, 86.1 s, -14.2 LUFS / -1.75 dBTP. Face-only skin smoothing (bilateral on luma in feathered ellipse mask). Fresh Epidemic downloads (9) for this video. Scratch job10."
+   "notes": "1.05x, 86.1 s, -14.2 LUFS / -1.75 dBTP. Face-only skin smoothing (bilateral on luma in feathered ellipse mask). Fresh Epidemic downloads (9) for this video. Scratch job10.",
+   "draft_v2": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-17/affiliate-hours-vsl-v2.mp4",
+   "v2_notes": "Moazzam msg 1583111217856381063: cut extra 'and creators' (take 139.88) and extra 'I've' (take 232.28). 84.7 s."
   }
  ]
 }
