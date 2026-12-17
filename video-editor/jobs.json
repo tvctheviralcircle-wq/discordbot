@@ -225,7 +225,7 @@
       "id": "affiliate-hours-vsl",
       "source": "moazzam msg 1583100206927581194 (recording Drive 1TIolido5EvV42Pjr757EfIOxgcXphPiN C0258.MP4), script msg 1583100214091194492",
       "style": "VSL 9:16, same treatment as samples-leak-vsl final v6",
-      "status": "review",
+      "status": "final",
       "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-17/affiliate-hours-vsl-v1.mp4",
       "draft_v1_msg": "1583109516336177202",
       "notes": "1.05x, 86.1 s, -14.2 LUFS / -1.75 dBTP. Face-only skin smoothing (bilateral on luma in feathered ellipse mask). Fresh Epidemic downloads (9) for this video. Scratch job10.",
@@ -241,7 +241,11 @@
       "draft_v5": {
         "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-17/affiliate-hours-vsl-v5.mp4"
       },
-      "v5_notes": "Hayfa's notes (1583126302712401941): fixed 25->30 fps frame-repeat judder (mask input forced output to 25fps cadence) with minterpolate on all A-roll; pop on every remaining animation; neg SFX now record scratch (Epidemic 3a5c9f1e)."
+      "v5_notes": "Hayfa's notes (1583126302712401941): fixed 25->30 fps frame-repeat judder (mask input forced output to 25fps cadence) with minterpolate on all A-roll; pop on every remaining animation; neg SFX now record scratch (Epidemic 3a5c9f1e).",
+      "approved_version": "v5",
+      "approved_msg": "1583154019134742529",
+      "final_url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/finals/2026-12-17/affiliate-hours-vsl-final-v5.mp4",
+      "drive": "pending manual upload (51 MB)"
     }
   ]
 }
