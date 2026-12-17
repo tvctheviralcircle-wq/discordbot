@@ -220,6 +220,15 @@
    "draft_msg": "1582441457279696976",
    "notes": "video-editor/deliveries/testimonials-2026-12-15.md",
    "next": "after approval: finals to Drive folder Claude Edits - JBB/TVC"
+  },
+  {
+   "id": "affiliate-hours-vsl",
+   "source": "moazzam msg 1583100206927581194 (recording Drive 1TIolido5EvV42Pjr757EfIOxgcXphPiN C0258.MP4), script msg 1583100214091194492",
+   "style": "VSL 9:16, same treatment as samples-leak-vsl final v6",
+   "status": "review",
+   "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-17/affiliate-hours-vsl-v1.mp4",
+   "draft_v1_msg": "1583109516336177202",
+   "notes": "1.05x, 86.1 s, -14.2 LUFS / -1.75 dBTP. Face-only skin smoothing (bilateral on luma in feathered ellipse mask). Fresh Epidemic downloads (9) for this video. Scratch job10."
   }
  ]
 }
