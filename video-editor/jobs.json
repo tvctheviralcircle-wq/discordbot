@@ -237,7 +237,11 @@
         "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-17/affiliate-hours-vsl-v4.mp4",
         "msg": "1583123700084121810"
       },
-      "v4_notes": "Moazzam's SFX notes (1583121382957650052): themed chime for do-this points, buzz for don't-do-this, pop for the rest; typing composer + sent bubble on 'Loved your video'; 'for every single creator' under 'remembering'. New Epidemic SFX: typing 6b7d94e3, sent bbe9a6bc, pos aaa20ea0, neg 08ab470d."
+      "v4_notes": "Moazzam's SFX notes (1583121382957650052): themed chime for do-this points, buzz for don't-do-this, pop for the rest; typing composer + sent bubble on 'Loved your video'; 'for every single creator' under 'remembering'. New Epidemic SFX: typing 6b7d94e3, sent bbe9a6bc, pos aaa20ea0, neg 08ab470d.",
+      "draft_v5": {
+        "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-17/affiliate-hours-vsl-v5.mp4"
+      },
+      "v5_notes": "Hayfa's notes (1583126302712401941): fixed 25->30 fps frame-repeat judder (mask input forced output to 25fps cadence) with minterpolate on all A-roll; pop on every remaining animation; neg SFX now record scratch (Epidemic 3a5c9f1e)."
     }
   ]
 }
