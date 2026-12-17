@@ -245,7 +245,13 @@
       "approved_version": "v5",
       "approved_msg": "1583154019134742529",
       "final_url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/finals/2026-12-17/affiliate-hours-vsl-final-v5.mp4",
-      "drive": "pending manual upload (51 MB)"
+      "drive": "pending manual upload (51 MB)",
+      "draft_v5_16x9": {
+        "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-17/affiliate-hours-vsl-v5-16x9.mp4",
+        "msg": "1583214584494293144",
+        "req": "moazzam 1583210910661746839",
+        "status": "review"
+      }
     }
   ]
 }
