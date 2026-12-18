@@ -157,7 +157,7 @@
       "draft_v1": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-14/coaching-teaser-v1.mp4",
       "draft_msg": "1581937480981287013",
       "note": "Test only: no #approvals, no Drive.",
-      "approved_by": "moazzam.golra \u2705 on the draft"
+      "approved_by": "moazzam.golra ✅ on the draft"
     },
     {
       "id": "samples-leak-vsl",
@@ -250,6 +250,15 @@
         "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-17/affiliate-hours-vsl-v5-16x9.mp4",
         "msg": "1583214584494293144",
         "req": "moazzam 1583210910661746839",
+        "status": "superseded"
+      },
+      "draft_v6_16x9": {
+        "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-18/affiliate-hours-vsl-v6-16x9.mp4",
+        "msg": "1583378352612442223",
+        "req": [
+          "moazzam 1583377077787172998 (show left side)",
+          "moazzam 1583377672438812834 (cut ending after 2027)"
+        ],
         "status": "review"
       }
     }
