@@ -5,7 +5,12 @@ usage:
   python3 video-editor/discord.py post "text" [REPLY_TO_ID] -> posts, prints the new message id
   python3 video-editor/discord.py react MSG_ID EMOJI
   python3 video-editor/discord.py get MSG_ID               -> one message as JSON
-  python3 video-editor/discord.py post-approvals "text"    -> posts in #approvals (finals only, after approval)"""
+  python3 video-editor/discord.py post-approvals "text"    -> posts in #approvals (finals only, after approval)
+  python3 video-editor/discord.py thread MSG_ID "STYLE: job" -> opens a public thread on that message, prints the thread id
+  python3 video-editor/discord.py upload FILE ["text"] [REPLY_TO] -> posts a file (server limit: upload-limit)
+  python3 video-editor/discord.py upload-limit             -> max attachment size in MB for this server
+  python3 video-editor/discord.py archive THREAD_ID        -> archives a thread (works on threads this bot opened)
+Set DISCORD_CHANNEL=<thread id> to read/post/react/upload inside a thread or a #jobs post."""
 import json, subprocess, sys, urllib.parse
 CFG = json.load(open(__file__.rsplit("/", 1)[0] + "/config.json"))
 import os
@@ -44,5 +49,21 @@ if __name__ == "__main__":
         print(r.get("id") or json.dumps(r))
     elif a[0] == "react":
         e = urllib.parse.quote(a[2]); r = call("PUT", f"/channels/{CH}/messages/{a[1]}/reactions/{e}/@me"); print(r or "ok")
+    elif a[0] == "thread":
+        r = call("POST", f"/channels/{CH}/messages/{a[1]}/threads", {"name": a[2][:100], "auto_archive_duration": 10080})
+        print(r.get("id") or json.dumps(r))
+    elif a[0] == "upload-limit":
+        g = call("GET", f"/guilds/{CFG['discord']['guild_id']}")
+        print({0: 10, 1: 10, 2: 50, 3: 100}.get(g.get("premium_tier", 0), 10))
+    elif a[0] == "upload":
+        body = {"content": a[2] if len(a) > 2 else "", "allowed_mentions": {"parse": ["users"]}}
+        if len(a) > 3: body["message_reference"] = {"message_id": a[3], "fail_if_not_exists": False}
+        out = subprocess.run(["curl", "-sS", "-X", "POST", f"{API}/channels/{CH}/messages",
+                              "-H", "Authorization: Bot proxy-injected",
+                              "--form-string", "payload_json=" + json.dumps(body),
+                              "-F", "files[0]=@" + a[1]], capture_output=True, text=True).stdout
+        r = json.loads(out) if out.strip() else {}; print(r.get("id") or json.dumps(r))
+    elif a[0] == "archive":
+        r = call("PATCH", f"/channels/{a[1]}", {"archived": True}); print("ok" if r.get("id") else json.dumps(r))
     elif a[0] == "get":
         print(json.dumps(brief(call("GET", f"/channels/{CH}/messages/{a[1]}")), ensure_ascii=False))

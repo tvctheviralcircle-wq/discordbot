@@ -2,9 +2,14 @@
 //
 // - Connects to wss://gateway.discord.gg only (the cloud proxy blocks Discord's
 //   regional resume hosts), through the session's HTTPS proxy.
-// - New messages in #video-editing from the owner or from any other bot (the
-//   owner's agent bots) are appended to the queue file, one JSON object per line.
-//   This bot's own messages are skipped. Nothing else is read.
+// - New messages in #video-editing and in its threads (one thread per job) from the
+//   owner, Hayfa or any other bot (the owner's agent bots) are appended to the queue
+//   file, one JSON object per line. This bot's own messages are skipped.
+// - #jobs (forum) posts: a post wakes the session only when the owner or the lead bot
+//   tags this bot; from then on the post is followed, but still only tags from those two
+//   are queued.
+// - A ✅ reaction from the owner in #video-editing, its threads or a followed #jobs post
+//   is queued as {kind:"reaction"} (approval).
 // - Presence: idle (yellow) on every connect/resume. The session writes "online"
 //   or "idle" to the status file while it works; the change is sent at once.
 //
@@ -18,9 +23,10 @@ const TOKEN = process.env.VIDEO_EDITOR_BOT_TOKEN
 const DIR = process.env.VIDEO_EDITOR_RUNTIME || join(process.env.HOME, '.tvc-video-editor')
 const CHANNEL = '1478116788200804362'          // #video-editing
 const OWNER = '1136226677911986198'            // moazzam.golra
+const LEAD = '1563326253874942032'             // The Viral Circle lead bot
 const TRUSTED = new Set([OWNER, '1408860548858380450'])  // + hayfaahmad. (delegated by Moazzam, msg 1582450305935868086)
 const GATEWAY = 'wss://gateway.discord.gg/?v=10&encoding=json'
-const INTENTS = (1 << 0) | (1 << 9) | (1 << 15) // GUILDS | GUILD_MESSAGES | MESSAGE_CONTENT
+const INTENTS = (1 << 0) | (1 << 9) | (1 << 10) | (1 << 15) // GUILDS | GUILD_MESSAGES | GUILD_MESSAGE_REACTIONS | MESSAGE_CONTENT
 
 mkdirSync(DIR, { recursive: true })
 const QUEUE = join(DIR, 'queue.jsonl')
@@ -29,6 +35,10 @@ const LOG = join(DIR, 'listener.log')
 const THREADS = join(DIR, 'threads.json')       // #jobs posts we were tagged in
 const threads = new Set((() => { try { return JSON.parse(readFileSync(THREADS, 'utf8')) } catch { return [] } })())
 const saveThreads = () => writeFileSync(THREADS, JSON.stringify([...threads]))
+const VTHREADS = join(DIR, 'vthreads.json')     // job threads under #video-editing
+const vthreads = new Set((() => { try { return JSON.parse(readFileSync(VTHREADS, 'utf8')) } catch { return [] } })())
+const addV = id => { if (!vthreads.has(id)) { vthreads.add(id); writeFileSync(VTHREADS, JSON.stringify([...vthreads])) } }
+const noteThread = th => { if (th && th.parent_id === CHANNEL) addV(th.id) }
 if (!existsSync(QUEUE)) writeFileSync(QUEUE, '')
 writeFileSync(STATUS, 'idle\n')
 
@@ -121,18 +131,32 @@ function onDispatch(t, d) {
     { const st = readStatus(); lastKey = `${st.status}|${st.text}`; setPresence(st) } // idle again after every (re)connect
     return
   }
+  if (t === 'GUILD_CREATE') { (d.threads || []).forEach(noteThread); return }
+  if (t === 'THREAD_CREATE' || t === 'THREAD_UPDATE') { noteThread(d); return }
+  if (t === 'THREAD_LIST_SYNC') { (d.threads || []).forEach(noteThread); return }
+  if (t === 'MESSAGE_REACTION_ADD') {
+    const ch = d.channel_id
+    if (d.user_id !== OWNER || d.emoji?.name !== '✅') return
+    if (ch !== CHANNEL && !vthreads.has(ch) && !threads.has(ch)) return
+    appendFileSync(QUEUE, JSON.stringify({ kind: 'reaction', emoji: '✅', id: d.message_id, channel_id: ch,
+      at: new Date().toISOString(), author: 'moazzam.golra', author_id: d.user_id,
+      message_author_id: d.message_author_id ?? null, thread: vthreads.has(ch) || threads.has(ch) }) + '\n')
+    log(`queued ✅ on ${d.message_id}`); return
+  }
   if (t !== 'MESSAGE_CREATE') return
   const a = d.author || {}
   if (a.id === selfId) return                    // only our own messages are skipped
-  if (!TRUSTED.has(a.id) && !a.bot) return           // owner, Hayfa, or the owner's agent bots
   const mentioned = (d.mentions || []).some(m => m.id === selfId)
-  if (d.channel_id !== CHANNEL) {
-    // Other channels (#jobs posts): a post where we are tagged is followed from then on,
-    // but there only the owner's messages and messages tagging us are queued.
-    if (mentioned && !threads.has(d.channel_id)) { threads.add(d.channel_id); saveThreads() }
-    if (!threads.has(d.channel_id) || !(mentioned || TRUSTED.has(a.id))) return
+  const ch = d.channel_id
+  if (ch === CHANNEL || vthreads.has(ch)) {
+    if (!TRUSTED.has(a.id) && !a.bot) return     // owner, Hayfa, or the owner's agent bots
+  } else {
+    // #jobs posts (and any other channel): wake only when the owner or the lead tags us.
+    if (!mentioned || !(a.id === OWNER || a.id === LEAD)) return
+    if (!threads.has(ch)) { threads.add(ch); saveThreads() }
   }
   const entry = {
+    kind: 'message', thread: ch !== CHANNEL,
     id: d.id, channel_id: d.channel_id, at: d.timestamp, author: a.username, author_id: a.id, bot: !!a.bot,
     content: d.content, reply_to: d.message_reference?.message_id ?? null,
     attachments: (d.attachments || []).map(x => x.url),

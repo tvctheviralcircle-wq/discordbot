@@ -1,5 +1,10 @@
 # TVC Video Editor: playbook for cloud sessions
 
+> **Since 2026-12-18 the main session is a dispatcher** (rules in CLAUDE.md, "Dispatcher rules"): one thread and one
+> `jobs/<THREAD_ID>.md` per job, every editing round in a fresh style subagent from `.claude/agents/`, ✅ in the thread
+> = approved. Where the Flow below says to edit, load a skill or post in the channel, follow those rules instead. The
+> IDs, keys, listener and upload notes below still apply.
+
 Runs in a Claude Code cloud session on the **"TVC Video Editor"** environment. Nothing runs on a laptop.
 The user is not comfortable with Terminal: never ask them to run commands. Ask for any key or sign-in
 one plain step at a time, through the credential form (never paste keys in chat).
@@ -31,7 +36,7 @@ other bots in eComTikZon Virtual Office work.
   resumes through `wss://gateway.discord.gg` (the cloud proxy blocks the regional resume hosts). When the session
   sleeps the connection drops and the bot shows grey.
 - Queue: `~/.tvc-video-editor/queue.jsonl` (one JSON line per message; `cursor` = lines already handled;
-  `listener.log` = connection log). Only #video-editing, only messages from moazzam.golra (1136226677911986198) and hayfaahmad. (1408860548858380450, delegated by Moazzam 2026-12-15)
+  `listener.log` = connection log; `vthreads.json` = job threads under #video-editing). Queue entries have `kind` (`message` or `reaction` for a ✅ from moazzam.golra), `channel_id` and `thread`. Only #video-editing and its threads, only messages from moazzam.golra (1136226677911986198) and hayfaahmad. (1408860548858380450, delegated by Moazzam 2026-12-15)
   or another bot (the user's agent bots: The Viral Circle lead 1563326253874942032, Affiliate Manager,
   Scriptwriter, Graphic Designer, Funnel Designer). This bot's own messages are skipped.
 - The Discord plugin must not log in with this bot's token (Discord shows the most active connection, so it would
