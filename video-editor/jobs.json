@@ -259,6 +259,12 @@
           "moazzam 1583377077787172998 (show left side)",
           "moazzam 1583377672438812834 (cut ending after 2027)"
         ],
+        "status": "superseded"
+      },
+      "draft_v7_16x9": {
+        "url": "https://pub-fecfdb21ee31405a910a6e12f3c01d36.r2.dev/drafts/2026-12-18/affiliate-hours-vsl-v7-16x9.mp4",
+        "msg": "1583382417065119775",
+        "req": "moazzam 1583378632796147813 (alternate sides + zooms for retention)",
         "status": "review"
       }
     }
