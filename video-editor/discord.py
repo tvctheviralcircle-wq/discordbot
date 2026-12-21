@@ -10,6 +10,7 @@ usage:
   python3 video-editor/discord.py upload FILE ["text"] [REPLY_TO] -> posts a file (server limit: upload-limit)
   python3 video-editor/discord.py upload-limit             -> max attachment size in MB for this server
   python3 video-editor/discord.py archive THREAD_ID        -> archives a thread (works on threads this bot opened)
+  python3 video-editor/discord.py forum-tag THREAD_ID "Done"   -> set a #jobs post's status tag (Drafting | Waiting on Moazzam | Done)
 Set DISCORD_CHANNEL=<thread id> to read/post/react/upload inside a thread or a #jobs post."""
 import json, subprocess, sys, urllib.parse
 CFG = json.load(open(__file__.rsplit("/", 1)[0] + "/config.json"))
@@ -65,5 +66,12 @@ if __name__ == "__main__":
         r = json.loads(out) if out.strip() else {}; print(r.get("id") or json.dumps(r))
     elif a[0] == "archive":
         r = call("PATCH", f"/channels/{a[1]}", {"archived": True}); print("ok" if r.get("id") else json.dumps(r))
+    elif a[0] == "forum-tag":
+        # forum-tag THREAD_ID "Done" -> sets that #jobs status tag (Drafting / Waiting on Moazzam / Done) on a forum post
+        post = call("GET", f"/channels/{a[1]}")
+        tags = call("GET", f"/channels/{post.get('parent_id')}").get("available_tags") or []
+        t = [x["id"] for x in tags if x["name"].lower() == a[2].lower()]
+        if not t: sys.exit(f"no tag named {a[2]!r}; tags: {[x['name'] for x in tags]}")
+        r = call("PATCH", f"/channels/{a[1]}", {"applied_tags": t}); print("ok" if r.get("id") else json.dumps(r))
     elif a[0] == "get":
         print(json.dumps(brief(call("GET", f"/channels/{CH}/messages/{a[1]}")), ensure_ascii=False))

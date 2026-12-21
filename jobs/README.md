@@ -1,3 +1,6 @@
+> Superseded on 2026-12-21: job files now live in `~/tvc-jobs/<threadId>/job.md` (template in
+> `~/tvc-team/playbooks/job-router.md`). This folder only keeps any job files from 2026-12-18 to 2026-12-21.
+
 # Video job files
 
 One file per job thread: `jobs/<THREAD_ID>.md`. The thread is the Discord thread on the request in

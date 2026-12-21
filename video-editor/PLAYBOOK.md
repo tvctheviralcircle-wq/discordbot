@@ -1,9 +1,9 @@
 # TVC Video Editor: playbook for cloud sessions
 
-> **Since 2026-12-18 the main session is a dispatcher** (rules in CLAUDE.md, "Dispatcher rules"): one thread and one
-> `jobs/<THREAD_ID>.md` per job, every editing round in a fresh style subagent from `.claude/agents/`, ✅ in the thread
-> = approved. Where the Flow below says to edit, load a skill or post in the channel, follow those rules instead. The
-> IDs, keys, listener and upload notes below still apply.
+> **Since 2026-12-21 the main session is a router**: follow `~/tvc-team/playbooks/job-router.md` (copy in
+> `video-editor/tvc-team/`). One thread and one `~/tvc-jobs/<threadId>/job.md` per job, every job run in a fresh
+> subagent, ✅ in the thread = approved. Where the Flow below says to edit, load a skill or post in the channel, follow
+> the router instead. The IDs, keys, listener and upload notes below still apply.
 
 Runs in a Claude Code cloud session on the **"TVC Video Editor"** environment. Nothing runs on a laptop.
 The user is not comfortable with Terminal: never ask them to run commands. Ask for any key or sign-in
