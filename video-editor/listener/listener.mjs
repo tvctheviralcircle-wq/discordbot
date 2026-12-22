@@ -2,14 +2,13 @@
 //
 // - Connects to wss://gateway.discord.gg only (the cloud proxy blocks Discord's
 //   regional resume hosts), through the session's HTTPS proxy.
-// - New messages in #video-editing and in its threads (one thread per job) from the
-//   owner, Hayfa or any other bot (the owner's agent bots) are appended to the queue
-//   file, one JSON object per line. This bot's own messages are skipped.
-// - #jobs (forum) posts: a post wakes the session only when the owner or the lead bot
-//   tags this bot; from then on the post is followed, but still only tags from those two
-//   are queued.
-// - A ✅ reaction from the owner in #video-editing, its threads or a followed #jobs post
-//   is queued as {kind:"reaction"} (approval).
+// - Wake rule (Moazzam's order, 2026-12-22): a message is queued only when it tags this bot
+//   (user mention or the bot's role) from Moazzam, Hayfa, the lead bot or another bot (the
+//   owner's agent bots), in any channel, thread or DM; or when Moazzam (or Hayfa, delegated)
+//   replies to one of this bot's own messages. Untagged messages never wake the session,
+//   including in #video-editing and #jobs. This bot's own messages are skipped.
+// - A ✅ reaction from Moazzam on one of this bot's own messages, anywhere, is queued as
+//   {kind:"reaction"} (approval). Other reactions are ignored.
 // - Presence: idle (yellow) on every connect/resume. The session writes "online"
 //   or "idle" to the status file while it works; the change is sent at once.
 //
@@ -18,15 +17,18 @@ import { appendFileSync, existsSync, mkdirSync, readFileSync, watch, writeFileSy
 import { join } from 'node:path'
 import WebSocket from 'ws'
 import { HttpsProxyAgent } from 'https-proxy-agent'
+import { get as httpsGet } from 'node:https'
 
 const TOKEN = process.env.VIDEO_EDITOR_BOT_TOKEN
 const DIR = process.env.VIDEO_EDITOR_RUNTIME || join(process.env.HOME, '.tvc-video-editor')
 const CHANNEL = '1478116788200804362'          // #video-editing
 const OWNER = '1136226677911986198'            // moazzam.golra
 const LEAD = '1563326253874942032'             // The Viral Circle lead bot
+const BOT_ROLE = '1581324867033243741'         // this bot's role; tagging it counts as a tag
 const TRUSTED = new Set([OWNER, '1408860548858380450'])  // + hayfaahmad. (delegated by Moazzam, msg 1582450305935868086)
 const GATEWAY = 'wss://gateway.discord.gg/?v=10&encoding=json'
-const INTENTS = (1 << 0) | (1 << 9) | (1 << 10) | (1 << 15) // GUILDS | GUILD_MESSAGES | GUILD_MESSAGE_REACTIONS | MESSAGE_CONTENT
+const INTENTS = (1 << 0) | (1 << 9) | (1 << 10) | (1 << 12) | (1 << 13) | (1 << 15)
+  // GUILDS | GUILD_MESSAGES | GUILD_MESSAGE_REACTIONS | DIRECT_MESSAGES | DIRECT_MESSAGE_REACTIONS | MESSAGE_CONTENT
 
 mkdirSync(DIR, { recursive: true })
 const QUEUE = join(DIR, 'queue.jsonl')
@@ -135,35 +137,51 @@ function onDispatch(t, d) {
   if (t === 'THREAD_CREATE' || t === 'THREAD_UPDATE') { noteThread(d); return }
   if (t === 'THREAD_LIST_SYNC') { (d.threads || []).forEach(noteThread); return }
   if (t === 'MESSAGE_REACTION_ADD') {
-    const ch = d.channel_id
     if (d.user_id !== OWNER || d.emoji?.name !== '✅') return
-    if (ch !== CHANNEL && !vthreads.has(ch) && !threads.has(ch)) return
-    appendFileSync(QUEUE, JSON.stringify({ kind: 'reaction', emoji: '✅', id: d.message_id, channel_id: ch,
-      at: new Date().toISOString(), author: 'moazzam.golra', author_id: d.user_id,
-      message_author_id: d.message_author_id ?? null, thread: vthreads.has(ch) || threads.has(ch) }) + '\n')
-    log(`queued ✅ on ${d.message_id}`); return
+    const queue = () => {
+      const ch = d.channel_id
+      appendFileSync(QUEUE, JSON.stringify({ kind: 'reaction', emoji: '✅', id: d.message_id, channel_id: ch,
+        at: new Date().toISOString(), author: 'moazzam.golra', author_id: d.user_id,
+        message_author_id: selfId, thread: ch !== CHANNEL }) + '\n')
+      log(`queued ✅ on ${d.message_id}`)
+    }
+    if (d.message_author_id) { if (d.message_author_id === selfId) queue(); return }
+    // Older payloads may lack message_author_id: look the message up once (REST, no polling).
+    messageAuthor(d.channel_id, d.message_id).then(id => { if (id === selfId) queue() },
+      e => log(`✅ lookup failed for ${d.message_id}: ${e.message}`))
+    return
   }
   if (t !== 'MESSAGE_CREATE') return
   const a = d.author || {}
-  if (a.id === selfId) return                    // only our own messages are skipped
-  const mentioned = (d.mentions || []).some(m => m.id === selfId)
+  if (a.id === selfId) return                    // our own messages are skipped
+  const tagged = (d.mentions || []).some(m => m.id === selfId) || (d.mention_roles || []).includes(BOT_ROLE)
+  const tagger = TRUSTED.has(a.id) || a.id === LEAD || !!a.bot   // Moazzam, Hayfa, lead, the owner's agent bots
+  const replyToUs = d.referenced_message?.author?.id === selfId && TRUSTED.has(a.id)
+  if (!(tagged && tagger) && !replyToUs) return  // untagged messages never wake the session
   const ch = d.channel_id
-  if (ch === CHANNEL || vthreads.has(ch)) {
-    if (!TRUSTED.has(a.id) && !a.bot) return     // owner, Hayfa, or the owner's agent bots
-  } else {
-    // #jobs posts (and any other channel): wake only when the owner or the lead tags us.
-    if (!mentioned || !(a.id === OWNER || a.id === LEAD)) return
-    if (!threads.has(ch)) { threads.add(ch); saveThreads() }
-  }
+  if (ch !== CHANNEL && !vthreads.has(ch) && !threads.has(ch) && d.guild_id) { threads.add(ch); saveThreads() }
   const entry = {
-    kind: 'message', thread: ch !== CHANNEL,
-    id: d.id, channel_id: d.channel_id, at: d.timestamp, author: a.username, author_id: a.id, bot: !!a.bot,
+    kind: 'message', thread: ch !== CHANNEL, why: tagged && tagger ? 'tag' : 'reply',
+    id: d.id, channel_id: d.channel_id, guild_id: d.guild_id ?? null, at: d.timestamp, author: a.username, author_id: a.id, bot: !!a.bot,
     content: d.content, reply_to: d.message_reference?.message_id ?? null,
     attachments: (d.attachments || []).map(x => x.url),
     mentions: (d.mentions || []).map(m => m.id), role_mentions: d.mention_roles || [],
   }
   appendFileSync(QUEUE, JSON.stringify(entry) + '\n')
-  log(`queued ${d.id} from ${a.username}`)
+  log(`queued ${d.id} from ${a.username} (${entry.why})`)
+}
+
+// Author id of one message (used only when a ✅ payload lacks message_author_id).
+function messageAuthor(ch, id) {
+  return new Promise((resolve, reject) => {
+    const req = httpsGet({ host: 'discord.com', path: `/api/v10/channels/${ch}/messages/${id}`, agent,
+      headers: { Authorization: `Bot ${TOKEN}`, 'User-Agent': 'tvc-video-editor' } }, res => {
+      let body = ''; res.on('data', c => { body += c }); res.on('end', () => {
+        if (res.statusCode !== 200) return reject(new Error(`HTTP ${res.statusCode}`))
+        try { resolve(JSON.parse(body).author?.id) } catch (e) { reject(e) } })
+    })
+    req.on('error', reject); req.setTimeout(15000, () => req.destroy(new Error('timeout')))
+  })
 }
 
 process.on('SIGTERM', () => { try { ws?.close(1000) } catch {} process.exit(0) })

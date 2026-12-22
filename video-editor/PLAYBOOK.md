@@ -36,7 +36,7 @@ other bots in eComTikZon Virtual Office work.
   resumes through `wss://gateway.discord.gg` (the cloud proxy blocks the regional resume hosts). When the session
   sleeps the connection drops and the bot shows grey.
 - Queue: `~/.tvc-video-editor/queue.jsonl` (one JSON line per message; `cursor` = lines already handled;
-  `listener.log` = connection log; `vthreads.json` = job threads under #video-editing). Queue entries have `kind` (`message` or `reaction` for a ✅ from moazzam.golra), `channel_id` and `thread`. Only #video-editing and its threads, only messages from moazzam.golra (1136226677911986198) and hayfaahmad. (1408860548858380450, delegated by Moazzam 2026-12-15)
+  `listener.log` = connection log; `vthreads.json` = job threads under #video-editing). Queue entries have `kind` (`message` or `reaction` for a ✅ from moazzam.golra), `channel_id` and `thread`. **Superseded 2026-12-22: see the wake rule in CLAUDE.md (tags anywhere, Moazzam's replies and ✅ on the bot's own messages only).** Old rule: only #video-editing and its threads, only messages from moazzam.golra (1136226677911986198) and hayfaahmad. (1408860548858380450, delegated by Moazzam 2026-12-15)
   or another bot (the user's agent bots: The Viral Circle lead 1563326253874942032, Affiliate Manager,
   Scriptwriter, Graphic Designer, Funnel Designer). This bot's own messages are skipped.
 - The Discord plugin must not log in with this bot's token (Discord shows the most active connection, so it would
@@ -93,7 +93,7 @@ other bots in eComTikZon Virtual Office work.
 - Google Drive: the claude.ai Google Drive connector, signed in as the TVC account. No key.
 
 ### #jobs posts (2026-12-14)
-- The listener also follows any #jobs post where the bot is tagged (saved in ~/.tvc-video-editor/threads.json). There it queues only Moazzam's messages and messages tagging the bot. Queue entries carry channel_id.
+- (Superseded 2026-12-22 by the wake rule in CLAUDE.md: untagged messages in #jobs posts no longer wake the bot.) The listener also follows any #jobs post where the bot is tagged (saved in ~/.tvc-video-editor/threads.json). There it queues only Moazzam's messages and messages tagging the bot. Queue entries carry channel_id.
 - Reply in that post: `DISCORD_CHANNEL=<post id> python3 video-editor/discord.py post "..." [REPLY_TO]`.
 
 ### Live activity status (user's order, 2026-12-14)

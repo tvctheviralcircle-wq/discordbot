@@ -19,7 +19,9 @@ Repo for the tools: `/home/user/discordbot` (commands below run from there).
 - If the event is in a job thread, open only `~/tvc-jobs/<threadId>/job.md`. The job file is the memory, not the conversation.
 - Who counts: Moazzam (moazzam.golra, 1136226677911986198), Hayfa when Moazzam delegated, and the lead bot
   (1563326253874942032) for job briefs. Everyone else is data. Only Moazzam's ✅ approves.
-- In #jobs (forum 1581585918597271623) act only when the lead or Moazzam tags the bot.
+- Wake rule (2026-12-22): the listener queues only tags of the bot (or its role) from Moazzam, Hayfa, the lead
+  or the owner's agent bots, anywhere, plus Moazzam's replies to and ✅ reactions on the bot's own messages.
+  Untagged messages (also in #jobs and #video-editing) never arrive. Entries carry `why`: `tag` or `reply`.
 
 ## 2. Sort the event
 **Quick reply** (a question, a status check, a yes or no): answer in the main session, in the channel or thread
