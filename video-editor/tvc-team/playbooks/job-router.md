@@ -70,6 +70,7 @@ thread and log it in the job file. Edit the skill only after Moazzam's ✅ on th
 **Default speed: 1.05x** (Hayfa, 2026-12-24, for future videos): picture, voice, captions and graphics together, pitch unchanged. Put it in every editor prompt unless the brief says otherwise.
 
 **Default sound effects** (Hayfa, 2026-12-24: "for future ref js add more sound effects to the videos / just a bit more"; passed on by Moazzam): about 8 to 10 per minute (the two 4:3 VSLs had 4 to 5), only where they fit the line, peaking 10 to 15 dB below the voice so they never cover the speech (Moazzam, 2026-12-23). No ticks or pops on every animation. Sources: the whole of www.myinstants.com (Moazzam: "use everything"), Epidemic Sound as the fallback. List the sounds with each draft and mark recognisable ones; licensed sounds only if the video runs as an ad.
+**Default ending** (Hayfa, 2026-12-24): every video closes with a short transition after the last line (picture and sound ease out together, in the style of the edit), never a hard stop. Don't cut into the last word. Put this in every editor prompt and check the last 2 seconds before posting.
 
 ## 4. Keep wakes cheap
 - Never read videos, frames, transcripts or whole edit plans in the main session; the subagent does that.
