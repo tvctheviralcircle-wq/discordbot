@@ -67,6 +67,8 @@ thread and log it in the job file. Edit the skill only after Moazzam's ✅ on th
 | Editorial, one image per script line | `editorial-image-editor` |
 | VSL (16:9) | `vsl-editor` |
 
+**Default speed: 1.05x** (Hayfa, 2026-12-24, for future videos): picture, voice, captions and graphics together, pitch unchanged. Put it in every editor prompt unless the brief says otherwise.
+
 ## 4. Keep wakes cheap
 - Never read videos, frames, transcripts or whole edit plans in the main session; the subagent does that.
 - Don't paste the subagent's plan into Discord or the job file; keep its 2 to 4 line summary.
